@@ -1,0 +1,15 @@
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+.DS_Store
+.env
+.env.*
+/data/
+/outputs/
+/output/
+/docs/interim-*.md
+/01_interim_baselines.ipynb
+/02_llm_selection.ipynb
+/interim-results*/
+*.part
+*.zip
