@@ -16,6 +16,19 @@ from threadpoolctl import threadpool_limits
 
 from .data import ARMS, cohort, load
 
+LINEAGE_PANELS = {
+    "lineage_plus_llm": "llm_pairs",
+    "lineage_plus_statistical": "statistical_same_candidate_pool",
+}
+EXCLUSION_METHODS = {
+    "all_eligible", "llm_pairs", "statistical_same_candidate_pool",
+    "statistical_matched_columns", *LINEAGE_PANELS,
+}
+EXPRESSION_CHECKS = {
+    "tepoxalin": ("ABCB1",),
+    "disulfiram": ("MT1E", "MT2A"),
+}
+
 
 def eligible(train: np.ndarray, columns: list[tuple], config: dict) -> np.ndarray:
     observed = np.isfinite(train)
@@ -41,11 +54,13 @@ def prepared(train, test):
     return (train - center) / scale, (test - center) / scale
 
 
-def random_panels(columns: list[tuple], reference: list[int], seed: int, draws: int, same_genes: bool):
+def random_panels(columns: list[tuple], reference: list[int], seed: int, draws: int, same_genes: bool,
+                  *, pool: set[str] | None = None, label: str = "random_matched_genes"):
     # Each slot preserves the measurement pattern of one reference gene.
     choices = {}
     for i, (gene, modality) in enumerate(columns):
-        choices.setdefault(gene, {})[modality] = i
+        if pool is None or gene in pool:
+            choices.setdefault(gene, {})[modality] = i
     template = {}
     for i in reference:
         gene, modality = columns[i]
@@ -88,7 +103,7 @@ def random_panels(columns: list[tuple], reference: list[int], seed: int, draws: 
             if (matched < 0).any():
                 raise ValueError("Could not match the gene and measurement counts")
             assignment = [genes[j] for j in matched]
-        panels[f"random_matched_genes_{draw + 1:02d}"] = [
+        panels[f"{label}_{draw + 1:02d}"] = [
             choices[gene][mod] for mods, gene in zip(slots, assignment) for mod in sorted(mods)
         ]
         if same_genes:
@@ -145,7 +160,19 @@ def build_panels(columns, train, y, rankings, config, seed):
     if rankings is not None:
         candidates = set(config["drugs"][config["active_drug"]]["genes"].split())
         panels["statistical_same_candidate_pool"] = take_ranked(candidates)
-    panels.update(random_panels(columns, reference, seed, config["random_draws"], rankings is not None))
+    if not config.get("exclude_egfr_hotspot"):
+        panels.update(random_panels(columns, reference, seed, config["random_draws"], rankings is not None))
+    if config.get("final_analysis") and rankings is not None:
+        for name, source in LINEAGE_PANELS.items():
+            panels[name] = panels[source]
+        if config.get("exclude_egfr_hotspot"):
+            return {name: use for name, use in panels.items() if name in EXCLUSION_METHODS}
+        panels.update(random_panels(columns, reference, seed + 1_000_000, config["random_draws"], False,
+                                    pool=candidates, label="random_same_candidate_pool"))
+        checks = EXPRESSION_CHECKS.get(config["active_drug"])
+        if checks and config["active_arm"] == "dna_expression":
+            panels["literature_expression"] = [index[(gene, "expression")] for gene in checks
+                                               if (gene, "expression") in index]
     return panels
 
 
@@ -158,6 +185,8 @@ def make_split(x, y, train_ids, test_ids, columns, rankings, config, seed):
 
 
 def fit_predict(train, test, y, fraction, l1):
+    if train.shape[1] == 0:
+        return np.full(len(test), y.mean()), np.array([]), np.nan, True
     # Express the grid relative to the fold and panel-specific alpha that
     # shrinks every coefficient to zero.
     centered = y - y.mean()
@@ -183,20 +212,42 @@ def groups_for(meta: pd.DataFrame) -> np.ndarray:
                      for i, p in meta["patient_id"].items()])
 
 
+def lineage_offsets(train, test, y, train_lineage, test_lineage):
+    """Remove training lineage means from X and y for an additive lineage model."""
+    feature_means = pd.DataFrame(train).groupby(train_lineage).mean()
+    response_means = pd.Series(y).groupby(train_lineage).mean()
+    x_train_mean = feature_means.loc[train_lineage].to_numpy()
+    x_test_mean = feature_means.reindex(test_lineage).fillna(pd.Series(train.mean(axis=0))).to_numpy()
+    y_train_mean = response_means.loc[train_lineage].to_numpy()
+    y_test_mean = response_means.reindex(test_lineage).fillna(y.mean()).to_numpy()
+    return train - x_train_mean, test - x_test_mean, y - y_train_mean, y_test_mean
+
+
+def panel_inputs(name, use, train, test, y, train_lineage, test_lineage):
+    if name in LINEAGE_PANELS:
+        return lineage_offsets(train[:, use], test[:, use], y, train_lineage, test_lineage)
+    return train[:, use], test[:, use], y, None
+
+
 def evaluate_drug(drug, ids, y, meta, blocks, arms, llm, config):
     config = {**config, "active_drug": drug}
     groups = groups_for(meta)
     lineage = meta["lineage"].fillna("Unknown").to_numpy()
     outer = list(GroupKFold(n_splits=config["outer_folds"], shuffle=True,
                             random_state=config["seed"]).split(y, groups=groups))
+    if config.get("exclude_egfr_hotspot"):
+        keep = ~(blocks["hotspot"].loc[ids, "EGFR"].to_numpy() > 0)
+        outer = [(train[keep[train]], test[keep[test]]) for train, test in outer]
     predictions, folds, features = [], [], []
 
     def record(arm, method, fold, train_ids, test_ids, pred, chosen=(), coef=None, **details):
         genes = {g for g, _ in chosen}
+        modality_counts = Counter(modality for _, modality in chosen)
         folds.append({"drug": drug, "arm": arm, "method": method, "fold": fold,
                       "n_train": len(train_ids), "n_test": len(test_ids),
                       "n_genes": len(genes), "n_features": len(chosen),
                       "n_nonzero": int(np.count_nonzero(coef)) if coef is not None else np.nan,
+                      **{f"n_{mod}": modality_counts[mod] for mod in ARMS["dna_expression"]},
                       **scores(y[test_ids], pred), **details})
         predictions.extend({"drug": drug, "arm": arm, "method": method, "fold": fold, "model_id": ids[i],
                             "lineage": lineage[i], "observed": y[i], "predicted": v}
@@ -208,6 +259,7 @@ def evaluate_drug(drug, ids, y, meta, blocks, arms, llm, config):
 
     grid = list(product(config["alpha_fractions"], config["l1_ratios"]))
     for arm in arms:
+        config["active_arm"] = arm
         modalities = ARMS[arm]
         columns = [(g, mod) for mod in modalities for g in blocks[mod].columns]
         x = np.concatenate([blocks[mod].loc[ids].to_numpy() for mod in modalities], axis=1)
@@ -239,14 +291,23 @@ def evaluate_drug(drug, ids, y, meta, blocks, arms, llm, config):
                     x, y, i, j, columns, ranking, config, seed + 100 * inner_fold
                 )
                 for name, use in sub_panels.items():
-                    train_panel, test_panel = sub_train[:, use], sub_test[:, use]
+                    train_panel, test_panel, target, offset = panel_inputs(
+                        name, use, sub_train, sub_test, y[i], lineage[i], lineage[j]
+                    )
                     for k, (fraction, l1) in enumerate(grid):
-                        pred, _, _, converged = fit_predict(train_panel, test_panel, y[i], fraction, l1)
+                        pred, _, _, converged = fit_predict(train_panel, test_panel, target, fraction, l1)
+                        if offset is not None:
+                            pred += offset
                         errors[name][k] += np.square(pred - y[j]).sum() if converged else np.inf
             for name, use in panels.items():
                 index = int(np.argmin(errors[name]))
                 fraction, l1 = grid[index]
-                pred, coef, alpha, converged = fit_predict(train[:, use], test[:, use], y_train, fraction, l1)
+                train_panel, test_panel, target, offset = panel_inputs(
+                    name, use, train, test, y_train, lineage[train_ids], lineage[test_ids]
+                )
+                pred, coef, alpha, converged = fit_predict(train_panel, test_panel, target, fraction, l1)
+                if offset is not None:
+                    pred += offset
                 record(arm, name, fold, train_ids, test_ids, pred, [cols[i] for i in use], coef,
                        alpha=alpha, alpha_fraction=fraction, l1_ratio=l1, converged=converged,
                        inner_grid_failed=not np.isfinite(errors[name][index]))

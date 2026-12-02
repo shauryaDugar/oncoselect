@@ -166,7 +166,7 @@ def eda(data: Path, out: Path):
     return pd.DataFrame(records)
 
 
-def evaluate_outputs(run: Path):
+def evaluate_outputs(run: Path, *, final_analysis=False):
     folds = pd.read_csv(run / "fold_metrics.csv")
     predictions = pd.read_csv(run / "predictions.csv")
     summary = []
@@ -216,6 +216,11 @@ def evaluate_outputs(run: Path):
     names = ["mean", "lineage_mean", "egfr_hotspot_mean", "all_eligible",
              "statistical_matched_columns", "llm_same_genes_all_measurements", "llm_pairs"]
     labels = ["Mean", "Lineage", "EGFR hotspot", "All eligible", "Statistical", "LLM genes", "LLM pairs"]
+    if final_analysis:
+        names = ["mean", "lineage_mean", "all_eligible", "statistical_matched_columns",
+                 "statistical_same_candidate_pool", "llm_same_genes_all_measurements", "llm_pairs"]
+        labels = ["Mean", "Lineage", "All eligible", "Statistical", "Statistical (same list)",
+                  "LLM genes", "LLM pairs"]
     used = [(method, label) for method, label in zip(names, labels) if method in set(regular["method"])]
     names, labels = map(list, zip(*used))
     fig, axes = axes_grid(table["drug"].nunique())
