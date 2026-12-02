@@ -1,0 +1,2187 @@
+{
+  "erlotinib": {
+    "dna": {
+      "messages": [
+        {
+          "role": "system",
+          "content": "You prioritize measurements for a cell-line pharmacogenomics experiment. Follow the JSON schema exactly."
+        },
+        {
+          "role": "user",
+          "content": "Drug: erlotinib. Assay: baseline profiles predict cell-line viability after drug treatment.\nMechanism: EGFR tyrosine kinase inhibitor. Consider receptor dependence, downstream signaling, bypass pathways, and epithelial state.\nMeasurement labels: hotspot = recurrent hotspot mutation summary; damaging = damaging mutation summary; copy_number = relative gene copy number; expression = baseline RNA abundance.\nRank up to 40 distinct gene-measurement pairs from the catalogue below. Aim for 40 when plausible so later training-fold filters can remove unavailable signals. You may rank multiple measurements per gene when justified. Give a short mechanism-based rationale for each. Use only exact gene and measurement names listed together below. Do not cite published PRISM response analyses or drug-treated perturbation screens. Return only a JSON array in descending order, using objects with keys gene, measurement, reason.\n\nAKT1 | AKT serine/threonine kinase 1 (protein-coding) | hotspot, damaging, copy_number\nAKT2 | AKT serine/threonine kinase 2 (protein-coding) | damaging, copy_number\nALK | ALK receptor tyrosine kinase (protein-coding) | hotspot, damaging, copy_number\nAREG | amphiregulin (protein-coding) | damaging, copy_number\nAXL | AXL receptor tyrosine kinase (protein-coding) | damaging, copy_number\nBCL2 | BCL2 apoptosis regulator (protein-coding) | hotspot, damaging, copy_number\nBCL2L1 | BCL2 like 1 (protein-coding) | damaging, copy_number\nBCL2L11 | BCL2 like 11 (protein-coding) | hotspot, damaging, copy_number\nBRAF | B-Raf proto-oncogene, serine/threonine kinase (protein-coding) | hotspot, damaging, copy_number\nCDH1 | cadherin 1 (protein-coding) | hotspot, damaging, copy_number\nCDH2 | cadherin 2 (protein-coding) | damaging, copy_number\nDUSP6 | dual specificity phosphatase 6 (protein-coding) | damaging, copy_number\nEGF | epidermal growth factor (protein-coding) | damaging, copy_number\nEGFR | epidermal growth factor receptor (protein-coding) | hotspot, damaging, copy_number\nEPCAM | epithelial cell adhesion molecule (protein-coding) | damaging, copy_number\nERBB2 | erb-b2 receptor tyrosine kinase 2 (protein-coding) | hotspot, damaging, copy_number\nERBB3 | erb-b2 receptor tyrosine kinase 3 (protein-coding) | hotspot, damaging, copy_number\nERBB4 | erb-b2 receptor tyrosine kinase 4 (protein-coding) | hotspot, damaging, copy_number\nEREG | epiregulin (protein-coding) | damaging, copy_number\nFGFR1 | fibroblast growth factor receptor 1 (protein-coding) | hotspot, damaging, copy_number\nFGFR2 | fibroblast growth factor receptor 2 (protein-coding) | hotspot, damaging, copy_number\nFGFR3 | fibroblast growth factor receptor 3 (protein-coding) | hotspot, damaging, copy_number\nGAS6 | growth arrest specific 6 (protein-coding) | damaging, copy_number\nGRB2 | growth factor receptor bound protein 2 (protein-coding) | damaging, copy_number\nHGF | hepatocyte growth factor (protein-coding) | damaging, copy_number\nHRAS | HRas proto-oncogene, GTPase (protein-coding) | hotspot, damaging, copy_number\nIGF1R | insulin like growth factor 1 receptor (protein-coding) | damaging, copy_number\nINSR | insulin receptor (protein-coding) | damaging, copy_number\nKEAP1 | kelch like ECH associated protein 1 (protein-coding) | hotspot, damaging, copy_number\nKRAS | KRas proto-oncogene, GTPase (protein-coding) | hotspot, damaging, copy_number\nMAP2K1 | mitogen-activated protein kinase kinase 1 (protein-coding) | hotspot, damaging, copy_number\nMAP2K2 | mitogen-activated protein kinase kinase 2 (protein-coding) | copy_number\nMAPK1 | mitogen-activated protein kinase 1 (protein-coding) | damaging, copy_number\nMAPK3 | mitogen-activated protein kinase 3 (protein-coding) | damaging, copy_number\nMCL1 | MCL1 apoptosis regulator, BCL2 family member (protein-coding) | damaging, copy_number\nMET | MET proto-oncogene, receptor tyrosine kinase (protein-coding) | hotspot, damaging, copy_number\nMTOR | mechanistic target of rapamycin kinase (protein-coding) | hotspot, damaging, copy_number\nNF1 | neurofibromin 1 (protein-coding) | hotspot, damaging, copy_number\nNRAS | NRAS proto-oncogene, GTPase (protein-coding) | hotspot, damaging, copy_number\nNRG1 | neuregulin 1 (protein-coding) | damaging, copy_number\nPIK3CA | phosphatidylinositol-4,5-bisphosphate 3-kinase catalytic subunit alpha (protein-coding) | hotspot, damaging, copy_number\nPIK3CB | phosphatidylinositol-4,5-bisphosphate 3-kinase catalytic subunit beta (protein-coding) | hotspot, damaging, copy_number\nPIK3R1 | phosphoinositide-3-kinase regulatory subunit 1 (protein-coding) | hotspot, damaging, copy_number\nPTEN | phosphatase and tensin homolog (protein-coding) | hotspot, damaging, copy_number\nPTPN11 | protein tyrosine phosphatase non-receptor type 11 (protein-coding) | hotspot, damaging, copy_number\nRAF1 | Raf-1 proto-oncogene, serine/threonine kinase (protein-coding) | hotspot, damaging, copy_number\nRB1 | RB transcriptional corepressor 1 (protein-coding) | hotspot, damaging, copy_number\nRET | ret proto-oncogene (protein-coding) | hotspot, damaging, copy_number\nRICTOR | RPTOR independent companion of MTOR complex 2 (protein-coding) | hotspot, damaging, copy_number\nROS1 | ROS proto-oncogene 1, receptor tyrosine kinase (protein-coding) | damaging, copy_number\nRPTOR | regulatory associated protein of MTOR complex 1 (protein-coding) | damaging, copy_number\nSHC1 | SHC adaptor protein 1 (protein-coding) | damaging, copy_number\nSNAI1 | snail family transcriptional repressor 1 (protein-coding) | damaging, copy_number\nSNAI2 | snail family transcriptional repressor 2 (protein-coding) | damaging, copy_number\nSOS1 | SOS Ras/Rac guanine nucleotide exchange factor 1 (protein-coding) | hotspot, damaging, copy_number\nSRC | SRC proto-oncogene, non-receptor tyrosine kinase (protein-coding) | damaging, copy_number\nSTAT3 | signal transducer and activator of transcription 3 (protein-coding) | hotspot, damaging, copy_number\nSTK11 | serine/threonine kinase 11 (protein-coding) | hotspot, damaging, copy_number\nTGFA | transforming growth factor alpha (protein-coding) | damaging, copy_number\nTP53 | tumor protein p53 (protein-coding) | hotspot, damaging, copy_number\nTWIST1 | twist family bHLH transcription factor 1 (protein-coding) | damaging, copy_number\nVIM | vimentin (protein-coding) | damaging, copy_number\nZEB1 | zinc finger E-box binding homeobox 1 (protein-coding) | damaging, copy_number\nZEB2 | zinc finger E-box binding homeobox 2 (protein-coding) | damaging, copy_number"
+        }
+      ],
+      "allowed": {
+        "AKT1": [
+          "hotspot",
+          "damaging",
+          "copy_number"
+        ],
+        "AKT2": [
+          "damaging",
+          "copy_number"
+        ],
+        "ALK": [
+          "hotspot",
+          "damaging",
+          "copy_number"
+        ],
+        "AREG": [
+          "damaging",
+          "copy_number"
+        ],
+        "AXL": [
+          "damaging",
+          "copy_number"
+        ],
+        "BCL2": [
+          "hotspot",
+          "damaging",
+          "copy_number"
+        ],
+        "BCL2L1": [
+          "damaging",
+          "copy_number"
+        ],
+        "BCL2L11": [
+          "hotspot",
+          "damaging",
+          "copy_number"
+        ],
+        "BRAF": [
+          "hotspot",
+          "damaging",
+          "copy_number"
+        ],
+        "CDH1": [
+          "hotspot",
+          "damaging",
+          "copy_number"
+        ],
+        "CDH2": [
+          "damaging",
+          "copy_number"
+        ],
+        "DUSP6": [
+          "damaging",
+          "copy_number"
+        ],
+        "EGF": [
+          "damaging",
+          "copy_number"
+        ],
+        "EGFR": [
+          "hotspot",
+          "damaging",
+          "copy_number"
+        ],
+        "EPCAM": [
+          "damaging",
+          "copy_number"
+        ],
+        "ERBB2": [
+          "hotspot",
+          "damaging",
+          "copy_number"
+        ],
+        "ERBB3": [
+          "hotspot",
+          "damaging",
+          "copy_number"
+        ],
+        "ERBB4": [
+          "hotspot",
+          "damaging",
+          "copy_number"
+        ],
+        "EREG": [
+          "damaging",
+          "copy_number"
+        ],
+        "FGFR1": [
+          "hotspot",
+          "damaging",
+          "copy_number"
+        ],
+        "FGFR2": [
+          "hotspot",
+          "damaging",
+          "copy_number"
+        ],
+        "FGFR3": [
+          "hotspot",
+          "damaging",
+          "copy_number"
+        ],
+        "GAS6": [
+          "damaging",
+          "copy_number"
+        ],
+        "GRB2": [
+          "damaging",
+          "copy_number"
+        ],
+        "HGF": [
+          "damaging",
+          "copy_number"
+        ],
+        "HRAS": [
+          "hotspot",
+          "damaging",
+          "copy_number"
+        ],
+        "IGF1R": [
+          "damaging",
+          "copy_number"
+        ],
+        "INSR": [
+          "damaging",
+          "copy_number"
+        ],
+        "KEAP1": [
+          "hotspot",
+          "damaging",
+          "copy_number"
+        ],
+        "KRAS": [
+          "hotspot",
+          "damaging",
+          "copy_number"
+        ],
+        "MAP2K1": [
+          "hotspot",
+          "damaging",
+          "copy_number"
+        ],
+        "MAP2K2": [
+          "copy_number"
+        ],
+        "MAPK1": [
+          "damaging",
+          "copy_number"
+        ],
+        "MAPK3": [
+          "damaging",
+          "copy_number"
+        ],
+        "MCL1": [
+          "damaging",
+          "copy_number"
+        ],
+        "MET": [
+          "hotspot",
+          "damaging",
+          "copy_number"
+        ],
+        "MTOR": [
+          "hotspot",
+          "damaging",
+          "copy_number"
+        ],
+        "NF1": [
+          "hotspot",
+          "damaging",
+          "copy_number"
+        ],
+        "NRAS": [
+          "hotspot",
+          "damaging",
+          "copy_number"
+        ],
+        "NRG1": [
+          "damaging",
+          "copy_number"
+        ],
+        "PIK3CA": [
+          "hotspot",
+          "damaging",
+          "copy_number"
+        ],
+        "PIK3CB": [
+          "hotspot",
+          "damaging",
+          "copy_number"
+        ],
+        "PIK3R1": [
+          "hotspot",
+          "damaging",
+          "copy_number"
+        ],
+        "PTEN": [
+          "hotspot",
+          "damaging",
+          "copy_number"
+        ],
+        "PTPN11": [
+          "hotspot",
+          "damaging",
+          "copy_number"
+        ],
+        "RAF1": [
+          "hotspot",
+          "damaging",
+          "copy_number"
+        ],
+        "RB1": [
+          "hotspot",
+          "damaging",
+          "copy_number"
+        ],
+        "RET": [
+          "hotspot",
+          "damaging",
+          "copy_number"
+        ],
+        "RICTOR": [
+          "hotspot",
+          "damaging",
+          "copy_number"
+        ],
+        "ROS1": [
+          "damaging",
+          "copy_number"
+        ],
+        "RPTOR": [
+          "damaging",
+          "copy_number"
+        ],
+        "SHC1": [
+          "damaging",
+          "copy_number"
+        ],
+        "SNAI1": [
+          "damaging",
+          "copy_number"
+        ],
+        "SNAI2": [
+          "damaging",
+          "copy_number"
+        ],
+        "SOS1": [
+          "hotspot",
+          "damaging",
+          "copy_number"
+        ],
+        "SRC": [
+          "damaging",
+          "copy_number"
+        ],
+        "STAT3": [
+          "hotspot",
+          "damaging",
+          "copy_number"
+        ],
+        "STK11": [
+          "hotspot",
+          "damaging",
+          "copy_number"
+        ],
+        "TGFA": [
+          "damaging",
+          "copy_number"
+        ],
+        "TP53": [
+          "hotspot",
+          "damaging",
+          "copy_number"
+        ],
+        "TWIST1": [
+          "damaging",
+          "copy_number"
+        ],
+        "VIM": [
+          "damaging",
+          "copy_number"
+        ],
+        "ZEB1": [
+          "damaging",
+          "copy_number"
+        ],
+        "ZEB2": [
+          "damaging",
+          "copy_number"
+        ]
+      }
+    },
+    "dna_expression": {
+      "messages": [
+        {
+          "role": "system",
+          "content": "You prioritize measurements for a cell-line pharmacogenomics experiment. Follow the JSON schema exactly."
+        },
+        {
+          "role": "user",
+          "content": "Drug: erlotinib. Assay: baseline profiles predict cell-line viability after drug treatment.\nMechanism: EGFR tyrosine kinase inhibitor. Consider receptor dependence, downstream signaling, bypass pathways, and epithelial state.\nMeasurement labels: hotspot = recurrent hotspot mutation summary; damaging = damaging mutation summary; copy_number = relative gene copy number; expression = baseline RNA abundance.\nRank up to 40 distinct gene-measurement pairs from the catalogue below. Aim for 40 when plausible so later training-fold filters can remove unavailable signals. You may rank multiple measurements per gene when justified. Give a short mechanism-based rationale for each. Use only exact gene and measurement names listed together below. Do not cite published PRISM response analyses or drug-treated perturbation screens. Return only a JSON array in descending order, using objects with keys gene, measurement, reason.\n\nAKT1 | AKT serine/threonine kinase 1 (protein-coding) | hotspot, damaging, copy_number, expression\nAKT2 | AKT serine/threonine kinase 2 (protein-coding) | damaging, copy_number, expression\nALK | ALK receptor tyrosine kinase (protein-coding) | hotspot, damaging, copy_number, expression\nAREG | amphiregulin (protein-coding) | damaging, copy_number, expression\nAXL | AXL receptor tyrosine kinase (protein-coding) | damaging, copy_number, expression\nBCL2 | BCL2 apoptosis regulator (protein-coding) | hotspot, damaging, copy_number, expression\nBCL2L1 | BCL2 like 1 (protein-coding) | damaging, copy_number, expression\nBCL2L11 | BCL2 like 11 (protein-coding) | hotspot, damaging, copy_number, expression\nBRAF | B-Raf proto-oncogene, serine/threonine kinase (protein-coding) | hotspot, damaging, copy_number, expression\nCDH1 | cadherin 1 (protein-coding) | hotspot, damaging, copy_number, expression\nCDH2 | cadherin 2 (protein-coding) | damaging, copy_number, expression\nDUSP6 | dual specificity phosphatase 6 (protein-coding) | damaging, copy_number, expression\nEGF | epidermal growth factor (protein-coding) | damaging, copy_number, expression\nEGFR | epidermal growth factor receptor (protein-coding) | hotspot, damaging, copy_number, expression\nEPCAM | epithelial cell adhesion molecule (protein-coding) | damaging, copy_number, expression\nERBB2 | erb-b2 receptor tyrosine kinase 2 (protein-coding) | hotspot, damaging, copy_number, expression\nERBB3 | erb-b2 receptor tyrosine kinase 3 (protein-coding) | hotspot, damaging, copy_number, expression\nERBB4 | erb-b2 receptor tyrosine kinase 4 (protein-coding) | hotspot, damaging, copy_number, expression\nEREG | epiregulin (protein-coding) | damaging, copy_number, expression\nFGFR1 | fibroblast growth factor receptor 1 (protein-coding) | hotspot, damaging, copy_number, expression\nFGFR2 | fibroblast growth factor receptor 2 (protein-coding) | hotspot, damaging, copy_number, expression\nFGFR3 | fibroblast growth factor receptor 3 (protein-coding) | hotspot, damaging, copy_number, expression\nGAS6 | growth arrest specific 6 (protein-coding) | damaging, copy_number, expression\nGRB2 | growth factor receptor bound protein 2 (protein-coding) | damaging, copy_number, expression\nHGF | hepatocyte growth factor (protein-coding) | damaging, copy_number, expression\nHRAS | HRas proto-oncogene, GTPase (protein-coding) | hotspot, damaging, copy_number, expression\nIGF1R | insulin like growth factor 1 receptor (protein-coding) | damaging, copy_number, expression\nINSR | insulin receptor (protein-coding) | damaging, copy_number, expression\nKEAP1 | kelch like ECH associated protein 1 (protein-coding) | hotspot, damaging, copy_number, expression\nKRAS | KRas proto-oncogene, GTPase (protein-coding) | hotspot, damaging, copy_number, expression\nMAP2K1 | mitogen-activated protein kinase kinase 1 (protein-coding) | hotspot, damaging, copy_number, expression\nMAP2K2 | mitogen-activated protein kinase kinase 2 (protein-coding) | copy_number, expression\nMAPK1 | mitogen-activated protein kinase 1 (protein-coding) | damaging, copy_number, expression\nMAPK3 | mitogen-activated protein kinase 3 (protein-coding) | damaging, copy_number, expression\nMCL1 | MCL1 apoptosis regulator, BCL2 family member (protein-coding) | damaging, copy_number, expression\nMET | MET proto-oncogene, receptor tyrosine kinase (protein-coding) | hotspot, damaging, copy_number, expression\nMTOR | mechanistic target of rapamycin kinase (protein-coding) | hotspot, damaging, copy_number, expression\nNF1 | neurofibromin 1 (protein-coding) | hotspot, damaging, copy_number, expression\nNRAS | NRAS proto-oncogene, GTPase (protein-coding) | hotspot, damaging, copy_number, expression\nNRG1 | neuregulin 1 (protein-coding) | damaging, copy_number, expression\nPIK3CA | phosphatidylinositol-4,5-bisphosphate 3-kinase catalytic subunit alpha (protein-coding) | hotspot, damaging, copy_number, expression\nPIK3CB | phosphatidylinositol-4,5-bisphosphate 3-kinase catalytic subunit beta (protein-coding) | hotspot, damaging, copy_number, expression\nPIK3R1 | phosphoinositide-3-kinase regulatory subunit 1 (protein-coding) | hotspot, damaging, copy_number, expression\nPTEN | phosphatase and tensin homolog (protein-coding) | hotspot, damaging, copy_number, expression\nPTPN11 | protein tyrosine phosphatase non-receptor type 11 (protein-coding) | hotspot, damaging, copy_number, expression\nRAF1 | Raf-1 proto-oncogene, serine/threonine kinase (protein-coding) | hotspot, damaging, copy_number, expression\nRB1 | RB transcriptional corepressor 1 (protein-coding) | hotspot, damaging, copy_number, expression\nRET | ret proto-oncogene (protein-coding) | hotspot, damaging, copy_number, expression\nRICTOR | RPTOR independent companion of MTOR complex 2 (protein-coding) | hotspot, damaging, copy_number, expression\nROS1 | ROS proto-oncogene 1, receptor tyrosine kinase (protein-coding) | damaging, copy_number, expression\nRPTOR | regulatory associated protein of MTOR complex 1 (protein-coding) | damaging, copy_number, expression\nSHC1 | SHC adaptor protein 1 (protein-coding) | damaging, copy_number, expression\nSNAI1 | snail family transcriptional repressor 1 (protein-coding) | damaging, copy_number, expression\nSNAI2 | snail family transcriptional repressor 2 (protein-coding) | damaging, copy_number, expression\nSOS1 | SOS Ras/Rac guanine nucleotide exchange factor 1 (protein-coding) | hotspot, damaging, copy_number, expression\nSRC | SRC proto-oncogene, non-receptor tyrosine kinase (protein-coding) | damaging, copy_number, expression\nSTAT3 | signal transducer and activator of transcription 3 (protein-coding) | hotspot, damaging, copy_number, expression\nSTK11 | serine/threonine kinase 11 (protein-coding) | hotspot, damaging, copy_number, expression\nTGFA | transforming growth factor alpha (protein-coding) | damaging, copy_number, expression\nTP53 | tumor protein p53 (protein-coding) | hotspot, damaging, copy_number, expression\nTWIST1 | twist family bHLH transcription factor 1 (protein-coding) | damaging, copy_number, expression\nVIM | vimentin (protein-coding) | damaging, copy_number, expression\nZEB1 | zinc finger E-box binding homeobox 1 (protein-coding) | damaging, copy_number, expression\nZEB2 | zinc finger E-box binding homeobox 2 (protein-coding) | damaging, copy_number, expression"
+        }
+      ],
+      "allowed": {
+        "AKT1": [
+          "hotspot",
+          "damaging",
+          "copy_number",
+          "expression"
+        ],
+        "AKT2": [
+          "damaging",
+          "copy_number",
+          "expression"
+        ],
+        "ALK": [
+          "hotspot",
+          "damaging",
+          "copy_number",
+          "expression"
+        ],
+        "AREG": [
+          "damaging",
+          "copy_number",
+          "expression"
+        ],
+        "AXL": [
+          "damaging",
+          "copy_number",
+          "expression"
+        ],
+        "BCL2": [
+          "hotspot",
+          "damaging",
+          "copy_number",
+          "expression"
+        ],
+        "BCL2L1": [
+          "damaging",
+          "copy_number",
+          "expression"
+        ],
+        "BCL2L11": [
+          "hotspot",
+          "damaging",
+          "copy_number",
+          "expression"
+        ],
+        "BRAF": [
+          "hotspot",
+          "damaging",
+          "copy_number",
+          "expression"
+        ],
+        "CDH1": [
+          "hotspot",
+          "damaging",
+          "copy_number",
+          "expression"
+        ],
+        "CDH2": [
+          "damaging",
+          "copy_number",
+          "expression"
+        ],
+        "DUSP6": [
+          "damaging",
+          "copy_number",
+          "expression"
+        ],
+        "EGF": [
+          "damaging",
+          "copy_number",
+          "expression"
+        ],
+        "EGFR": [
+          "hotspot",
+          "damaging",
+          "copy_number",
+          "expression"
+        ],
+        "EPCAM": [
+          "damaging",
+          "copy_number",
+          "expression"
+        ],
+        "ERBB2": [
+          "hotspot",
+          "damaging",
+          "copy_number",
+          "expression"
+        ],
+        "ERBB3": [
+          "hotspot",
+          "damaging",
+          "copy_number",
+          "expression"
+        ],
+        "ERBB4": [
+          "hotspot",
+          "damaging",
+          "copy_number",
+          "expression"
+        ],
+        "EREG": [
+          "damaging",
+          "copy_number",
+          "expression"
+        ],
+        "FGFR1": [
+          "hotspot",
+          "damaging",
+          "copy_number",
+          "expression"
+        ],
+        "FGFR2": [
+          "hotspot",
+          "damaging",
+          "copy_number",
+          "expression"
+        ],
+        "FGFR3": [
+          "hotspot",
+          "damaging",
+          "copy_number",
+          "expression"
+        ],
+        "GAS6": [
+          "damaging",
+          "copy_number",
+          "expression"
+        ],
+        "GRB2": [
+          "damaging",
+          "copy_number",
+          "expression"
+        ],
+        "HGF": [
+          "damaging",
+          "copy_number",
+          "expression"
+        ],
+        "HRAS": [
+          "hotspot",
+          "damaging",
+          "copy_number",
+          "expression"
+        ],
+        "IGF1R": [
+          "damaging",
+          "copy_number",
+          "expression"
+        ],
+        "INSR": [
+          "damaging",
+          "copy_number",
+          "expression"
+        ],
+        "KEAP1": [
+          "hotspot",
+          "damaging",
+          "copy_number",
+          "expression"
+        ],
+        "KRAS": [
+          "hotspot",
+          "damaging",
+          "copy_number",
+          "expression"
+        ],
+        "MAP2K1": [
+          "hotspot",
+          "damaging",
+          "copy_number",
+          "expression"
+        ],
+        "MAP2K2": [
+          "copy_number",
+          "expression"
+        ],
+        "MAPK1": [
+          "damaging",
+          "copy_number",
+          "expression"
+        ],
+        "MAPK3": [
+          "damaging",
+          "copy_number",
+          "expression"
+        ],
+        "MCL1": [
+          "damaging",
+          "copy_number",
+          "expression"
+        ],
+        "MET": [
+          "hotspot",
+          "damaging",
+          "copy_number",
+          "expression"
+        ],
+        "MTOR": [
+          "hotspot",
+          "damaging",
+          "copy_number",
+          "expression"
+        ],
+        "NF1": [
+          "hotspot",
+          "damaging",
+          "copy_number",
+          "expression"
+        ],
+        "NRAS": [
+          "hotspot",
+          "damaging",
+          "copy_number",
+          "expression"
+        ],
+        "NRG1": [
+          "damaging",
+          "copy_number",
+          "expression"
+        ],
+        "PIK3CA": [
+          "hotspot",
+          "damaging",
+          "copy_number",
+          "expression"
+        ],
+        "PIK3CB": [
+          "hotspot",
+          "damaging",
+          "copy_number",
+          "expression"
+        ],
+        "PIK3R1": [
+          "hotspot",
+          "damaging",
+          "copy_number",
+          "expression"
+        ],
+        "PTEN": [
+          "hotspot",
+          "damaging",
+          "copy_number",
+          "expression"
+        ],
+        "PTPN11": [
+          "hotspot",
+          "damaging",
+          "copy_number",
+          "expression"
+        ],
+        "RAF1": [
+          "hotspot",
+          "damaging",
+          "copy_number",
+          "expression"
+        ],
+        "RB1": [
+          "hotspot",
+          "damaging",
+          "copy_number",
+          "expression"
+        ],
+        "RET": [
+          "hotspot",
+          "damaging",
+          "copy_number",
+          "expression"
+        ],
+        "RICTOR": [
+          "hotspot",
+          "damaging",
+          "copy_number",
+          "expression"
+        ],
+        "ROS1": [
+          "damaging",
+          "copy_number",
+          "expression"
+        ],
+        "RPTOR": [
+          "damaging",
+          "copy_number",
+          "expression"
+        ],
+        "SHC1": [
+          "damaging",
+          "copy_number",
+          "expression"
+        ],
+        "SNAI1": [
+          "damaging",
+          "copy_number",
+          "expression"
+        ],
+        "SNAI2": [
+          "damaging",
+          "copy_number",
+          "expression"
+        ],
+        "SOS1": [
+          "hotspot",
+          "damaging",
+          "copy_number",
+          "expression"
+        ],
+        "SRC": [
+          "damaging",
+          "copy_number",
+          "expression"
+        ],
+        "STAT3": [
+          "hotspot",
+          "damaging",
+          "copy_number",
+          "expression"
+        ],
+        "STK11": [
+          "hotspot",
+          "damaging",
+          "copy_number",
+          "expression"
+        ],
+        "TGFA": [
+          "damaging",
+          "copy_number",
+          "expression"
+        ],
+        "TP53": [
+          "hotspot",
+          "damaging",
+          "copy_number",
+          "expression"
+        ],
+        "TWIST1": [
+          "damaging",
+          "copy_number",
+          "expression"
+        ],
+        "VIM": [
+          "damaging",
+          "copy_number",
+          "expression"
+        ],
+        "ZEB1": [
+          "damaging",
+          "copy_number",
+          "expression"
+        ],
+        "ZEB2": [
+          "damaging",
+          "copy_number",
+          "expression"
+        ]
+      }
+    }
+  },
+  "paclitaxel": {
+    "dna": {
+      "messages": [
+        {
+          "role": "system",
+          "content": "You prioritize measurements for a cell-line pharmacogenomics experiment. Follow the JSON schema exactly."
+        },
+        {
+          "role": "user",
+          "content": "Drug: paclitaxel. Assay: baseline profiles predict cell-line viability after drug treatment.\nMechanism: Microtubule stabilizer that disrupts normal spindle dynamics. Consider mitotic state, drug transport, and apoptosis.\nMeasurement labels: hotspot = recurrent hotspot mutation summary; damaging = damaging mutation summary; copy_number = relative gene copy number; expression = baseline RNA abundance.\nRank up to 40 distinct gene-measurement pairs from the catalogue below. Aim for 40 when plausible so later training-fold filters can remove unavailable signals. You may rank multiple measurements per gene when justified. Give a short mechanism-based rationale for each. Use only exact gene and measurement names listed together below. Do not cite published PRISM response analyses or drug-treated perturbation screens. Return only a JSON array in descending order, using objects with keys gene, measurement, reason.\n\nABCB1 | ATP binding cassette subfamily B member 1 (protein-coding) | damaging, copy_number\nABCC1 | ATP binding cassette subfamily C member 1 (ABCC1 blood group) (protein-coding) | damaging, copy_number\nABCG2 | ATP binding cassette subfamily G member 2 (JR blood group) (protein-coding) | damaging, copy_number\nAURKA | aurora kinase A (protein-coding) | damaging, copy_number\nAURKB | aurora kinase B (protein-coding) | damaging, copy_number\nBAK1 | BCL2 antagonist/killer 1 (protein-coding) | damaging, copy_number\nBAX | BCL2 associated X, apoptosis regulator (protein-coding) | damaging, copy_number\nBCL2 | BCL2 apoptosis regulator (protein-coding) | hotspot, damaging, copy_number\nBCL2L1 | BCL2 like 1 (protein-coding) | damaging, copy_number\nBIRC5 | baculoviral IAP repeat containing 5 (protein-coding) | damaging, copy_number\nBUB1 | BUB1 mitotic checkpoint serine/threonine kinase (protein-coding) | damaging, copy_number\nBUB1B | BUB1 mitotic checkpoint serine/threonine kinase B (protein-coding) | damaging, copy_number\nBUB3 | BUB3 mitotic checkpoint protein (protein-coding) | damaging, copy_number\nCASP3 | caspase 3 (protein-coding) | damaging, copy_number\nCCNB1 | cyclin B1 (protein-coding) | damaging, copy_number\nCDC20 | cell division cycle 20 (protein-coding) | damaging, copy_number\nCDC25C | cell division cycle 25C (protein-coding) | damaging, copy_number\nCDK1 | cyclin dependent kinase 1 (protein-coding) | damaging, copy_number\nCDKN1A | cyclin dependent kinase inhibitor 1A (protein-coding) | damaging, copy_number\nCENPE | centromere protein E (protein-coding) | damaging, copy_number\nCENPF | centromere protein F (protein-coding) | damaging, copy_number\nDYNC1H1 | dynein cytoplasmic 1 heavy chain 1 (protein-coding) | damaging, copy_number\nFZR1 | fizzy and cell division cycle 20 related 1 (protein-coding) | damaging, copy_number\nKIF11 | kinesin family member 11 (protein-coding) | damaging, copy_number\nKIF18A | kinesin family member 18A (protein-coding) | damaging, copy_number\nKIF20A | kinesin family member 20A (protein-coding) | damaging, copy_number\nKIF2C | kinesin family member 2C (protein-coding) | damaging, copy_number\nMAD1L1 | mitotic arrest deficient 1 like 1 (protein-coding) | damaging, copy_number\nMAD2L1 | mitotic arrest deficient 2 like 1 (protein-coding) | damaging, copy_number\nMAP2 | microtubule associated protein 2 (protein-coding) | damaging, copy_number\nMAP4 | microtubule associated protein 4 (protein-coding) | damaging, copy_number\nMAPT | microtubule associated protein tau (protein-coding) | damaging, copy_number\nMCL1 | MCL1 apoptosis regulator, BCL2 family member (protein-coding) | damaging, copy_number\nNDC80 | NDC80 kinetochore complex component (protein-coding) | damaging, copy_number\nNR1I2 | nuclear receptor subfamily 1 group I member 2 (protein-coding) | damaging, copy_number\nNUF2 | NUF2 component of NDC80 kinetochore complex (protein-coding) | damaging, copy_number\nNUMA1 | nuclear mitotic apparatus protein 1 (protein-coding) | damaging, copy_number\nPLK1 | polo like kinase 1 (protein-coding) | damaging, copy_number\nSTMN1 | stathmin 1 (protein-coding) | damaging, copy_number\nTP53 | tumor protein p53 (protein-coding) | hotspot, damaging, copy_number\nTPX2 | TPX2 microtubule nucleation factor (protein-coding) | damaging, copy_number\nTTK | TTK protein kinase (protein-coding) | damaging, copy_number\nTUBA1A | tubulin alpha 1a (protein-coding) | damaging, copy_number\nTUBA1B | tubulin alpha 1b (protein-coding) | damaging, copy_number\nTUBA1C | tubulin alpha 1c (protein-coding) | damaging, copy_number\nTUBA4A | tubulin alpha 4a (protein-coding) | damaging, copy_number\nTUBB | tubulin beta class I (protein-coding) | damaging, copy_number\nTUBB1 | tubulin beta 1 class VI (protein-coding) | damaging, copy_number\nTUBB2A | tubulin beta 2A class IIa (protein-coding) | copy_number\nTUBB2B | tubulin beta 2B class IIb (protein-coding) | copy_number\nTUBB3 | tubulin beta 3 class III (protein-coding) | damaging, copy_number\nTUBB4A | tubulin beta 4A class IVa (protein-coding) | damaging, copy_number\nTUBB4B | tubulin beta 4B class IVb (protein-coding) | damaging, copy_number\nTUBB6 | tubulin beta 6 class V (protein-coding) | damaging, copy_number"
+        }
+      ],
+      "allowed": {
+        "ABCB1": [
+          "damaging",
+          "copy_number"
+        ],
+        "ABCC1": [
+          "damaging",
+          "copy_number"
+        ],
+        "ABCG2": [
+          "damaging",
+          "copy_number"
+        ],
+        "AURKA": [
+          "damaging",
+          "copy_number"
+        ],
+        "AURKB": [
+          "damaging",
+          "copy_number"
+        ],
+        "BAK1": [
+          "damaging",
+          "copy_number"
+        ],
+        "BAX": [
+          "damaging",
+          "copy_number"
+        ],
+        "BCL2": [
+          "hotspot",
+          "damaging",
+          "copy_number"
+        ],
+        "BCL2L1": [
+          "damaging",
+          "copy_number"
+        ],
+        "BIRC5": [
+          "damaging",
+          "copy_number"
+        ],
+        "BUB1": [
+          "damaging",
+          "copy_number"
+        ],
+        "BUB1B": [
+          "damaging",
+          "copy_number"
+        ],
+        "BUB3": [
+          "damaging",
+          "copy_number"
+        ],
+        "CASP3": [
+          "damaging",
+          "copy_number"
+        ],
+        "CCNB1": [
+          "damaging",
+          "copy_number"
+        ],
+        "CDC20": [
+          "damaging",
+          "copy_number"
+        ],
+        "CDC25C": [
+          "damaging",
+          "copy_number"
+        ],
+        "CDK1": [
+          "damaging",
+          "copy_number"
+        ],
+        "CDKN1A": [
+          "damaging",
+          "copy_number"
+        ],
+        "CENPE": [
+          "damaging",
+          "copy_number"
+        ],
+        "CENPF": [
+          "damaging",
+          "copy_number"
+        ],
+        "DYNC1H1": [
+          "damaging",
+          "copy_number"
+        ],
+        "FZR1": [
+          "damaging",
+          "copy_number"
+        ],
+        "KIF11": [
+          "damaging",
+          "copy_number"
+        ],
+        "KIF18A": [
+          "damaging",
+          "copy_number"
+        ],
+        "KIF20A": [
+          "damaging",
+          "copy_number"
+        ],
+        "KIF2C": [
+          "damaging",
+          "copy_number"
+        ],
+        "MAD1L1": [
+          "damaging",
+          "copy_number"
+        ],
+        "MAD2L1": [
+          "damaging",
+          "copy_number"
+        ],
+        "MAP2": [
+          "damaging",
+          "copy_number"
+        ],
+        "MAP4": [
+          "damaging",
+          "copy_number"
+        ],
+        "MAPT": [
+          "damaging",
+          "copy_number"
+        ],
+        "MCL1": [
+          "damaging",
+          "copy_number"
+        ],
+        "NDC80": [
+          "damaging",
+          "copy_number"
+        ],
+        "NR1I2": [
+          "damaging",
+          "copy_number"
+        ],
+        "NUF2": [
+          "damaging",
+          "copy_number"
+        ],
+        "NUMA1": [
+          "damaging",
+          "copy_number"
+        ],
+        "PLK1": [
+          "damaging",
+          "copy_number"
+        ],
+        "STMN1": [
+          "damaging",
+          "copy_number"
+        ],
+        "TP53": [
+          "hotspot",
+          "damaging",
+          "copy_number"
+        ],
+        "TPX2": [
+          "damaging",
+          "copy_number"
+        ],
+        "TTK": [
+          "damaging",
+          "copy_number"
+        ],
+        "TUBA1A": [
+          "damaging",
+          "copy_number"
+        ],
+        "TUBA1B": [
+          "damaging",
+          "copy_number"
+        ],
+        "TUBA1C": [
+          "damaging",
+          "copy_number"
+        ],
+        "TUBA4A": [
+          "damaging",
+          "copy_number"
+        ],
+        "TUBB": [
+          "damaging",
+          "copy_number"
+        ],
+        "TUBB1": [
+          "damaging",
+          "copy_number"
+        ],
+        "TUBB2A": [
+          "copy_number"
+        ],
+        "TUBB2B": [
+          "copy_number"
+        ],
+        "TUBB3": [
+          "damaging",
+          "copy_number"
+        ],
+        "TUBB4A": [
+          "damaging",
+          "copy_number"
+        ],
+        "TUBB4B": [
+          "damaging",
+          "copy_number"
+        ],
+        "TUBB6": [
+          "damaging",
+          "copy_number"
+        ]
+      }
+    },
+    "dna_expression": {
+      "messages": [
+        {
+          "role": "system",
+          "content": "You prioritize measurements for a cell-line pharmacogenomics experiment. Follow the JSON schema exactly."
+        },
+        {
+          "role": "user",
+          "content": "Drug: paclitaxel. Assay: baseline profiles predict cell-line viability after drug treatment.\nMechanism: Microtubule stabilizer that disrupts normal spindle dynamics. Consider mitotic state, drug transport, and apoptosis.\nMeasurement labels: hotspot = recurrent hotspot mutation summary; damaging = damaging mutation summary; copy_number = relative gene copy number; expression = baseline RNA abundance.\nRank up to 40 distinct gene-measurement pairs from the catalogue below. Aim for 40 when plausible so later training-fold filters can remove unavailable signals. You may rank multiple measurements per gene when justified. Give a short mechanism-based rationale for each. Use only exact gene and measurement names listed together below. Do not cite published PRISM response analyses or drug-treated perturbation screens. Return only a JSON array in descending order, using objects with keys gene, measurement, reason.\n\nABCB1 | ATP binding cassette subfamily B member 1 (protein-coding) | damaging, copy_number, expression\nABCC1 | ATP binding cassette subfamily C member 1 (ABCC1 blood group) (protein-coding) | damaging, copy_number, expression\nABCG2 | ATP binding cassette subfamily G member 2 (JR blood group) (protein-coding) | damaging, copy_number, expression\nAURKA | aurora kinase A (protein-coding) | damaging, copy_number, expression\nAURKB | aurora kinase B (protein-coding) | damaging, copy_number, expression\nBAK1 | BCL2 antagonist/killer 1 (protein-coding) | damaging, copy_number, expression\nBAX | BCL2 associated X, apoptosis regulator (protein-coding) | damaging, copy_number, expression\nBCL2 | BCL2 apoptosis regulator (protein-coding) | hotspot, damaging, copy_number, expression\nBCL2L1 | BCL2 like 1 (protein-coding) | damaging, copy_number, expression\nBIRC5 | baculoviral IAP repeat containing 5 (protein-coding) | damaging, copy_number, expression\nBUB1 | BUB1 mitotic checkpoint serine/threonine kinase (protein-coding) | damaging, copy_number, expression\nBUB1B | BUB1 mitotic checkpoint serine/threonine kinase B (protein-coding) | damaging, copy_number, expression\nBUB3 | BUB3 mitotic checkpoint protein (protein-coding) | damaging, copy_number, expression\nCASP3 | caspase 3 (protein-coding) | damaging, copy_number, expression\nCCNB1 | cyclin B1 (protein-coding) | damaging, copy_number, expression\nCDC20 | cell division cycle 20 (protein-coding) | damaging, copy_number, expression\nCDC25C | cell division cycle 25C (protein-coding) | damaging, copy_number, expression\nCDK1 | cyclin dependent kinase 1 (protein-coding) | damaging, copy_number, expression\nCDKN1A | cyclin dependent kinase inhibitor 1A (protein-coding) | damaging, copy_number, expression\nCENPE | centromere protein E (protein-coding) | damaging, copy_number, expression\nCENPF | centromere protein F (protein-coding) | damaging, copy_number, expression\nDYNC1H1 | dynein cytoplasmic 1 heavy chain 1 (protein-coding) | damaging, copy_number, expression\nFZR1 | fizzy and cell division cycle 20 related 1 (protein-coding) | damaging, copy_number, expression\nKIF11 | kinesin family member 11 (protein-coding) | damaging, copy_number, expression\nKIF18A | kinesin family member 18A (protein-coding) | damaging, copy_number, expression\nKIF20A | kinesin family member 20A (protein-coding) | damaging, copy_number, expression\nKIF2C | kinesin family member 2C (protein-coding) | damaging, copy_number, expression\nMAD1L1 | mitotic arrest deficient 1 like 1 (protein-coding) | damaging, copy_number, expression\nMAD2L1 | mitotic arrest deficient 2 like 1 (protein-coding) | damaging, copy_number, expression\nMAP2 | microtubule associated protein 2 (protein-coding) | damaging, copy_number, expression\nMAP4 | microtubule associated protein 4 (protein-coding) | damaging, copy_number, expression\nMAPT | microtubule associated protein tau (protein-coding) | damaging, copy_number, expression\nMCL1 | MCL1 apoptosis regulator, BCL2 family member (protein-coding) | damaging, copy_number, expression\nNDC80 | NDC80 kinetochore complex component (protein-coding) | damaging, copy_number, expression\nNR1I2 | nuclear receptor subfamily 1 group I member 2 (protein-coding) | damaging, copy_number, expression\nNUF2 | NUF2 component of NDC80 kinetochore complex (protein-coding) | damaging, copy_number, expression\nNUMA1 | nuclear mitotic apparatus protein 1 (protein-coding) | damaging, copy_number, expression\nPLK1 | polo like kinase 1 (protein-coding) | damaging, copy_number, expression\nSTMN1 | stathmin 1 (protein-coding) | damaging, copy_number, expression\nTP53 | tumor protein p53 (protein-coding) | hotspot, damaging, copy_number, expression\nTPX2 | TPX2 microtubule nucleation factor (protein-coding) | damaging, copy_number, expression\nTTK | TTK protein kinase (protein-coding) | damaging, copy_number, expression\nTUBA1A | tubulin alpha 1a (protein-coding) | damaging, copy_number, expression\nTUBA1B | tubulin alpha 1b (protein-coding) | damaging, copy_number, expression\nTUBA1C | tubulin alpha 1c (protein-coding) | damaging, copy_number, expression\nTUBA4A | tubulin alpha 4a (protein-coding) | damaging, copy_number, expression\nTUBB | tubulin beta class I (protein-coding) | damaging, copy_number, expression\nTUBB1 | tubulin beta 1 class VI (protein-coding) | damaging, copy_number, expression\nTUBB2A | tubulin beta 2A class IIa (protein-coding) | copy_number, expression\nTUBB2B | tubulin beta 2B class IIb (protein-coding) | copy_number, expression\nTUBB3 | tubulin beta 3 class III (protein-coding) | damaging, copy_number, expression\nTUBB4A | tubulin beta 4A class IVa (protein-coding) | damaging, copy_number, expression\nTUBB4B | tubulin beta 4B class IVb (protein-coding) | damaging, copy_number, expression\nTUBB6 | tubulin beta 6 class V (protein-coding) | damaging, copy_number, expression"
+        }
+      ],
+      "allowed": {
+        "ABCB1": [
+          "damaging",
+          "copy_number",
+          "expression"
+        ],
+        "ABCC1": [
+          "damaging",
+          "copy_number",
+          "expression"
+        ],
+        "ABCG2": [
+          "damaging",
+          "copy_number",
+          "expression"
+        ],
+        "AURKA": [
+          "damaging",
+          "copy_number",
+          "expression"
+        ],
+        "AURKB": [
+          "damaging",
+          "copy_number",
+          "expression"
+        ],
+        "BAK1": [
+          "damaging",
+          "copy_number",
+          "expression"
+        ],
+        "BAX": [
+          "damaging",
+          "copy_number",
+          "expression"
+        ],
+        "BCL2": [
+          "hotspot",
+          "damaging",
+          "copy_number",
+          "expression"
+        ],
+        "BCL2L1": [
+          "damaging",
+          "copy_number",
+          "expression"
+        ],
+        "BIRC5": [
+          "damaging",
+          "copy_number",
+          "expression"
+        ],
+        "BUB1": [
+          "damaging",
+          "copy_number",
+          "expression"
+        ],
+        "BUB1B": [
+          "damaging",
+          "copy_number",
+          "expression"
+        ],
+        "BUB3": [
+          "damaging",
+          "copy_number",
+          "expression"
+        ],
+        "CASP3": [
+          "damaging",
+          "copy_number",
+          "expression"
+        ],
+        "CCNB1": [
+          "damaging",
+          "copy_number",
+          "expression"
+        ],
+        "CDC20": [
+          "damaging",
+          "copy_number",
+          "expression"
+        ],
+        "CDC25C": [
+          "damaging",
+          "copy_number",
+          "expression"
+        ],
+        "CDK1": [
+          "damaging",
+          "copy_number",
+          "expression"
+        ],
+        "CDKN1A": [
+          "damaging",
+          "copy_number",
+          "expression"
+        ],
+        "CENPE": [
+          "damaging",
+          "copy_number",
+          "expression"
+        ],
+        "CENPF": [
+          "damaging",
+          "copy_number",
+          "expression"
+        ],
+        "DYNC1H1": [
+          "damaging",
+          "copy_number",
+          "expression"
+        ],
+        "FZR1": [
+          "damaging",
+          "copy_number",
+          "expression"
+        ],
+        "KIF11": [
+          "damaging",
+          "copy_number",
+          "expression"
+        ],
+        "KIF18A": [
+          "damaging",
+          "copy_number",
+          "expression"
+        ],
+        "KIF20A": [
+          "damaging",
+          "copy_number",
+          "expression"
+        ],
+        "KIF2C": [
+          "damaging",
+          "copy_number",
+          "expression"
+        ],
+        "MAD1L1": [
+          "damaging",
+          "copy_number",
+          "expression"
+        ],
+        "MAD2L1": [
+          "damaging",
+          "copy_number",
+          "expression"
+        ],
+        "MAP2": [
+          "damaging",
+          "copy_number",
+          "expression"
+        ],
+        "MAP4": [
+          "damaging",
+          "copy_number",
+          "expression"
+        ],
+        "MAPT": [
+          "damaging",
+          "copy_number",
+          "expression"
+        ],
+        "MCL1": [
+          "damaging",
+          "copy_number",
+          "expression"
+        ],
+        "NDC80": [
+          "damaging",
+          "copy_number",
+          "expression"
+        ],
+        "NR1I2": [
+          "damaging",
+          "copy_number",
+          "expression"
+        ],
+        "NUF2": [
+          "damaging",
+          "copy_number",
+          "expression"
+        ],
+        "NUMA1": [
+          "damaging",
+          "copy_number",
+          "expression"
+        ],
+        "PLK1": [
+          "damaging",
+          "copy_number",
+          "expression"
+        ],
+        "STMN1": [
+          "damaging",
+          "copy_number",
+          "expression"
+        ],
+        "TP53": [
+          "hotspot",
+          "damaging",
+          "copy_number",
+          "expression"
+        ],
+        "TPX2": [
+          "damaging",
+          "copy_number",
+          "expression"
+        ],
+        "TTK": [
+          "damaging",
+          "copy_number",
+          "expression"
+        ],
+        "TUBA1A": [
+          "damaging",
+          "copy_number",
+          "expression"
+        ],
+        "TUBA1B": [
+          "damaging",
+          "copy_number",
+          "expression"
+        ],
+        "TUBA1C": [
+          "damaging",
+          "copy_number",
+          "expression"
+        ],
+        "TUBA4A": [
+          "damaging",
+          "copy_number",
+          "expression"
+        ],
+        "TUBB": [
+          "damaging",
+          "copy_number",
+          "expression"
+        ],
+        "TUBB1": [
+          "damaging",
+          "copy_number",
+          "expression"
+        ],
+        "TUBB2A": [
+          "copy_number",
+          "expression"
+        ],
+        "TUBB2B": [
+          "copy_number",
+          "expression"
+        ],
+        "TUBB3": [
+          "damaging",
+          "copy_number",
+          "expression"
+        ],
+        "TUBB4A": [
+          "damaging",
+          "copy_number",
+          "expression"
+        ],
+        "TUBB4B": [
+          "damaging",
+          "copy_number",
+          "expression"
+        ],
+        "TUBB6": [
+          "damaging",
+          "copy_number",
+          "expression"
+        ]
+      }
+    }
+  },
+  "disulfiram": {
+    "dna": {
+      "messages": [
+        {
+          "role": "system",
+          "content": "You prioritize measurements for a cell-line pharmacogenomics experiment. Follow the JSON schema exactly."
+        },
+        {
+          "role": "user",
+          "content": "Drug: disulfiram. Assay: baseline profiles predict cell-line viability after drug treatment.\nMechanism: Repurposed aldehyde dehydrogenase inhibitor with several reported cellular activities. Consider metal homeostasis, redox state, and protein turnover as hypotheses.\nMeasurement labels: hotspot = recurrent hotspot mutation summary; damaging = damaging mutation summary; copy_number = relative gene copy number; expression = baseline RNA abundance.\nRank up to 40 distinct gene-measurement pairs from the catalogue below. Aim for 40 when plausible so later training-fold filters can remove unavailable signals. You may rank multiple measurements per gene when justified. Give a short mechanism-based rationale for each. Use only exact gene and measurement names listed together below. Do not cite published PRISM response analyses or drug-treated perturbation screens. Return only a JSON array in descending order, using objects with keys gene, measurement, reason.\n\nABCB1 | ATP binding cassette subfamily B member 1 (protein-coding) | damaging, copy_number\nALDH1A1 | aldehyde dehydrogenase 1 family member A1 (protein-coding) | damaging, copy_number\nALDH1A2 | aldehyde dehydrogenase 1 family member A2 (protein-coding) | damaging, copy_number\nALDH1A3 | aldehyde dehydrogenase 1 family member A3 (protein-coding) | damaging, copy_number\nALDH2 | aldehyde dehydrogenase 2 family member (protein-coding) | damaging, copy_number\nALDH3A1 | aldehyde dehydrogenase 3 family member A1 (protein-coding) | damaging, copy_number\nALDH3B1 | aldehyde dehydrogenase 3 family member B1 (protein-coding) | damaging, copy_number\nATF4 | activating transcription factor 4 (protein-coding) | damaging, copy_number\nATOX1 | antioxidant 1 copper chaperone (protein-coding) | copy_number\nATP7A | ATPase copper transporting alpha (protein-coding) | damaging, copy_number\nATP7B | ATPase copper transporting beta (protein-coding) | damaging, copy_number\nCAT | catalase (protein-coding) | damaging, copy_number\nCCS | copper chaperone for superoxide dismutase (protein-coding) | damaging, copy_number\nCOMMD1 | copper metabolism domain containing 1 (protein-coding) | damaging, copy_number\nCP | ceruloplasmin (protein-coding) | damaging, copy_number\nDBH | dopamine beta-hydroxylase (protein-coding) | damaging, copy_number\nDDIT3 | DNA damage inducible transcript 3 (protein-coding) | damaging, copy_number\nDLAT | dihydrolipoamide S-acetyltransferase (protein-coding) | damaging, copy_number\nDLD | dihydrolipoamide dehydrogenase (protein-coding) | damaging, copy_number\nFDX1 | ferredoxin 1 (protein-coding) | damaging, copy_number\nGCLC | glutamate-cysteine ligase catalytic subunit (protein-coding) | damaging, copy_number\nGCLM | glutamate-cysteine ligase modifier subunit (protein-coding) | damaging, copy_number\nGPX1 | glutathione peroxidase 1 (protein-coding) | damaging, copy_number\nGPX4 | glutathione peroxidase 4 (protein-coding) | damaging, copy_number\nGSR | glutathione-disulfide reductase (protein-coding) | damaging, copy_number\nHMOX1 | heme oxygenase 1 (protein-coding) | damaging, copy_number\nHSPA5 | heat shock protein family A (Hsp70) member 5 (protein-coding) | damaging, copy_number\nKEAP1 | kelch like ECH associated protein 1 (protein-coding) | hotspot, damaging, copy_number\nLIAS | lipoic acid synthetase (protein-coding) | damaging, copy_number\nMT1A | metallothionein 1A (protein-coding) | copy_number\nMT1B | metallothionein 1B (protein-coding) | damaging, copy_number\nMT1E | metallothionein 1E (protein-coding) | damaging, copy_number\nMT1F | metallothionein 1F (protein-coding) | copy_number\nMT1G | metallothionein 1G (protein-coding) | damaging, copy_number\nMT1H | metallothionein 1H (protein-coding) | copy_number\nMT1M | metallothionein 1M (protein-coding) | damaging, copy_number\nMT1X | metallothionein 1X (protein-coding) | copy_number\nMT2A | metallothionein 2A (protein-coding) | damaging, copy_number\nMT3 | metallothionein 3 (protein-coding) | damaging, copy_number\nMTF1 | metal regulatory transcription factor 1 (protein-coding) | damaging, copy_number\nNFE2L2 | NFE2 like bZIP transcription factor 2 (protein-coding) | hotspot, damaging, copy_number\nNPLOC4 | NPL4 homolog, ubiquitin recognition factor (protein-coding) | damaging, copy_number\nNQO1 | NAD(P)H quinone dehydrogenase 1 (protein-coding) | copy_number\nPDHA1 | pyruvate dehydrogenase E1 subunit alpha 1 (protein-coding) | copy_number\nPDHB | pyruvate dehydrogenase E1 subunit beta (protein-coding) | copy_number\nPSMB5 | proteasome 20S subunit beta 5 (protein-coding) | damaging, copy_number\nPSMD1 | proteasome 26S subunit, non-ATPase 1 (protein-coding) | damaging, copy_number\nSLC31A1 | solute carrier family 31 member 1 (protein-coding) | damaging, copy_number\nSOD1 | superoxide dismutase 1 (protein-coding) | damaging, copy_number\nSOD2 | superoxide dismutase 2 (protein-coding) | damaging\nSQSTM1 | sequestosome 1 (protein-coding) | damaging, copy_number\nTXN | thioredoxin (protein-coding) | copy_number\nTXNRD1 | thioredoxin reductase 1 (protein-coding) | damaging, copy_number\nUFD1 | ubiquitin recognition factor in ER associated degradation 1 (protein-coding) | copy_number\nVCP | valosin containing protein (protein-coding) | damaging, copy_number"
+        }
+      ],
+      "allowed": {
+        "ABCB1": [
+          "damaging",
+          "copy_number"
+        ],
+        "ALDH1A1": [
+          "damaging",
+          "copy_number"
+        ],
+        "ALDH1A2": [
+          "damaging",
+          "copy_number"
+        ],
+        "ALDH1A3": [
+          "damaging",
+          "copy_number"
+        ],
+        "ALDH2": [
+          "damaging",
+          "copy_number"
+        ],
+        "ALDH3A1": [
+          "damaging",
+          "copy_number"
+        ],
+        "ALDH3B1": [
+          "damaging",
+          "copy_number"
+        ],
+        "ATF4": [
+          "damaging",
+          "copy_number"
+        ],
+        "ATOX1": [
+          "copy_number"
+        ],
+        "ATP7A": [
+          "damaging",
+          "copy_number"
+        ],
+        "ATP7B": [
+          "damaging",
+          "copy_number"
+        ],
+        "CAT": [
+          "damaging",
+          "copy_number"
+        ],
+        "CCS": [
+          "damaging",
+          "copy_number"
+        ],
+        "COMMD1": [
+          "damaging",
+          "copy_number"
+        ],
+        "CP": [
+          "damaging",
+          "copy_number"
+        ],
+        "DBH": [
+          "damaging",
+          "copy_number"
+        ],
+        "DDIT3": [
+          "damaging",
+          "copy_number"
+        ],
+        "DLAT": [
+          "damaging",
+          "copy_number"
+        ],
+        "DLD": [
+          "damaging",
+          "copy_number"
+        ],
+        "FDX1": [
+          "damaging",
+          "copy_number"
+        ],
+        "GCLC": [
+          "damaging",
+          "copy_number"
+        ],
+        "GCLM": [
+          "damaging",
+          "copy_number"
+        ],
+        "GPX1": [
+          "damaging",
+          "copy_number"
+        ],
+        "GPX4": [
+          "damaging",
+          "copy_number"
+        ],
+        "GSR": [
+          "damaging",
+          "copy_number"
+        ],
+        "HMOX1": [
+          "damaging",
+          "copy_number"
+        ],
+        "HSPA5": [
+          "damaging",
+          "copy_number"
+        ],
+        "KEAP1": [
+          "hotspot",
+          "damaging",
+          "copy_number"
+        ],
+        "LIAS": [
+          "damaging",
+          "copy_number"
+        ],
+        "MT1A": [
+          "copy_number"
+        ],
+        "MT1B": [
+          "damaging",
+          "copy_number"
+        ],
+        "MT1E": [
+          "damaging",
+          "copy_number"
+        ],
+        "MT1F": [
+          "copy_number"
+        ],
+        "MT1G": [
+          "damaging",
+          "copy_number"
+        ],
+        "MT1H": [
+          "copy_number"
+        ],
+        "MT1M": [
+          "damaging",
+          "copy_number"
+        ],
+        "MT1X": [
+          "copy_number"
+        ],
+        "MT2A": [
+          "damaging",
+          "copy_number"
+        ],
+        "MT3": [
+          "damaging",
+          "copy_number"
+        ],
+        "MTF1": [
+          "damaging",
+          "copy_number"
+        ],
+        "NFE2L2": [
+          "hotspot",
+          "damaging",
+          "copy_number"
+        ],
+        "NPLOC4": [
+          "damaging",
+          "copy_number"
+        ],
+        "NQO1": [
+          "copy_number"
+        ],
+        "PDHA1": [
+          "copy_number"
+        ],
+        "PDHB": [
+          "copy_number"
+        ],
+        "PSMB5": [
+          "damaging",
+          "copy_number"
+        ],
+        "PSMD1": [
+          "damaging",
+          "copy_number"
+        ],
+        "SLC31A1": [
+          "damaging",
+          "copy_number"
+        ],
+        "SOD1": [
+          "damaging",
+          "copy_number"
+        ],
+        "SOD2": [
+          "damaging"
+        ],
+        "SQSTM1": [
+          "damaging",
+          "copy_number"
+        ],
+        "TXN": [
+          "copy_number"
+        ],
+        "TXNRD1": [
+          "damaging",
+          "copy_number"
+        ],
+        "UFD1": [
+          "copy_number"
+        ],
+        "VCP": [
+          "damaging",
+          "copy_number"
+        ]
+      }
+    },
+    "dna_expression": {
+      "messages": [
+        {
+          "role": "system",
+          "content": "You prioritize measurements for a cell-line pharmacogenomics experiment. Follow the JSON schema exactly."
+        },
+        {
+          "role": "user",
+          "content": "Drug: disulfiram. Assay: baseline profiles predict cell-line viability after drug treatment.\nMechanism: Repurposed aldehyde dehydrogenase inhibitor with several reported cellular activities. Consider metal homeostasis, redox state, and protein turnover as hypotheses.\nMeasurement labels: hotspot = recurrent hotspot mutation summary; damaging = damaging mutation summary; copy_number = relative gene copy number; expression = baseline RNA abundance.\nRank up to 40 distinct gene-measurement pairs from the catalogue below. Aim for 40 when plausible so later training-fold filters can remove unavailable signals. You may rank multiple measurements per gene when justified. Give a short mechanism-based rationale for each. Use only exact gene and measurement names listed together below. Do not cite published PRISM response analyses or drug-treated perturbation screens. Return only a JSON array in descending order, using objects with keys gene, measurement, reason.\n\nABCB1 | ATP binding cassette subfamily B member 1 (protein-coding) | damaging, copy_number, expression\nALDH1A1 | aldehyde dehydrogenase 1 family member A1 (protein-coding) | damaging, copy_number, expression\nALDH1A2 | aldehyde dehydrogenase 1 family member A2 (protein-coding) | damaging, copy_number, expression\nALDH1A3 | aldehyde dehydrogenase 1 family member A3 (protein-coding) | damaging, copy_number, expression\nALDH2 | aldehyde dehydrogenase 2 family member (protein-coding) | damaging, copy_number, expression\nALDH3A1 | aldehyde dehydrogenase 3 family member A1 (protein-coding) | damaging, copy_number, expression\nALDH3B1 | aldehyde dehydrogenase 3 family member B1 (protein-coding) | damaging, copy_number, expression\nATF4 | activating transcription factor 4 (protein-coding) | damaging, copy_number, expression\nATOX1 | antioxidant 1 copper chaperone (protein-coding) | copy_number, expression\nATP7A | ATPase copper transporting alpha (protein-coding) | damaging, copy_number, expression\nATP7B | ATPase copper transporting beta (protein-coding) | damaging, copy_number, expression\nCAT | catalase (protein-coding) | damaging, copy_number, expression\nCCS | copper chaperone for superoxide dismutase (protein-coding) | damaging, copy_number, expression\nCOMMD1 | copper metabolism domain containing 1 (protein-coding) | damaging, copy_number, expression\nCP | ceruloplasmin (protein-coding) | damaging, copy_number, expression\nDBH | dopamine beta-hydroxylase (protein-coding) | damaging, copy_number, expression\nDDIT3 | DNA damage inducible transcript 3 (protein-coding) | damaging, copy_number, expression\nDLAT | dihydrolipoamide S-acetyltransferase (protein-coding) | damaging, copy_number, expression\nDLD | dihydrolipoamide dehydrogenase (protein-coding) | damaging, copy_number, expression\nFDX1 | ferredoxin 1 (protein-coding) | damaging, copy_number, expression\nGCLC | glutamate-cysteine ligase catalytic subunit (protein-coding) | damaging, copy_number, expression\nGCLM | glutamate-cysteine ligase modifier subunit (protein-coding) | damaging, copy_number, expression\nGPX1 | glutathione peroxidase 1 (protein-coding) | damaging, copy_number, expression\nGPX4 | glutathione peroxidase 4 (protein-coding) | damaging, copy_number, expression\nGSR | glutathione-disulfide reductase (protein-coding) | damaging, copy_number, expression\nHMOX1 | heme oxygenase 1 (protein-coding) | damaging, copy_number, expression\nHSPA5 | heat shock protein family A (Hsp70) member 5 (protein-coding) | damaging, copy_number, expression\nKEAP1 | kelch like ECH associated protein 1 (protein-coding) | hotspot, damaging, copy_number, expression\nLIAS | lipoic acid synthetase (protein-coding) | damaging, copy_number, expression\nMT1A | metallothionein 1A (protein-coding) | copy_number, expression\nMT1B | metallothionein 1B (protein-coding) | damaging, copy_number, expression\nMT1E | metallothionein 1E (protein-coding) | damaging, copy_number, expression\nMT1F | metallothionein 1F (protein-coding) | copy_number, expression\nMT1G | metallothionein 1G (protein-coding) | damaging, copy_number, expression\nMT1H | metallothionein 1H (protein-coding) | copy_number, expression\nMT1M | metallothionein 1M (protein-coding) | damaging, copy_number, expression\nMT1X | metallothionein 1X (protein-coding) | copy_number, expression\nMT2A | metallothionein 2A (protein-coding) | damaging, copy_number, expression\nMT3 | metallothionein 3 (protein-coding) | damaging, copy_number, expression\nMTF1 | metal regulatory transcription factor 1 (protein-coding) | damaging, copy_number, expression\nNFE2L2 | NFE2 like bZIP transcription factor 2 (protein-coding) | hotspot, damaging, copy_number, expression\nNPLOC4 | NPL4 homolog, ubiquitin recognition factor (protein-coding) | damaging, copy_number, expression\nNQO1 | NAD(P)H quinone dehydrogenase 1 (protein-coding) | copy_number, expression\nPDHA1 | pyruvate dehydrogenase E1 subunit alpha 1 (protein-coding) | copy_number, expression\nPDHB | pyruvate dehydrogenase E1 subunit beta (protein-coding) | copy_number, expression\nPSMB5 | proteasome 20S subunit beta 5 (protein-coding) | damaging, copy_number, expression\nPSMD1 | proteasome 26S subunit, non-ATPase 1 (protein-coding) | damaging, copy_number, expression\nSLC31A1 | solute carrier family 31 member 1 (protein-coding) | damaging, copy_number, expression\nSOD1 | superoxide dismutase 1 (protein-coding) | damaging, copy_number, expression\nSOD2 | superoxide dismutase 2 (protein-coding) | damaging\nSQSTM1 | sequestosome 1 (protein-coding) | damaging, copy_number, expression\nTXN | thioredoxin (protein-coding) | copy_number, expression\nTXNRD1 | thioredoxin reductase 1 (protein-coding) | damaging, copy_number, expression\nUFD1 | ubiquitin recognition factor in ER associated degradation 1 (protein-coding) | copy_number, expression\nVCP | valosin containing protein (protein-coding) | damaging, copy_number, expression"
+        }
+      ],
+      "allowed": {
+        "ABCB1": [
+          "damaging",
+          "copy_number",
+          "expression"
+        ],
+        "ALDH1A1": [
+          "damaging",
+          "copy_number",
+          "expression"
+        ],
+        "ALDH1A2": [
+          "damaging",
+          "copy_number",
+          "expression"
+        ],
+        "ALDH1A3": [
+          "damaging",
+          "copy_number",
+          "expression"
+        ],
+        "ALDH2": [
+          "damaging",
+          "copy_number",
+          "expression"
+        ],
+        "ALDH3A1": [
+          "damaging",
+          "copy_number",
+          "expression"
+        ],
+        "ALDH3B1": [
+          "damaging",
+          "copy_number",
+          "expression"
+        ],
+        "ATF4": [
+          "damaging",
+          "copy_number",
+          "expression"
+        ],
+        "ATOX1": [
+          "copy_number",
+          "expression"
+        ],
+        "ATP7A": [
+          "damaging",
+          "copy_number",
+          "expression"
+        ],
+        "ATP7B": [
+          "damaging",
+          "copy_number",
+          "expression"
+        ],
+        "CAT": [
+          "damaging",
+          "copy_number",
+          "expression"
+        ],
+        "CCS": [
+          "damaging",
+          "copy_number",
+          "expression"
+        ],
+        "COMMD1": [
+          "damaging",
+          "copy_number",
+          "expression"
+        ],
+        "CP": [
+          "damaging",
+          "copy_number",
+          "expression"
+        ],
+        "DBH": [
+          "damaging",
+          "copy_number",
+          "expression"
+        ],
+        "DDIT3": [
+          "damaging",
+          "copy_number",
+          "expression"
+        ],
+        "DLAT": [
+          "damaging",
+          "copy_number",
+          "expression"
+        ],
+        "DLD": [
+          "damaging",
+          "copy_number",
+          "expression"
+        ],
+        "FDX1": [
+          "damaging",
+          "copy_number",
+          "expression"
+        ],
+        "GCLC": [
+          "damaging",
+          "copy_number",
+          "expression"
+        ],
+        "GCLM": [
+          "damaging",
+          "copy_number",
+          "expression"
+        ],
+        "GPX1": [
+          "damaging",
+          "copy_number",
+          "expression"
+        ],
+        "GPX4": [
+          "damaging",
+          "copy_number",
+          "expression"
+        ],
+        "GSR": [
+          "damaging",
+          "copy_number",
+          "expression"
+        ],
+        "HMOX1": [
+          "damaging",
+          "copy_number",
+          "expression"
+        ],
+        "HSPA5": [
+          "damaging",
+          "copy_number",
+          "expression"
+        ],
+        "KEAP1": [
+          "hotspot",
+          "damaging",
+          "copy_number",
+          "expression"
+        ],
+        "LIAS": [
+          "damaging",
+          "copy_number",
+          "expression"
+        ],
+        "MT1A": [
+          "copy_number",
+          "expression"
+        ],
+        "MT1B": [
+          "damaging",
+          "copy_number",
+          "expression"
+        ],
+        "MT1E": [
+          "damaging",
+          "copy_number",
+          "expression"
+        ],
+        "MT1F": [
+          "copy_number",
+          "expression"
+        ],
+        "MT1G": [
+          "damaging",
+          "copy_number",
+          "expression"
+        ],
+        "MT1H": [
+          "copy_number",
+          "expression"
+        ],
+        "MT1M": [
+          "damaging",
+          "copy_number",
+          "expression"
+        ],
+        "MT1X": [
+          "copy_number",
+          "expression"
+        ],
+        "MT2A": [
+          "damaging",
+          "copy_number",
+          "expression"
+        ],
+        "MT3": [
+          "damaging",
+          "copy_number",
+          "expression"
+        ],
+        "MTF1": [
+          "damaging",
+          "copy_number",
+          "expression"
+        ],
+        "NFE2L2": [
+          "hotspot",
+          "damaging",
+          "copy_number",
+          "expression"
+        ],
+        "NPLOC4": [
+          "damaging",
+          "copy_number",
+          "expression"
+        ],
+        "NQO1": [
+          "copy_number",
+          "expression"
+        ],
+        "PDHA1": [
+          "copy_number",
+          "expression"
+        ],
+        "PDHB": [
+          "copy_number",
+          "expression"
+        ],
+        "PSMB5": [
+          "damaging",
+          "copy_number",
+          "expression"
+        ],
+        "PSMD1": [
+          "damaging",
+          "copy_number",
+          "expression"
+        ],
+        "SLC31A1": [
+          "damaging",
+          "copy_number",
+          "expression"
+        ],
+        "SOD1": [
+          "damaging",
+          "copy_number",
+          "expression"
+        ],
+        "SOD2": [
+          "damaging"
+        ],
+        "SQSTM1": [
+          "damaging",
+          "copy_number",
+          "expression"
+        ],
+        "TXN": [
+          "copy_number",
+          "expression"
+        ],
+        "TXNRD1": [
+          "damaging",
+          "copy_number",
+          "expression"
+        ],
+        "UFD1": [
+          "copy_number",
+          "expression"
+        ],
+        "VCP": [
+          "damaging",
+          "copy_number",
+          "expression"
+        ]
+      }
+    }
+  },
+  "tepoxalin": {
+    "dna": {
+      "messages": [
+        {
+          "role": "system",
+          "content": "You prioritize measurements for a cell-line pharmacogenomics experiment. Follow the JSON schema exactly."
+        },
+        {
+          "role": "user",
+          "content": "Drug: tepoxalin. Assay: baseline profiles predict cell-line viability after drug treatment.\nMechanism: Repurposed anti-inflammatory compound annotated as a cyclooxygenase and lipoxygenase inhibitor. Its cancer-cell viability effects may depend on drug transport and pathways beyond its intended targets.\nMeasurement labels: hotspot = recurrent hotspot mutation summary; damaging = damaging mutation summary; copy_number = relative gene copy number; expression = baseline RNA abundance.\nRank up to 40 distinct gene-measurement pairs from the catalogue below. Aim for 40 when plausible so later training-fold filters can remove unavailable signals. You may rank multiple measurements per gene when justified. Give a short mechanism-based rationale for each. Use only exact gene and measurement names listed together below. Do not cite published PRISM response analyses or drug-treated perturbation screens. Return only a JSON array in descending order, using objects with keys gene, measurement, reason.\n\nABCB1 | ATP binding cassette subfamily B member 1 (protein-coding) | damaging, copy_number\nABCC1 | ATP binding cassette subfamily C member 1 (ABCC1 blood group) (protein-coding) | damaging, copy_number\nABCC2 | ATP binding cassette subfamily C member 2 (protein-coding) | damaging, copy_number\nABCG2 | ATP binding cassette subfamily G member 2 (JR blood group) (protein-coding) | damaging, copy_number\nACSL4 | acyl-CoA synthetase long chain family member 4 (protein-coding) | damaging, copy_number\nAIFM2 | AIF family member 2, ferroptosis suppressor (protein-coding) | damaging, copy_number\nALOX12 | arachidonate 12-lipoxygenase, 12S type (protein-coding) | damaging, copy_number\nALOX15 | arachidonate 15-lipoxygenase (protein-coding) | damaging, copy_number\nALOX15B | arachidonate 15-lipoxygenase type B (protein-coding) | damaging, copy_number\nALOX5 | arachidonate 5-lipoxygenase (protein-coding) | damaging, copy_number\nALOX5AP | arachidonate 5-lipoxygenase activating protein (protein-coding) | damaging, copy_number\nBAX | BCL2 associated X, apoptosis regulator (protein-coding) | damaging, copy_number\nCASP3 | caspase 3 (protein-coding) | damaging, copy_number\nCYP2C8 | cytochrome P450 family 2 subfamily C member 8 (protein-coding) | damaging, copy_number\nCYP2C9 | cytochrome P450 family 2 subfamily C member 9 (protein-coding) | damaging, copy_number\nCYP3A4 | cytochrome P450 family 3 subfamily A member 4 (protein-coding) | damaging, copy_number\nCYSLTR1 | cysteinyl leukotriene receptor 1 (protein-coding) | damaging, copy_number\nCYSLTR2 | cysteinyl leukotriene receptor 2 (protein-coding) | copy_number\nGCLC | glutamate-cysteine ligase catalytic subunit (protein-coding) | damaging, copy_number\nGCLM | glutamate-cysteine ligase modifier subunit (protein-coding) | damaging, copy_number\nGPX4 | glutathione peroxidase 4 (protein-coding) | damaging, copy_number\nHIF1A | hypoxia inducible factor 1 subunit alpha (protein-coding) | damaging, copy_number\nHPGDS | hematopoietic prostaglandin D synthase (protein-coding) | damaging, copy_number\nKEAP1 | kelch like ECH associated protein 1 (protein-coding) | hotspot, damaging, copy_number\nLPCAT3 | lysophosphatidylcholine acyltransferase 3 (protein-coding) | damaging, copy_number\nLTA4H | leukotriene A4 hydrolase (protein-coding) | damaging, copy_number\nLTB4R | leukotriene B4 receptor (protein-coding) | damaging, copy_number\nLTC4S | leukotriene C4 synthase (protein-coding) | damaging, copy_number\nMAPK1 | mitogen-activated protein kinase 1 (protein-coding) | damaging, copy_number\nNFE2L2 | NFE2 like bZIP transcription factor 2 (protein-coding) | hotspot, damaging, copy_number\nNFKB1 | nuclear factor kappa B subunit 1 (protein-coding) | damaging, copy_number\nPLA2G4A | phospholipase A2 group IVA (protein-coding) | damaging, copy_number\nPTEN | phosphatase and tensin homolog (protein-coding) | hotspot, damaging, copy_number\nPTGDS | prostaglandin D2 synthase (protein-coding) | damaging, copy_number\nPTGER1 | prostaglandin E receptor 1 (protein-coding) | damaging, copy_number\nPTGER2 | prostaglandin E receptor 2 (protein-coding) | copy_number\nPTGER3 | prostaglandin E receptor 3 (protein-coding) | damaging, copy_number\nPTGER4 | prostaglandin E receptor 4 (protein-coding) | damaging, copy_number\nPTGES | prostaglandin E synthase (protein-coding) | copy_number\nPTGES2 | prostaglandin E synthase 2 (protein-coding) | damaging, copy_number\nPTGIR | prostaglandin I2 receptor (protein-coding) | damaging, copy_number\nPTGS1 | prostaglandin-endoperoxide synthase 1 (protein-coding) | damaging, copy_number\nPTGS2 | prostaglandin-endoperoxide synthase 2 (protein-coding) | damaging, copy_number\nRELA | RELA proto-oncogene, NF-kB subunit (protein-coding) | damaging, copy_number\nSLC22A1 | solute carrier family 22 member 1 (protein-coding) | damaging, copy_number\nSLC22A2 | solute carrier family 22 member 2 (protein-coding) | damaging, copy_number\nSLC7A11 | solute carrier family 7 member 11 (protein-coding) | damaging, copy_number\nSLCO1B1 | solute carrier organic anion transporter family member 1B1 (protein-coding) | damaging, copy_number\nSLCO1B3 | solute carrier organic anion transporter family member 1B3 (protein-coding) | damaging, copy_number\nSTAT3 | signal transducer and activator of transcription 3 (protein-coding) | hotspot, damaging, copy_number\nTBXAS1 | thromboxane A synthase 1 (protein-coding) | damaging, copy_number"
+        }
+      ],
+      "allowed": {
+        "ABCB1": [
+          "damaging",
+          "copy_number"
+        ],
+        "ABCC1": [
+          "damaging",
+          "copy_number"
+        ],
+        "ABCC2": [
+          "damaging",
+          "copy_number"
+        ],
+        "ABCG2": [
+          "damaging",
+          "copy_number"
+        ],
+        "ACSL4": [
+          "damaging",
+          "copy_number"
+        ],
+        "AIFM2": [
+          "damaging",
+          "copy_number"
+        ],
+        "ALOX12": [
+          "damaging",
+          "copy_number"
+        ],
+        "ALOX15": [
+          "damaging",
+          "copy_number"
+        ],
+        "ALOX15B": [
+          "damaging",
+          "copy_number"
+        ],
+        "ALOX5": [
+          "damaging",
+          "copy_number"
+        ],
+        "ALOX5AP": [
+          "damaging",
+          "copy_number"
+        ],
+        "BAX": [
+          "damaging",
+          "copy_number"
+        ],
+        "CASP3": [
+          "damaging",
+          "copy_number"
+        ],
+        "CYP2C8": [
+          "damaging",
+          "copy_number"
+        ],
+        "CYP2C9": [
+          "damaging",
+          "copy_number"
+        ],
+        "CYP3A4": [
+          "damaging",
+          "copy_number"
+        ],
+        "CYSLTR1": [
+          "damaging",
+          "copy_number"
+        ],
+        "CYSLTR2": [
+          "copy_number"
+        ],
+        "GCLC": [
+          "damaging",
+          "copy_number"
+        ],
+        "GCLM": [
+          "damaging",
+          "copy_number"
+        ],
+        "GPX4": [
+          "damaging",
+          "copy_number"
+        ],
+        "HIF1A": [
+          "damaging",
+          "copy_number"
+        ],
+        "HPGDS": [
+          "damaging",
+          "copy_number"
+        ],
+        "KEAP1": [
+          "hotspot",
+          "damaging",
+          "copy_number"
+        ],
+        "LPCAT3": [
+          "damaging",
+          "copy_number"
+        ],
+        "LTA4H": [
+          "damaging",
+          "copy_number"
+        ],
+        "LTB4R": [
+          "damaging",
+          "copy_number"
+        ],
+        "LTC4S": [
+          "damaging",
+          "copy_number"
+        ],
+        "MAPK1": [
+          "damaging",
+          "copy_number"
+        ],
+        "NFE2L2": [
+          "hotspot",
+          "damaging",
+          "copy_number"
+        ],
+        "NFKB1": [
+          "damaging",
+          "copy_number"
+        ],
+        "PLA2G4A": [
+          "damaging",
+          "copy_number"
+        ],
+        "PTEN": [
+          "hotspot",
+          "damaging",
+          "copy_number"
+        ],
+        "PTGDS": [
+          "damaging",
+          "copy_number"
+        ],
+        "PTGER1": [
+          "damaging",
+          "copy_number"
+        ],
+        "PTGER2": [
+          "copy_number"
+        ],
+        "PTGER3": [
+          "damaging",
+          "copy_number"
+        ],
+        "PTGER4": [
+          "damaging",
+          "copy_number"
+        ],
+        "PTGES": [
+          "copy_number"
+        ],
+        "PTGES2": [
+          "damaging",
+          "copy_number"
+        ],
+        "PTGIR": [
+          "damaging",
+          "copy_number"
+        ],
+        "PTGS1": [
+          "damaging",
+          "copy_number"
+        ],
+        "PTGS2": [
+          "damaging",
+          "copy_number"
+        ],
+        "RELA": [
+          "damaging",
+          "copy_number"
+        ],
+        "SLC22A1": [
+          "damaging",
+          "copy_number"
+        ],
+        "SLC22A2": [
+          "damaging",
+          "copy_number"
+        ],
+        "SLC7A11": [
+          "damaging",
+          "copy_number"
+        ],
+        "SLCO1B1": [
+          "damaging",
+          "copy_number"
+        ],
+        "SLCO1B3": [
+          "damaging",
+          "copy_number"
+        ],
+        "STAT3": [
+          "hotspot",
+          "damaging",
+          "copy_number"
+        ],
+        "TBXAS1": [
+          "damaging",
+          "copy_number"
+        ]
+      }
+    },
+    "dna_expression": {
+      "messages": [
+        {
+          "role": "system",
+          "content": "You prioritize measurements for a cell-line pharmacogenomics experiment. Follow the JSON schema exactly."
+        },
+        {
+          "role": "user",
+          "content": "Drug: tepoxalin. Assay: baseline profiles predict cell-line viability after drug treatment.\nMechanism: Repurposed anti-inflammatory compound annotated as a cyclooxygenase and lipoxygenase inhibitor. Its cancer-cell viability effects may depend on drug transport and pathways beyond its intended targets.\nMeasurement labels: hotspot = recurrent hotspot mutation summary; damaging = damaging mutation summary; copy_number = relative gene copy number; expression = baseline RNA abundance.\nRank up to 40 distinct gene-measurement pairs from the catalogue below. Aim for 40 when plausible so later training-fold filters can remove unavailable signals. You may rank multiple measurements per gene when justified. Give a short mechanism-based rationale for each. Use only exact gene and measurement names listed together below. Do not cite published PRISM response analyses or drug-treated perturbation screens. Return only a JSON array in descending order, using objects with keys gene, measurement, reason.\n\nABCB1 | ATP binding cassette subfamily B member 1 (protein-coding) | damaging, copy_number, expression\nABCC1 | ATP binding cassette subfamily C member 1 (ABCC1 blood group) (protein-coding) | damaging, copy_number, expression\nABCC2 | ATP binding cassette subfamily C member 2 (protein-coding) | damaging, copy_number, expression\nABCG2 | ATP binding cassette subfamily G member 2 (JR blood group) (protein-coding) | damaging, copy_number, expression\nACSL4 | acyl-CoA synthetase long chain family member 4 (protein-coding) | damaging, copy_number, expression\nAIFM2 | AIF family member 2, ferroptosis suppressor (protein-coding) | damaging, copy_number, expression\nALOX12 | arachidonate 12-lipoxygenase, 12S type (protein-coding) | damaging, copy_number, expression\nALOX15 | arachidonate 15-lipoxygenase (protein-coding) | damaging, copy_number, expression\nALOX15B | arachidonate 15-lipoxygenase type B (protein-coding) | damaging, copy_number, expression\nALOX5 | arachidonate 5-lipoxygenase (protein-coding) | damaging, copy_number, expression\nALOX5AP | arachidonate 5-lipoxygenase activating protein (protein-coding) | damaging, copy_number, expression\nBAX | BCL2 associated X, apoptosis regulator (protein-coding) | damaging, copy_number, expression\nCASP3 | caspase 3 (protein-coding) | damaging, copy_number, expression\nCYP2C8 | cytochrome P450 family 2 subfamily C member 8 (protein-coding) | damaging, copy_number, expression\nCYP2C9 | cytochrome P450 family 2 subfamily C member 9 (protein-coding) | damaging, copy_number, expression\nCYP3A4 | cytochrome P450 family 3 subfamily A member 4 (protein-coding) | damaging, copy_number, expression\nCYSLTR1 | cysteinyl leukotriene receptor 1 (protein-coding) | damaging, copy_number, expression\nCYSLTR2 | cysteinyl leukotriene receptor 2 (protein-coding) | copy_number, expression\nGCLC | glutamate-cysteine ligase catalytic subunit (protein-coding) | damaging, copy_number, expression\nGCLM | glutamate-cysteine ligase modifier subunit (protein-coding) | damaging, copy_number, expression\nGPX4 | glutathione peroxidase 4 (protein-coding) | damaging, copy_number, expression\nHIF1A | hypoxia inducible factor 1 subunit alpha (protein-coding) | damaging, copy_number, expression\nHPGDS | hematopoietic prostaglandin D synthase (protein-coding) | damaging, copy_number, expression\nKEAP1 | kelch like ECH associated protein 1 (protein-coding) | hotspot, damaging, copy_number, expression\nLPCAT3 | lysophosphatidylcholine acyltransferase 3 (protein-coding) | damaging, copy_number, expression\nLTA4H | leukotriene A4 hydrolase (protein-coding) | damaging, copy_number, expression\nLTB4R | leukotriene B4 receptor (protein-coding) | damaging, copy_number, expression\nLTC4S | leukotriene C4 synthase (protein-coding) | damaging, copy_number, expression\nMAPK1 | mitogen-activated protein kinase 1 (protein-coding) | damaging, copy_number, expression\nNFE2L2 | NFE2 like bZIP transcription factor 2 (protein-coding) | hotspot, damaging, copy_number, expression\nNFKB1 | nuclear factor kappa B subunit 1 (protein-coding) | damaging, copy_number, expression\nPLA2G4A | phospholipase A2 group IVA (protein-coding) | damaging, copy_number, expression\nPTEN | phosphatase and tensin homolog (protein-coding) | hotspot, damaging, copy_number, expression\nPTGDS | prostaglandin D2 synthase (protein-coding) | damaging, copy_number, expression\nPTGER1 | prostaglandin E receptor 1 (protein-coding) | damaging, copy_number, expression\nPTGER2 | prostaglandin E receptor 2 (protein-coding) | copy_number, expression\nPTGER3 | prostaglandin E receptor 3 (protein-coding) | damaging, copy_number, expression\nPTGER4 | prostaglandin E receptor 4 (protein-coding) | damaging, copy_number, expression\nPTGES | prostaglandin E synthase (protein-coding) | copy_number, expression\nPTGES2 | prostaglandin E synthase 2 (protein-coding) | damaging, copy_number, expression\nPTGIR | prostaglandin I2 receptor (protein-coding) | damaging, copy_number, expression\nPTGS1 | prostaglandin-endoperoxide synthase 1 (protein-coding) | damaging, copy_number, expression\nPTGS2 | prostaglandin-endoperoxide synthase 2 (protein-coding) | damaging, copy_number, expression\nRELA | RELA proto-oncogene, NF-kB subunit (protein-coding) | damaging, copy_number, expression\nSLC22A1 | solute carrier family 22 member 1 (protein-coding) | damaging, copy_number, expression\nSLC22A2 | solute carrier family 22 member 2 (protein-coding) | damaging, copy_number, expression\nSLC7A11 | solute carrier family 7 member 11 (protein-coding) | damaging, copy_number, expression\nSLCO1B1 | solute carrier organic anion transporter family member 1B1 (protein-coding) | damaging, copy_number, expression\nSLCO1B3 | solute carrier organic anion transporter family member 1B3 (protein-coding) | damaging, copy_number, expression\nSTAT3 | signal transducer and activator of transcription 3 (protein-coding) | hotspot, damaging, copy_number, expression\nTBXAS1 | thromboxane A synthase 1 (protein-coding) | damaging, copy_number, expression"
+        }
+      ],
+      "allowed": {
+        "ABCB1": [
+          "damaging",
+          "copy_number",
+          "expression"
+        ],
+        "ABCC1": [
+          "damaging",
+          "copy_number",
+          "expression"
+        ],
+        "ABCC2": [
+          "damaging",
+          "copy_number",
+          "expression"
+        ],
+        "ABCG2": [
+          "damaging",
+          "copy_number",
+          "expression"
+        ],
+        "ACSL4": [
+          "damaging",
+          "copy_number",
+          "expression"
+        ],
+        "AIFM2": [
+          "damaging",
+          "copy_number",
+          "expression"
+        ],
+        "ALOX12": [
+          "damaging",
+          "copy_number",
+          "expression"
+        ],
+        "ALOX15": [
+          "damaging",
+          "copy_number",
+          "expression"
+        ],
+        "ALOX15B": [
+          "damaging",
+          "copy_number",
+          "expression"
+        ],
+        "ALOX5": [
+          "damaging",
+          "copy_number",
+          "expression"
+        ],
+        "ALOX5AP": [
+          "damaging",
+          "copy_number",
+          "expression"
+        ],
+        "BAX": [
+          "damaging",
+          "copy_number",
+          "expression"
+        ],
+        "CASP3": [
+          "damaging",
+          "copy_number",
+          "expression"
+        ],
+        "CYP2C8": [
+          "damaging",
+          "copy_number",
+          "expression"
+        ],
+        "CYP2C9": [
+          "damaging",
+          "copy_number",
+          "expression"
+        ],
+        "CYP3A4": [
+          "damaging",
+          "copy_number",
+          "expression"
+        ],
+        "CYSLTR1": [
+          "damaging",
+          "copy_number",
+          "expression"
+        ],
+        "CYSLTR2": [
+          "copy_number",
+          "expression"
+        ],
+        "GCLC": [
+          "damaging",
+          "copy_number",
+          "expression"
+        ],
+        "GCLM": [
+          "damaging",
+          "copy_number",
+          "expression"
+        ],
+        "GPX4": [
+          "damaging",
+          "copy_number",
+          "expression"
+        ],
+        "HIF1A": [
+          "damaging",
+          "copy_number",
+          "expression"
+        ],
+        "HPGDS": [
+          "damaging",
+          "copy_number",
+          "expression"
+        ],
+        "KEAP1": [
+          "hotspot",
+          "damaging",
+          "copy_number",
+          "expression"
+        ],
+        "LPCAT3": [
+          "damaging",
+          "copy_number",
+          "expression"
+        ],
+        "LTA4H": [
+          "damaging",
+          "copy_number",
+          "expression"
+        ],
+        "LTB4R": [
+          "damaging",
+          "copy_number",
+          "expression"
+        ],
+        "LTC4S": [
+          "damaging",
+          "copy_number",
+          "expression"
+        ],
+        "MAPK1": [
+          "damaging",
+          "copy_number",
+          "expression"
+        ],
+        "NFE2L2": [
+          "hotspot",
+          "damaging",
+          "copy_number",
+          "expression"
+        ],
+        "NFKB1": [
+          "damaging",
+          "copy_number",
+          "expression"
+        ],
+        "PLA2G4A": [
+          "damaging",
+          "copy_number",
+          "expression"
+        ],
+        "PTEN": [
+          "hotspot",
+          "damaging",
+          "copy_number",
+          "expression"
+        ],
+        "PTGDS": [
+          "damaging",
+          "copy_number",
+          "expression"
+        ],
+        "PTGER1": [
+          "damaging",
+          "copy_number",
+          "expression"
+        ],
+        "PTGER2": [
+          "copy_number",
+          "expression"
+        ],
+        "PTGER3": [
+          "damaging",
+          "copy_number",
+          "expression"
+        ],
+        "PTGER4": [
+          "damaging",
+          "copy_number",
+          "expression"
+        ],
+        "PTGES": [
+          "copy_number",
+          "expression"
+        ],
+        "PTGES2": [
+          "damaging",
+          "copy_number",
+          "expression"
+        ],
+        "PTGIR": [
+          "damaging",
+          "copy_number",
+          "expression"
+        ],
+        "PTGS1": [
+          "damaging",
+          "copy_number",
+          "expression"
+        ],
+        "PTGS2": [
+          "damaging",
+          "copy_number",
+          "expression"
+        ],
+        "RELA": [
+          "damaging",
+          "copy_number",
+          "expression"
+        ],
+        "SLC22A1": [
+          "damaging",
+          "copy_number",
+          "expression"
+        ],
+        "SLC22A2": [
+          "damaging",
+          "copy_number",
+          "expression"
+        ],
+        "SLC7A11": [
+          "damaging",
+          "copy_number",
+          "expression"
+        ],
+        "SLCO1B1": [
+          "damaging",
+          "copy_number",
+          "expression"
+        ],
+        "SLCO1B3": [
+          "damaging",
+          "copy_number",
+          "expression"
+        ],
+        "STAT3": [
+          "hotspot",
+          "damaging",
+          "copy_number",
+          "expression"
+        ],
+        "TBXAS1": [
+          "damaging",
+          "copy_number",
+          "expression"
+        ]
+      }
+    }
+  }
+}

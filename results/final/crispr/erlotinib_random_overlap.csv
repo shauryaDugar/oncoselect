@@ -1,0 +1,17 @@
+arm,threshold,direction,random_family,llm_median_overlap,median_random_overlap,draws,draws_at_least_llm
+dna,broad,resistance,random_matched_genes,0.0,1.5,10,10
+dna,broad,resistance,random_same_candidate_pool,0.0,2.0,10,10
+dna,broad,sensitizing,random_matched_genes,1.0,0.0,10,3
+dna,broad,sensitizing,random_same_candidate_pool,1.0,0.0,10,0
+dna,stringent,resistance,random_matched_genes,0.0,1.0,10,10
+dna,stringent,resistance,random_same_candidate_pool,0.0,2.0,10,10
+dna,stringent,sensitizing,random_matched_genes,0.0,0.0,10,10
+dna,stringent,sensitizing,random_same_candidate_pool,0.0,0.0,10,10
+dna_expression,broad,resistance,random_matched_genes,0.0,1.0,10,10
+dna_expression,broad,resistance,random_same_candidate_pool,0.0,1.0,10,10
+dna_expression,broad,sensitizing,random_matched_genes,1.0,0.0,10,1
+dna_expression,broad,sensitizing,random_same_candidate_pool,1.0,0.0,10,0
+dna_expression,stringent,resistance,random_matched_genes,0.0,1.0,10,10
+dna_expression,stringent,resistance,random_same_candidate_pool,0.0,1.0,10,10
+dna_expression,stringent,sensitizing,random_matched_genes,0.0,0.0,10,10
+dna_expression,stringent,sensitizing,random_same_candidate_pool,0.0,0.0,10,10

@@ -1,0 +1,4703 @@
+[
+  {
+    "drug": "erlotinib",
+    "arm": "dna",
+    "seed": 1,
+    "accepted": 56,
+    "rejected": [
+      {
+        "value": {
+          "gene": "RPTOR",
+          "measurement": "hotspot",
+          "reason": "RPTOR mutations may affect the regulation of the mTOR pathway, reducing erlotinib's effectiveness."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "AKT2",
+          "measurement": "hotspot",
+          "reason": "AKT2 mutations may affect the regulation of the PI3K/AKT pathway, reducing erlotinib's effectiveness."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "ROS1",
+          "measurement": "hotspot",
+          "reason": "ROS1 mutations may activate the ROS1 pathway, reducing erlotinib's effectiveness."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "MET",
+          "measurement": "expression",
+          "reason": "Erlotinib may induce MET expression, which can lead to increased sensitivity to the drug."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "EGFR",
+          "measurement": "expression",
+          "reason": "Erlotinib targets the EGFR protein, so EGFR expression may affect drug response."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "KRAS",
+          "measurement": "expression",
+          "reason": "KRAS mutations may affect the regulation of the MAPK pathway, reducing erlotinib's effectiveness."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "NRAS",
+          "measurement": "expression",
+          "reason": "NRAS mutations may activate the MAPK pathway, reducing erlotinib's effectiveness."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "PIK3CA",
+          "measurement": "expression",
+          "reason": "PIK3CA mutations may activate the PI3K/AKT pathway, reducing erlotinib's effectiveness."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "PIK3CB",
+          "measurement": "expression",
+          "reason": "PIK3CB mutations may activate the PI3K/AKT pathway, reducing erlotinib's effectiveness."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "PIK3R1",
+          "measurement": "expression",
+          "reason": "PIK3R1 mutations may affect the regulation of the PI3K/AKT pathway, reducing erlotinib's effectiveness."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "MTOR",
+          "measurement": "expression",
+          "reason": "MTOR mutations may affect the regulation of the mTOR pathway, reducing erlotinib's effectiveness."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "RPTOR",
+          "measurement": "expression",
+          "reason": "RPTOR mutations may affect the regulation of the mTOR pathway, reducing erlotinib's effectiveness."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "AKT1",
+          "measurement": "expression",
+          "reason": "AKT1 mutations may affect the regulation of the PI3K/AKT pathway, reducing erlotinib's effectiveness."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "AKT2",
+          "measurement": "expression",
+          "reason": "AKT2 mutations may affect the regulation of the PI3K/AKT pathway, reducing erlotinib's effectiveness."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "FGFR1",
+          "measurement": "expression",
+          "reason": "FGFR1 mutations may activate the FGFR pathway, reducing erlotinib's effectiveness."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "FGFR2",
+          "measurement": "expression",
+          "reason": "FGFR2 mutations may activate the FGFR pathway, reducing erlotinib's effectiveness."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "FGFR3",
+          "measurement": "expression",
+          "reason": "FGFR3 mutations may activate the FGFR pathway, reducing erlotinib's effectiveness."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "RET",
+          "measurement": "expression",
+          "reason": "RET mutations may activate the RET pathway, reducing erlotinib's effectiveness."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      }
+    ],
+    "model": "meta-llama/Llama-3.1-8B-Instruct",
+    "revision": "0e9e39f249a16976918f6564b8830bc894c89659",
+    "temperature": 0.2,
+    "quantization": "NF4"
+  },
+  {
+    "drug": "erlotinib",
+    "arm": "dna",
+    "seed": 2,
+    "accepted": 83,
+    "rejected": [],
+    "model": "meta-llama/Llama-3.1-8B-Instruct",
+    "revision": "0e9e39f249a16976918f6564b8830bc894c89659",
+    "temperature": 0.2,
+    "quantization": "NF4"
+  },
+  {
+    "drug": "erlotinib",
+    "arm": "dna",
+    "seed": 3,
+    "accepted": 61,
+    "rejected": [
+      {
+        "value": {
+          "gene": "PIK3CB",
+          "measurement": "expression",
+          "reason": "Overexpression of PIK3CB can lead to increased drug sensitivity and resistance."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "PIK3R1",
+          "measurement": "expression",
+          "reason": "Overexpression of PIK3R1 can lead to increased drug sensitivity and resistance."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "MTOR",
+          "measurement": "expression",
+          "reason": "Overexpression of MTOR can lead to increased drug sensitivity and resistance."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "AKT1",
+          "measurement": "expression",
+          "reason": "Overexpression of AKT1 can lead to increased drug sensitivity and resistance."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "AKT2",
+          "measurement": "expression",
+          "reason": "Overexpression of AKT2 can lead to increased drug sensitivity and resistance."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "PIK3CA",
+          "measurement": "expression",
+          "reason": "Overexpression of PIK3CA can lead to increased drug sensitivity and resistance."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "NRG1",
+          "measurement": "expression",
+          "reason": "Overexpression of NRG1 can lead to increased drug sensitivity and resistance."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "ERBB2",
+          "measurement": "expression",
+          "reason": "Overexpression of ERBB2 can lead to increased drug sensitivity and resistance."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "ERBB3",
+          "measurement": "expression",
+          "reason": "Overexpression of ERBB3 can lead to increased drug sensitivity and resistance."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "ERBB4",
+          "measurement": "expression",
+          "reason": "Overexpression of ERBB4 can lead to increased drug sensitivity and resistance."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "MET",
+          "measurement": "expression",
+          "reason": "Overexpression of MET can lead to increased drug sensitivity and resistance."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "PIK3CB",
+          "measurement": "damaging",
+          "reason": "Damaging mutations in PIK3CB can also impact drug response and resistance."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "PIK3R1",
+          "measurement": "damaging",
+          "reason": "Damaging mutations in PIK3R1 can also impact drug response and resistance."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "MTOR",
+          "measurement": "damaging",
+          "reason": "Damaging mutations in MTOR can also impact drug response and resistance."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "AKT1",
+          "measurement": "damaging",
+          "reason": "Damaging mutations in AKT1 can also impact drug response and resistance."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "AKT2",
+          "measurement": "damaging",
+          "reason": "Damaging mutations in AKT2 can also impact drug response and resistance."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "PIK3CA",
+          "measurement": "damaging",
+          "reason": "Damaging mutations in PIK3CA can also impact drug response and resistance."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "NRG1",
+          "measurement": "damaging",
+          "reason": "Damaging mutations in NRG1 can also impact drug response and resistance."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "ERBB2",
+          "measurement": "damaging",
+          "reason": "Damaging mutations in ERBB2 can also impact drug response and resistance."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      }
+    ],
+    "model": "meta-llama/Llama-3.1-8B-Instruct",
+    "revision": "0e9e39f249a16976918f6564b8830bc894c89659",
+    "temperature": 0.2,
+    "quantization": "NF4"
+  },
+  {
+    "drug": "erlotinib",
+    "arm": "dna",
+    "seed": 4,
+    "accepted": 76,
+    "rejected": [],
+    "model": "meta-llama/Llama-3.1-8B-Instruct",
+    "revision": "0e9e39f249a16976918f6564b8830bc894c89659",
+    "temperature": 0.2,
+    "quantization": "NF4"
+  },
+  {
+    "drug": "erlotinib",
+    "arm": "dna",
+    "seed": 5,
+    "accepted": 69,
+    "rejected": [
+      {
+        "value": {
+          "gene": "PIK3R1",
+          "measurement": "expression",
+          "reason": "Erlotinib targets the EGFR protein, which interacts with PIK3R1 to activate the PI3K/AKT pathway. Measuring PIK3R1 expression may provide insights into drug response."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "MTOR",
+          "measurement": "expression",
+          "reason": "MTOR is a downstream effector of the PI3K/AKT pathway, which is targeted by erlotinib. Measuring MTOR expression may provide insights into drug response."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "NRAS",
+          "measurement": "expression",
+          "reason": "NRAS is a GTPase that activates the RAF/MEK/ERK pathway, which is downstream of EGFR. Measuring NRAS expression may provide insights into drug response."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "TP53",
+          "measurement": "expression",
+          "reason": "TP53 is a tumor suppressor that regulates cell cycle and apoptosis. Measuring TP53 expression may provide insights into drug response."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      }
+    ],
+    "model": "meta-llama/Llama-3.1-8B-Instruct",
+    "revision": "0e9e39f249a16976918f6564b8830bc894c89659",
+    "temperature": 0.2,
+    "quantization": "NF4"
+  },
+  {
+    "drug": "erlotinib",
+    "arm": "dna_expression",
+    "seed": 1,
+    "accepted": 82,
+    "rejected": [],
+    "model": "meta-llama/Llama-3.1-8B-Instruct",
+    "revision": "0e9e39f249a16976918f6564b8830bc894c89659",
+    "temperature": 0.2,
+    "quantization": "NF4"
+  },
+  {
+    "drug": "erlotinib",
+    "arm": "dna_expression",
+    "seed": 2,
+    "accepted": 86,
+    "rejected": [
+      {
+        "value": {
+          "gene": "PIK3R1",
+          "measurement": "expression",
+          "reason": "Baseline expression levels of PIK3R1 can affect drug response and cell-line viability."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      }
+    ],
+    "model": "meta-llama/Llama-3.1-8B-Instruct",
+    "revision": "0e9e39f249a16976918f6564b8830bc894c89659",
+    "temperature": 0.2,
+    "quantization": "NF4"
+  },
+  {
+    "drug": "erlotinib",
+    "arm": "dna_expression",
+    "seed": 3,
+    "accepted": 78,
+    "rejected": [
+      {
+        "value": {
+          "gene": "TGFBR2",
+          "measurement": "damaging",
+          "reason": "Damaging TGFBR2 mutations can lead to increased cell viability and resistance to erlotinib."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      }
+    ],
+    "model": "meta-llama/Llama-3.1-8B-Instruct",
+    "revision": "0e9e39f249a16976918f6564b8830bc894c89659",
+    "temperature": 0.2,
+    "quantization": "NF4"
+  },
+  {
+    "drug": "erlotinib",
+    "arm": "dna_expression",
+    "seed": 4,
+    "accepted": 65,
+    "rejected": [],
+    "model": "meta-llama/Llama-3.1-8B-Instruct",
+    "revision": "0e9e39f249a16976918f6564b8830bc894c89659",
+    "temperature": 0.2,
+    "quantization": "NF4"
+  },
+  {
+    "drug": "erlotinib",
+    "arm": "dna_expression",
+    "seed": 5,
+    "accepted": 85,
+    "rejected": [
+      {
+        "value": {
+          "gene": "PIK3R1",
+          "measurement": "expression",
+          "reason": "PIK3R1 expression levels may impact drug response by regulating PI3K activity."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      }
+    ],
+    "model": "meta-llama/Llama-3.1-8B-Instruct",
+    "revision": "0e9e39f249a16976918f6564b8830bc894c89659",
+    "temperature": 0.2,
+    "quantization": "NF4"
+  },
+  {
+    "drug": "disulfiram",
+    "arm": "dna",
+    "seed": 1,
+    "accepted": 50,
+    "rejected": [
+      {
+        "value": {
+          "gene": "ALDH1A1",
+          "measurement": "expression",
+          "reason": "repurposed aldehyde dehydrogenase inhibitor"
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "GCLC",
+          "measurement": "expression",
+          "reason": "glutamate-cysteine ligase catalytic subunit"
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "GCLM",
+          "measurement": "expression",
+          "reason": "glutamate-cysteine ligase modifier subunit"
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "GPX1",
+          "measurement": "expression",
+          "reason": "glutathione peroxidase 1"
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "GPX4",
+          "measurement": "expression",
+          "reason": "glutathione peroxidase 4"
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "HMOX1",
+          "measurement": "expression",
+          "reason": "heme oxygenase 1"
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "MT1A",
+          "measurement": "expression",
+          "reason": "metallothionein 1A"
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "MT1B",
+          "measurement": "expression",
+          "reason": "metallothionein 1B"
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "MT1E",
+          "measurement": "expression",
+          "reason": "metallothionein 1E"
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "MT1G",
+          "measurement": "expression",
+          "reason": "metallothionein 1G"
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "MT1M",
+          "measurement": "expression",
+          "reason": "metallothionein 1M"
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "MT2A",
+          "measurement": "expression",
+          "reason": "metallothionein 2A"
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "MT3",
+          "measurement": "expression",
+          "reason": "metallothionein 3"
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "NQO1",
+          "measurement": "expression",
+          "reason": "NAD(P)H quinone dehydrogenase 1"
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "PDHA1",
+          "measurement": "expression",
+          "reason": "pyruvate dehydrogenase E1 subunit alpha 1"
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "PDHB",
+          "measurement": "expression",
+          "reason": "pyruvate dehydrogenase E1 subunit beta"
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "PSMB5",
+          "measurement": "expression",
+          "reason": "proteasome 20S subunit beta 5"
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "PSMD1",
+          "measurement": "expression",
+          "reason": "proteasome 26S subunit, non-ATPase 1"
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "SLC31A1",
+          "measurement": "expression",
+          "reason": "solute carrier family 31 member 1"
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "SOD1",
+          "measurement": "expression",
+          "reason": "superoxide dismutase 1"
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "SOD2",
+          "measurement": "expression",
+          "reason": "superoxide dismutase 2"
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "SOD2",
+          "measurement": "copy_number",
+          "reason": "superoxide dismutase 2"
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "SQSTM1",
+          "measurement": "expression",
+          "reason": "sequestosome 1"
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "TXN",
+          "measurement": "expression",
+          "reason": "thioredoxin"
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "TXNRD1",
+          "measurement": "expression",
+          "reason": "thioredoxin reductase 1"
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "UFD1",
+          "measurement": "expression",
+          "reason": "ubiquitin recognition factor in ER associated degradation 1"
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "VCP",
+          "measurement": "expression",
+          "reason": "valosin containing protein"
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "ATF4",
+          "measurement": "expression",
+          "reason": "activating transcription factor 4"
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "CAT",
+          "measurement": "expression",
+          "reason": "catalase"
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "CCS",
+          "measurement": "expression",
+          "reason": "copper chaperone for superoxide dismutase"
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "COMMD1",
+          "measurement": "expression",
+          "reason": "copper metabolism domain containing 1"
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "CP",
+          "measurement": "expression",
+          "reason": "ceruloplasmin"
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "DBH",
+          "measurement": "expression",
+          "reason": "dopamine beta-hydroxylase"
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "DDIT3",
+          "measurement": "expression",
+          "reason": "DNA damage inducible transcript 3"
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "DLAT",
+          "measurement": "expression",
+          "reason": "dihydrolipoamide S-acetyltransferase"
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "DLD",
+          "measurement": "expression",
+          "reason": "dihydrolipoamide dehydrogenase"
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "FDX1",
+          "measurement": "expression",
+          "reason": "ferredoxin 1"
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "GSR",
+          "measurement": "expression",
+          "reason": "glutathione-disulfide reductase"
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "HSPA5",
+          "measurement": "expression",
+          "reason": "heat shock protein family A (Hsp70) member 5"
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "LIAS",
+          "measurement": "expression",
+          "reason": "lipoic acid synthetase"
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "MT1F",
+          "measurement": "expression",
+          "reason": "metallothionein 1F"
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "MT1H",
+          "measurement": "expression",
+          "reason": "metallothionein 1H"
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "MT1X",
+          "measurement": "expression",
+          "reason": "metallothionein 1X"
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "NPLC4",
+          "measurement": "expression",
+          "reason": "NPL4 homolog, ubiquitin recognition factor"
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "NPLC4",
+          "measurement": "copy_number",
+          "reason": "NPL4 homolog, ubiquitin recognition factor"
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "ATOX1",
+          "measurement": "expression",
+          "reason": "antioxidant 1 copper chaperone"
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "ATP7A",
+          "measurement": "expression",
+          "reason": "ATPase copper transporting alpha"
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "ATP7B",
+          "measurement": "expression",
+          "reason": "ATPase copper transporting beta"
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "CCS",
+          "measurement": "expression",
+          "reason": "copper chaperone for superoxide dismutase"
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "CCS",
+          "measurement": "copy_number",
+          "reason": "copper chaperone for superoxide dismutase"
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "CP",
+          "measurement": "expression",
+          "reason": "ceruloplasmin"
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "CP",
+          "measurement": "copy_number",
+          "reason": "ceruloplasmin"
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "SLC31A1",
+          "measurement": "expression",
+          "reason": "solute carrier family 31 member 1"
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      }
+    ],
+    "model": "meta-llama/Llama-3.1-8B-Instruct",
+    "revision": "0e9e39f249a16976918f6564b8830bc894c89659",
+    "temperature": 0.2,
+    "quantization": "NF4"
+  },
+  {
+    "drug": "disulfiram",
+    "arm": "dna",
+    "seed": 2,
+    "accepted": 73,
+    "rejected": [],
+    "model": "meta-llama/Llama-3.1-8B-Instruct",
+    "revision": "0e9e39f249a16976918f6564b8830bc894c89659",
+    "temperature": 0.2,
+    "quantization": "NF4"
+  },
+  {
+    "drug": "disulfiram",
+    "arm": "dna",
+    "seed": 3,
+    "accepted": 63,
+    "rejected": [
+      {
+        "value": {
+          "gene": "SOD2",
+          "measurement": "copy_number",
+          "reason": "SOD2 amplification may lead to its overexpression, increasing its ability to regulate superoxide levels and potentially conferring resistance to disulfiram."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      }
+    ],
+    "model": "meta-llama/Llama-3.1-8B-Instruct",
+    "revision": "0e9e39f249a16976918f6564b8830bc894c89659",
+    "temperature": 0.2,
+    "quantization": "NF4"
+  },
+  {
+    "drug": "disulfiram",
+    "arm": "dna",
+    "seed": 4,
+    "accepted": 63,
+    "rejected": [],
+    "model": "meta-llama/Llama-3.1-8B-Instruct",
+    "revision": "0e9e39f249a16976918f6564b8830bc894c89659",
+    "temperature": 0.2,
+    "quantization": "NF4"
+  },
+  {
+    "drug": "disulfiram",
+    "arm": "dna",
+    "seed": 5,
+    "accepted": 54,
+    "rejected": [],
+    "model": "meta-llama/Llama-3.1-8B-Instruct",
+    "revision": "0e9e39f249a16976918f6564b8830bc894c89659",
+    "temperature": 0.2,
+    "quantization": "NF4"
+  },
+  {
+    "drug": "disulfiram",
+    "arm": "dna_expression",
+    "seed": 1,
+    "accepted": 29,
+    "rejected": [
+      {
+        "value": {
+          "gene": "MT1A",
+          "measurement": "damaging",
+          "reason": "MT1A is a key regulator of metal homeostasis and disulfiram may induce its expression, leading to the increased sequestration of metals and the subsequent activation of stress response pathways."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "MT1A",
+          "measurement": "expression",
+          "reason": "MT1A is a key regulator of metal homeostasis and disulfiram may induce its expression, leading to the increased sequestration of metals and the subsequent activation of stress response pathways."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "ATF4",
+          "measurement": "expression",
+          "reason": "ATF4 is a transcription factor that regulates the expression of genes involved in stress response and cell survival. Disulfiram may induce its expression, leading to the activation of stress response pathways and the subsequent regulation of cell viability."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "GCLC",
+          "measurement": "expression",
+          "reason": "GCLC is a key enzyme involved in the synthesis of glutathione, a key antioxidant in the cell. Disulfiram may induce its expression, leading to the increased synthesis of glutathione and the subsequent regulation of redox state."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "GCLM",
+          "measurement": "expression",
+          "reason": "GCLM is a regulatory subunit of GCLC and its expression is induced by disulfiram, leading to the increased synthesis of glutathione and the subsequent regulation of redox state."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "GPX1",
+          "measurement": "expression",
+          "reason": "GPX1 is a key enzyme involved in the detoxification of reactive oxygen species. Disulfiram may induce its expression, leading to the increased detoxification of reactive oxygen species and the subsequent regulation of redox state."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "GPX4",
+          "measurement": "expression",
+          "reason": "GPX4 is a key enzyme involved in the detoxification of reactive oxygen species. Disulfiram may induce its expression, leading to the increased detoxification of reactive oxygen species and the subsequent regulation of redox state."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "HMOX1",
+          "measurement": "expression",
+          "reason": "HMOX1 is a key enzyme involved in the synthesis of heme oxygenase, a key antioxidant in the cell. Disulfiram may induce its expression, leading to the increased synthesis of heme oxygenase and the subsequent regulation of redox state."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "KEAP1",
+          "measurement": "damaging",
+          "reason": "KEAP1 is a key regulator of NRF2, a transcription factor that controls the expression of antioxidant and detoxification genes. Disulfiram may activate KEAP1, leading to the degradation of NRF2 and the subsequent activation of stress response pathways."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "NFE2L2",
+          "measurement": "damaging",
+          "reason": "NFE2L2 is a transcription factor that regulates the expression of antioxidant and detoxification genes. Disulfiram may activate NFE2L2, leading to the increased expression of genes involved in metal homeostasis and redox regulation."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "MT1A",
+          "measurement": "copy_number",
+          "reason": "MT1A is a key regulator of metal homeostasis and disulfiram may induce its expression, leading to the increased sequestration of metals and the subsequent activation of stress response pathways."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "ATF4",
+          "measurement": "copy_number",
+          "reason": "ATF4 is a transcription factor that regulates the expression of genes involved in stress response and cell survival. Disulfiram may induce its expression, leading to the activation of stress response pathways and the subsequent regulation of cell viability."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "GCLC",
+          "measurement": "copy_number",
+          "reason": "GCLC is a key enzyme involved in the synthesis of glutathione, a key antioxidant in the cell. Disulfiram may induce its expression, leading to the increased synthesis of glutathione and the subsequent regulation of redox state."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "GCLM",
+          "measurement": "copy_number",
+          "reason": "GCLM is a regulatory subunit of GCLC and its expression is induced by disulfiram, leading to the increased synthesis of glutathione and the subsequent regulation of redox state."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "GPX1",
+          "measurement": "copy_number",
+          "reason": "GPX1 is a key enzyme involved in the detoxification of reactive oxygen species. Disulfiram may induce its expression, leading to the increased detoxification of reactive oxygen species and the subsequent regulation of redox state."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "GPX4",
+          "measurement": "copy_number",
+          "reason": "GPX4 is a key enzyme involved in the detoxification of reactive oxygen species. Disulfiram may induce its expression, leading to the increased detoxification of reactive oxygen species and the subsequent regulation of redox state."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "HMOX1",
+          "measurement": "copy_number",
+          "reason": "HMOX1 is a key enzyme involved in the synthesis of heme oxygenase, a key antioxidant in the cell. Disulfiram may induce its expression, leading to the increased synthesis of heme oxygenase and the subsequent regulation of redox state."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "KEAP1",
+          "measurement": "expression",
+          "reason": "KEAP1 is a key regulator of NRF2, a transcription factor that controls the expression of antioxidant and detoxification genes. Disulfiram may activate KEAP1, leading to the degradation of NRF2 and the subsequent activation of stress response pathways."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "NFE2L2",
+          "measurement": "expression",
+          "reason": "NFE2L2 is a transcription factor that regulates the expression of antioxidant and detoxification genes. Disulfiram may activate NFE2L2, leading to the increased expression of genes involved in metal homeostasis and redox regulation."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "MT1A",
+          "measurement": "damaging",
+          "reason": "MT1A is a key regulator of metal homeostasis and disulfiram may induce its expression, leading to the increased sequestration of metals and the subsequent activation of stress response pathways."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "ATF4",
+          "measurement": "damaging",
+          "reason": "ATF4 is a transcription factor that regulates the expression of genes involved in stress response and cell survival. Disulfiram may induce its expression, leading to the activation of stress response pathways and the subsequent regulation of cell viability."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      }
+    ],
+    "model": "meta-llama/Llama-3.1-8B-Instruct",
+    "revision": "0e9e39f249a16976918f6564b8830bc894c89659",
+    "temperature": 0.2,
+    "quantization": "NF4"
+  },
+  {
+    "drug": "disulfiram",
+    "arm": "dna_expression",
+    "seed": 2,
+    "accepted": 1,
+    "rejected": [
+      {
+        "value": {
+          "gene": "KEAP1",
+          "measurement": "hotspot, damaging, copy_number, expression",
+          "reason": "As a key regulator of the Nrf2 pathway, KEAP1 mutations can lead to increased Nrf2 activity, which may be protective against disulfiram-induced stress."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "NFE2L2",
+          "measurement": "hotspot, damaging, copy_number, expression",
+          "reason": "NFE2L2 is a transcription factor that regulates antioxidant response element (ARE)-driven gene expression, which may be activated in response to disulfiram-induced oxidative stress."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "MT1A",
+          "measurement": "copy_number, expression",
+          "reason": "Metallothionein 1A is a key player in copper homeostasis and can be induced in response to oxidative stress, which may be relevant to disulfiram treatment."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "MT1B",
+          "measurement": "damaging, copy_number, expression",
+          "reason": "Metallothionein 1B is involved in copper storage and may be affected by disulfiram-induced oxidative stress."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "MT1E",
+          "measurement": "damaging, copy_number, expression",
+          "reason": "Metallothionein 1E is involved in copper storage and may be affected by disulfiram-induced oxidative stress."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "MT1F",
+          "measurement": "copy_number, expression",
+          "reason": "Metallothionein 1F is involved in copper storage and may be affected by disulfiram-induced oxidative stress."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "MT1G",
+          "measurement": "damaging, copy_number, expression",
+          "reason": "Metallothionein 1G is involved in copper storage and may be affected by disulfiram-induced oxidative stress."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "MT1H",
+          "measurement": "copy_number, expression",
+          "reason": "Metallothionein 1H is involved in copper storage and may be affected by disulfiram-induced oxidative stress."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "MT1M",
+          "measurement": "damaging, copy_number, expression",
+          "reason": "Metallothionein 1M is involved in copper storage and may be affected by disulfiram-induced oxidative stress."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "MT1X",
+          "measurement": "copy_number, expression",
+          "reason": "Metallothionein 1X is involved in copper storage and may be affected by disulfiram-induced oxidative stress."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "MT2A",
+          "measurement": "damaging, copy_number, expression",
+          "reason": "Metallothionein 2A is involved in copper storage and may be affected by disulfiram-induced oxidative stress."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "MT3",
+          "measurement": "damaging, copy_number, expression",
+          "reason": "Metallothionein 3 is involved in copper storage and may be affected by disulfiram-induced oxidative stress."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "MTF1",
+          "measurement": "damaging, copy_number, expression",
+          "reason": "Metal regulatory transcription factor 1 is involved in regulating metallothionein expression and may be affected by disulfiram-induced oxidative stress."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "ALDH1A1",
+          "measurement": "damaging, copy_number, expression",
+          "reason": "Aldehyde dehydrogenase 1 family member A1 is involved in detoxifying aldehydes and may be affected by disulfiram-induced oxidative stress."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "ALDH1A2",
+          "measurement": "damaging, copy_number, expression",
+          "reason": "Aldehyde dehydrogenase 1 family member A2 is involved in detoxifying aldehydes and may be affected by disulfiram-induced oxidative stress."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "ALDH1A3",
+          "measurement": "damaging, copy_number, expression",
+          "reason": "Aldehyde dehydrogenase 1 family member A3 is involved in detoxifying aldehydes and may be affected by disulfiram-induced oxidative stress."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "ALDH2",
+          "measurement": "damaging, copy_number, expression",
+          "reason": "Aldehyde dehydrogenase 2 family member is involved in detoxifying aldehydes and may be affected by disulfiram-induced oxidative stress."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "ALDH3A1",
+          "measurement": "damaging, copy_number, expression",
+          "reason": "Aldehyde dehydrogenase 3 family member A1 is involved in detoxifying aldehydes and may be affected by disulfiram-induced oxidative stress."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "ALDH3B1",
+          "measurement": "damaging, copy_number, expression",
+          "reason": "Aldehyde dehydrogenase 3 family member B1 is involved in detoxifying aldehydes and may be affected by disulfiram-induced oxidative stress."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "ATF4",
+          "measurement": "damaging, copy_number, expression",
+          "reason": "Activating transcription factor 4 is involved in regulating stress response and may be activated in response to disulfiram-induced stress."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "ATP7A",
+          "measurement": "damaging, copy_number, expression",
+          "reason": "ATPase copper transporting alpha is involved in copper transport and may be affected by disulfiram-induced oxidative stress."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "ATP7B",
+          "measurement": "damaging, copy_number, expression",
+          "reason": "ATPase copper transporting beta is involved in copper transport and may be affected by disulfiram-induced oxidative stress."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "CAT",
+          "measurement": "damaging, copy_number, expression",
+          "reason": "Catalase is involved in detoxifying hydrogen peroxide and may be affected by disulfiram-induced oxidative stress."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "CCS",
+          "measurement": "damaging, copy_number, expression",
+          "reason": "Copper chaperone for superoxide dismutase is involved in copper delivery to superoxide dismutase and may be affected by disulfiram-induced oxidative stress."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "COMMD1",
+          "measurement": "damaging, copy_number, expression",
+          "reason": "Copper metabolism domain containing 1 is involved in regulating copper homeostasis and may be affected by disulfiram-induced oxidative stress."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "CP",
+          "measurement": "damaging, copy_number, expression",
+          "reason": "Ceruloplasmin is involved in copper transport and may be affected by disulfiram-induced oxidative stress."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "DBH",
+          "measurement": "damaging, copy_number, expression",
+          "reason": "Dopamine beta-hydroxylase is involved in catecholamine biosynthesis and may be affected by disulfiram-induced oxidative stress."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "DDIT3",
+          "measurement": "damaging, copy_number, expression",
+          "reason": "DNA damage inducible transcript 3 is involved in regulating stress response and may be activated in response to disulfiram-induced stress."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "DLAT",
+          "measurement": "damaging, copy_number, expression",
+          "reason": "Dihydrolipoamide S-acetyltransferase is involved in the pyruvate dehydrogenase complex and may be affected by disulfiram-induced oxidative stress."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "DLD",
+          "measurement": "damaging, copy_number, expression",
+          "reason": "Dihydrolipoamide dehydrogenase is involved in the pyruvate dehydrogenase complex and may be affected by disulfiram-induced oxidative stress."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "FDX1",
+          "measurement": "damaging, copy_number, expression",
+          "reason": "Ferredoxin 1 is involved in electron transfer and may be affected by disulfiram-induced oxidative stress."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "GCLC",
+          "measurement": "damaging, copy_number, expression",
+          "reason": "Glutamate-cysteine ligase catalytic subunit is involved in glutathione biosynthesis and may be affected by disulfiram-induced oxidative stress."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "GCLM",
+          "measurement": "damaging, copy_number, expression",
+          "reason": "Glutamate-cysteine ligase modifier subunit is involved in glutathione biosynthesis and may be affected by disulfiram-induced oxidative stress."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "GPX1",
+          "measurement": "damaging, copy_number, expression",
+          "reason": "Glutathione peroxidase 1 is involved in detoxifying hydrogen peroxide and may be affected by disulfiram-induced oxidative stress."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "GPX4",
+          "measurement": "damaging, copy_number, expression",
+          "reason": "Glutathione peroxidase 4 is involved in detoxifying hydrogen peroxide and may be affected by disulfiram-induced oxidative stress."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "GSR",
+          "measurement": "damaging, copy_number, expression",
+          "reason": "Glutathione-disulfide reductase is involved in glutathione biosynthesis and may be affected by disulfiram-induced oxidative stress."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "HMOX1",
+          "measurement": "damaging, copy_number, expression",
+          "reason": "Heme oxygenase 1 is involved in detoxifying heme and may be affected by disulfiram-induced oxidative stress."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "HSPA5",
+          "measurement": "damaging, copy_number, expression",
+          "reason": "Heat shock protein family A (Hsp70) member 5 is involved in regulating stress response and may be activated in response to disulfiram-induced stress."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "LIAS",
+          "measurement": "damaging, copy_number, expression",
+          "reason": "Lipoic acid synthetase is involved in lipoic acid biosynthesis and may be affected by disulfiram-induced oxidative stress."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "MT1B",
+          "measurement": "damaging, copy_number, expression",
+          "reason": "Metallothionein 1B is involved in copper storage and may be affected by disulfiram-induced oxidative stress."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "MT1E",
+          "measurement": "damaging, copy_number, expression",
+          "reason": "Metallothionein 1E is involved in copper storage and may be affected by disulfiram-induced oxidative stress."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "MT1F",
+          "measurement": "copy_number, expression",
+          "reason": "Metallothionein 1F is involved in copper storage and may be affected by disulfiram-induced oxidative stress."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "MT1G",
+          "measurement": "damaging, copy_number, expression",
+          "reason": "Metallothionein 1G is involved in copper storage and may be affected by disulfiram-induced oxidative stress."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "MT1H",
+          "measurement": "copy_number, expression",
+          "reason": "Metallothionein 1H is involved in copper storage and may be affected by disulfiram-induced oxidative stress."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "MT1M",
+          "measurement": "damaging, copy_number, expression",
+          "reason": "Metallothionein 1M is involved in copper storage and may be affected by disulfiram-induced oxidative stress."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "MT1X",
+          "measurement": "copy_number, expression",
+          "reason": "Metallothionein 1X is involved in copper storage and may be affected by disulfiram-induced oxidative stress."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "MT2A",
+          "measurement": "damaging, copy_number, expression",
+          "reason": "Metallothionein 2A is involved in copper storage and may be affected by disulfiram-induced oxidative stress."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "MT3",
+          "measurement": "damaging, copy_number, expression",
+          "reason": "Metallothionein 3 is involved in copper storage and may be affected by disulfiram-induced oxidative stress."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "MTF1",
+          "measurement": "damaging, copy_number, expression",
+          "reason": "Metal regulatory transcription factor 1 is involved in regulating metallothionein expression and may be affected by disulfiram-induced oxidative stress."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "NFE2L2",
+          "measurement": "hotspot, damaging, copy_number, expression",
+          "reason": "NFE2L2 is a transcription factor that regulates antioxidant response element (ARE)-driven gene expression, which may be activated in response to disulfiram-induced oxidative stress."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "NPLOC4",
+          "measurement": "damaging, copy_number, expression",
+          "reason": "NPL4 homolog, ubiquitin recognition factor is involved in regulating protein turnover and may be affected by disulfiram-induced oxidative stress."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "NQO1",
+          "measurement": "copy_number, expression",
+          "reason": "NAD(P)H quinone dehydrogenase 1 is involved in detoxifying quinones and may be affected by disulfiram-induced oxidative stress."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "PDHA1",
+          "measurement": "copy_number, expression",
+          "reason": "Pyruvate dehydrogenase E1 subunit alpha 1 is involved in the pyruvate dehydrogenase complex and may be affected by disulfiram-induced oxidative stress."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "PDHB",
+          "measurement": "copy_number, expression",
+          "reason": "Pyruvate dehydrogenase E1 subunit beta is involved in the pyruvate dehydrogenase complex and may be affected by disulfiram-induced oxidative stress."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "PSMB5",
+          "measurement": "damaging, copy_number, expression",
+          "reason": "Proteasome 20S subunit beta 5 is involved in protein degradation and may be affected by disulfiram-induced oxidative stress."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "PSMD1",
+          "measurement": "damaging, copy_number, expression",
+          "reason": "Proteasome 26S subunit, non-ATPase 1 is involved in protein degradation and may be affected by disulfiram-induced oxidative stress."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "SLC31A1",
+          "measurement": "damaging, copy_number, expression",
+          "reason": "Solute carrier family 31 member 1 is involved in copper transport and may be affected by disulfiram-induced oxidative stress."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "SOD1",
+          "measurement": "damaging, copy_number, expression",
+          "reason": "Superoxide dismutase 1 is involved in detoxifying superoxide and may be affected by disulfiram-induced oxidative stress."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "SQSTM1",
+          "measurement": "damaging, copy_number, expression",
+          "reason": "Sequestosome 1 is involved in regulating protein turnover and may be affected by disulfiram-induced oxidative stress."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "TXN",
+          "measurement": "copy_number, expression",
+          "reason": "Thioredoxin is involved in reducing oxidized proteins and may be affected by disulfiram-induced oxidative stress."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      }
+    ],
+    "model": "meta-llama/Llama-3.1-8B-Instruct",
+    "revision": "0e9e39f249a16976918f6564b8830bc894c89659",
+    "temperature": 0.2,
+    "quantization": "NF4"
+  },
+  {
+    "drug": "disulfiram",
+    "arm": "dna_expression",
+    "seed": 3,
+    "accepted": 55,
+    "rejected": [
+      {
+        "value": {
+          "gene": "ALDH2",
+          "measurement": "expression",
+          "reason": "ALDH2's expression is a key determinant of its ability to regulate aldehyde metabolism, which may be relevant to disulfiram's mechanism of action."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      }
+    ],
+    "model": "meta-llama/Llama-3.1-8B-Instruct",
+    "revision": "0e9e39f249a16976918f6564b8830bc894c89659",
+    "temperature": 0.2,
+    "quantization": "NF4"
+  },
+  {
+    "drug": "disulfiram",
+    "arm": "dna_expression",
+    "seed": 4,
+    "accepted": 1,
+    "rejected": [
+      {
+        "value": {
+          "gene": "KEAP1",
+          "measurement": "hotspot, damaging, copy_number, expression",
+          "reason": "KEAP1 is a key regulator of the NRF2 pathway, which is involved in antioxidant response and detoxification. Disulfiram's aldehyde dehydrogenase inhibitory activity may disrupt this pathway, leading to changes in KEAP1 expression and copy number."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "NFE2L2",
+          "measurement": "hotspot, damaging, copy_number, expression",
+          "reason": "NFE2L2 is a transcription factor that regulates antioxidant response and is involved in the NRF2 pathway. Disulfiram's effects on KEAP1 may also impact NFE2L2 expression and copy number."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "MT1A",
+          "measurement": "copy_number, expression",
+          "reason": "MT1A is involved in metal homeostasis and antioxidant response. Disulfiram's copper chelating activity may lead to changes in MT1A expression and copy number."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "ATP7A",
+          "measurement": "damaging, copy_number, expression",
+          "reason": "ATP7A is involved in copper transport and homeostasis. Disulfiram's copper chelating activity may disrupt ATP7A function, leading to changes in its expression and copy number."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "ATP7B",
+          "measurement": "damaging, copy_number, expression",
+          "reason": "ATP7B is involved in copper transport and homeostasis. Disulfiram's copper chelating activity may disrupt ATP7B function, leading to changes in its expression and copy number."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "SLC31A1",
+          "measurement": "damaging, copy_number, expression",
+          "reason": "SLC31A1 is involved in copper transport and homeostasis. Disulfiram's copper chelating activity may disrupt SLC31A1 function, leading to changes in its expression and copy number."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "GCLC",
+          "measurement": "damaging, copy_number, expression",
+          "reason": "GCLC is involved in glutathione synthesis. Disulfiram's oxidative stress-inducing activity may lead to changes in GCLC expression and copy number."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "GCLM",
+          "measurement": "damaging, copy_number, expression",
+          "reason": "GCLM is involved in glutathione synthesis. Disulfiram's oxidative stress-inducing activity may lead to changes in GCLM expression and copy number."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "GPX1",
+          "measurement": "damaging, copy_number, expression",
+          "reason": "GPX1 is involved in antioxidant response. Disulfiram's oxidative stress-inducing activity may lead to changes in GPX1 expression and copy number."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "GPX4",
+          "measurement": "damaging, copy_number, expression",
+          "reason": "GPX4 is involved in antioxidant response. Disulfiram's oxidative stress-inducing activity may lead to changes in GPX4 expression and copy number."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "CAT",
+          "measurement": "damaging, copy_number, expression",
+          "reason": "CAT is involved in antioxidant response. Disulfiram's oxidative stress-inducing activity may lead to changes in CAT expression and copy number."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "HMOX1",
+          "measurement": "damaging, copy_number, expression",
+          "reason": "HMOX1 is involved in antioxidant response. Disulfiram's oxidative stress-inducing activity may lead to changes in HMOX1 expression and copy number."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "NQO1",
+          "measurement": "copy_number, expression",
+          "reason": "NQO1 is involved in antioxidant response. Disulfiram's oxidative stress-inducing activity may lead to changes in NQO1 expression and copy number."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "TXN",
+          "measurement": "copy_number, expression",
+          "reason": "TXN is involved in antioxidant response. Disulfiram's oxidative stress-inducing activity may lead to changes in TXN expression and copy number."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "TXNRD1",
+          "measurement": "damaging, copy_number, expression",
+          "reason": "TXNRD1 is involved in antioxidant response. Disulfiram's oxidative stress-inducing activity may lead to changes in TXNRD1 expression and copy number."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "SOD1",
+          "measurement": "damaging, copy_number, expression",
+          "reason": "SOD1 is involved in antioxidant response. Disulfiram's oxidative stress-inducing activity may lead to changes in SOD1 expression and copy number."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "SQSTM1",
+          "measurement": "damaging, copy_number, expression",
+          "reason": "SQSTM1 is involved in autophagy and antioxidant response. Disulfiram's oxidative stress-inducing activity may lead to changes in SQSTM1 expression and copy number."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "VCP",
+          "measurement": "damaging, copy_number, expression",
+          "reason": "VCP is involved in protein degradation and antioxidant response. Disulfiram's oxidative stress-inducing activity may lead to changes in VCP expression and copy number."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "ALDH1A1",
+          "measurement": "damaging, copy_number, expression",
+          "reason": "ALDH1A1 is involved in aldehyde metabolism. Disulfiram's aldehyde dehydrogenase inhibitory activity may lead to changes in ALDH1A1 expression and copy number."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "ALDH1A2",
+          "measurement": "damaging, copy_number, expression",
+          "reason": "ALDH1A2 is involved in aldehyde metabolism. Disulfiram's aldehyde dehydrogenase inhibitory activity may lead to changes in ALDH1A2 expression and copy number."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "ALDH1A3",
+          "measurement": "damaging, copy_number, expression",
+          "reason": "ALDH1A3 is involved in aldehyde metabolism. Disulfiram's aldehyde dehydrogenase inhibitory activity may lead to changes in ALDH1A3 expression and copy number."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "ALDH2",
+          "measurement": "damaging, copy_number, expression",
+          "reason": "ALDH2 is involved in aldehyde metabolism. Disulfiram's aldehyde dehydrogenase inhibitory activity may lead to changes in ALDH2 expression and copy number."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "ALDH3A1",
+          "measurement": "damaging, copy_number, expression",
+          "reason": "ALDH3A1 is involved in aldehyde metabolism. Disulfiram's aldehyde dehydrogenase inhibitory activity may lead to changes in ALDH3A1 expression and copy number."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "ALDH3B1",
+          "measurement": "damaging, copy_number, expression",
+          "reason": "ALDH3B1 is involved in aldehyde metabolism. Disulfiram's aldehyde dehydrogenase inhibitory activity may lead to changes in ALDH3B1 expression and copy number."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "ALDH2",
+          "measurement": "damaging, copy_number, expression",
+          "reason": "ALDH2 is involved in aldehyde metabolism. Disulfiram's aldehyde dehydrogenase inhibitory activity may lead to changes in ALDH2 expression and copy number."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "ALDH3A1",
+          "measurement": "damaging, copy_number, expression",
+          "reason": "ALDH3A1 is involved in aldehyde metabolism. Disulfiram's aldehyde dehydrogenase inhibitory activity may lead to changes in ALDH3A1 expression and copy number."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "ALDH3B1",
+          "measurement": "damaging, copy_number, expression",
+          "reason": "ALDH3B1 is involved in aldehyde metabolism. Disulfiram's aldehyde dehydrogenase inhibitory activity may lead to changes in ALDH3B1 expression and copy number."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "ALDH1A1",
+          "measurement": "damaging, copy_number, expression",
+          "reason": "ALDH1A1 is involved in aldehyde metabolism. Disulfiram's aldehyde dehydrogenase inhibitory activity may lead to changes in ALDH1A1 expression and copy number."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "ALDH1A2",
+          "measurement": "damaging, copy_number, expression",
+          "reason": "ALDH1A2 is involved in aldehyde metabolism. Disulfiram's aldehyde dehydrogenase inhibitory activity may lead to changes in ALDH1A2 expression and copy number."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "ALDH1A3",
+          "measurement": "damaging, copy_number, expression",
+          "reason": "ALDH1A3 is involved in aldehyde metabolism. Disulfiram's aldehyde dehydrogenase inhibitory activity may lead to changes in ALDH1A3 expression and copy number."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "ALDH2",
+          "measurement": "damaging, copy_number, expression",
+          "reason": "ALDH2 is involved in aldehyde metabolism. Disulfiram's aldehyde dehydrogenase inhibitory activity may lead to changes in ALDH2 expression and copy number."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "ALDH3A1",
+          "measurement": "damaging, copy_number, expression",
+          "reason": "ALDH3A1 is involved in aldehyde metabolism. Disulfiram's aldehyde dehydrogenase inhibitory activity may lead to changes in ALDH3A1 expression and copy number."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "ALDH3B1",
+          "measurement": "damaging, copy_number, expression",
+          "reason": "ALDH3B1 is involved in aldehyde metabolism. Disulfiram's aldehyde dehydrogenase inhibitory activity may lead to changes in ALDH3B1 expression and copy number."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "ALDH1A1",
+          "measurement": "damaging, copy_number, expression",
+          "reason": "ALDH1A1 is involved in aldehyde metabolism. Disulfiram's aldehyde dehydrogenase inhibitory activity may lead to changes in ALDH1A1 expression and copy number."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "ALDH1A2",
+          "measurement": "damaging, copy_number, expression",
+          "reason": "ALDH1A2 is involved in aldehyde metabolism. Disulfiram's aldehyde dehydrogenase inhibitory activity may lead to changes in ALDH1A2 expression and copy number."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "ALDH1A3",
+          "measurement": "damaging, copy_number, expression",
+          "reason": "ALDH1A3 is involved in aldehyde metabolism. Disulfiram's aldehyde dehydrogenase inhibitory activity may lead to changes in ALDH1A3 expression and copy number."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "ALDH2",
+          "measurement": "damaging, copy_number, expression",
+          "reason": "ALDH2 is involved in aldehyde metabolism. Disulfiram's aldehyde dehydrogenase inhibitory activity may lead to changes in ALDH2 expression and copy number."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "ALDH3A1",
+          "measurement": "damaging, copy_number, expression",
+          "reason": "ALDH3A1 is involved in aldehyde metabolism. Disulfiram's aldehyde dehydrogenase inhibitory activity may lead to changes in ALDH3A1 expression and copy number."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "ALDH3B1",
+          "measurement": "damaging, copy_number, expression",
+          "reason": "ALDH3B1 is involved in aldehyde metabolism. Disulfiram's aldehyde dehydrogenase inhibitory activity may lead to changes in ALDH3B1 expression and copy number."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "ALDH1A1",
+          "measurement": "damaging, copy_number, expression",
+          "reason": "ALDH1A1 is involved in aldehyde metabolism. Disulfiram's aldehyde dehydrogenase inhibitory activity may lead to changes in ALDH1A1 expression and copy number."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "ALDH1A2",
+          "measurement": "damaging, copy_number, expression",
+          "reason": "ALDH1A2 is involved in aldehyde metabolism. Disulfiram's aldehyde dehydrogenase inhibitory activity may lead to changes in ALDH1A2 expression and copy number."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "ALDH1A3",
+          "measurement": "damaging, copy_number, expression",
+          "reason": "ALDH1A3 is involved in aldehyde metabolism. Disulfiram's aldehyde dehydrogenase inhibitory activity may lead to changes in ALDH1A3 expression and copy number."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "ALDH2",
+          "measurement": "damaging, copy_number, expression",
+          "reason": "ALDH2 is involved in aldehyde metabolism. Disulfiram's aldehyde dehydrogenase inhibitory activity may lead to changes in ALDH2 expression and copy number."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "ALDH3A1",
+          "measurement": "damaging, copy_number, expression",
+          "reason": "ALDH3A1 is involved in aldehyde metabolism. Disulfiram's aldehyde dehydrogenase inhibitory activity may lead to changes in ALDH3A1 expression and copy number."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "ALDH3B1",
+          "measurement": "damaging, copy_number, expression",
+          "reason": "ALDH3B1 is involved in aldehyde metabolism. Disulfiram's aldehyde dehydrogenase inhibitory activity may lead to changes in ALDH3B1 expression and copy number."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "ALDH1A1",
+          "measurement": "damaging, copy_number, expression",
+          "reason": "ALDH1A1 is involved in aldehyde metabolism. Disulfiram's aldehyde dehydrogenase inhibitory activity may lead to changes in ALDH1A1 expression and copy number."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "ALDH1A2",
+          "measurement": "damaging, copy_number, expression",
+          "reason": "ALDH1A2 is involved in aldehyde metabolism. Disulfiram's aldehyde dehydrogenase inhibitory activity may lead to changes in ALDH1A2 expression and copy number."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "ALDH1A3",
+          "measurement": "damaging, copy_number, expression",
+          "reason": "ALDH1A3 is involved in aldehyde metabolism. Disulfiram's aldehyde dehydrogenase inhibitory activity may lead to changes in ALDH1A3 expression and copy number."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "ALDH2",
+          "measurement": "damaging, copy_number, expression",
+          "reason": "ALDH2 is involved in aldehyde metabolism. Disulfiram's aldehyde dehydrogenase inhibitory activity may lead to changes in ALDH2 expression and copy number."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "ALDH3A1",
+          "measurement": "damaging, copy_number, expression",
+          "reason": "ALDH3A1 is involved in aldehyde metabolism. Disulfiram's aldehyde dehydrogenase inhibitory activity may lead to changes in ALDH3A1 expression and copy number."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      }
+    ],
+    "model": "meta-llama/Llama-3.1-8B-Instruct",
+    "revision": "0e9e39f249a16976918f6564b8830bc894c89659",
+    "temperature": 0.2,
+    "quantization": "NF4"
+  },
+  {
+    "drug": "disulfiram",
+    "arm": "dna_expression",
+    "seed": 5,
+    "accepted": 1,
+    "rejected": [
+      {
+        "value": {
+          "gene": "KEAP1",
+          "measurement": "hotspot, damaging, copy_number, expression",
+          "reason": "As a key regulator of the Nrf2 pathway, KEAP1 mutations can lead to increased oxidative stress and sensitivity to disulfiram-induced aldehyde dehydrogenase inhibition."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "NFE2L2",
+          "measurement": "hotspot, damaging, copy_number, expression",
+          "reason": "NFE2L2 mutations can disrupt the Nrf2 pathway, leading to decreased antioxidant defenses and increased sensitivity to disulfiram-induced oxidative stress."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "MT1A",
+          "measurement": "copy_number, expression",
+          "reason": "Metallothionein 1A is involved in copper homeostasis and can be induced by disulfiram, leading to increased antioxidant defenses and reduced sensitivity to oxidative stress."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "GCLC",
+          "measurement": "damaging, copy_number, expression",
+          "reason": "Glutamate-cysteine ligase catalytic subunit is involved in glutathione synthesis, which can be impaired by disulfiram-induced oxidative stress, leading to decreased antioxidant defenses."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "GCLM",
+          "measurement": "damaging, copy_number, expression",
+          "reason": "Glutamate-cysteine ligase modifier subunit is involved in glutathione synthesis, which can be impaired by disulfiram-induced oxidative stress, leading to decreased antioxidant defenses."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "GPX1",
+          "measurement": "damaging, copy_number, expression",
+          "reason": "Glutathione peroxidase 1 is involved in antioxidant defenses and can be induced by disulfiram, leading to increased antioxidant defenses and reduced sensitivity to oxidative stress."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "GPX4",
+          "measurement": "damaging, copy_number, expression",
+          "reason": "Glutathione peroxidase 4 is involved in antioxidant defenses and can be induced by disulfiram, leading to increased antioxidant defenses and reduced sensitivity to oxidative stress."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "SOD1",
+          "measurement": "damaging, copy_number, expression",
+          "reason": "Superoxide dismutase 1 is involved in antioxidant defenses and can be induced by disulfiram, leading to increased antioxidant defenses and reduced sensitivity to oxidative stress."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "TXN",
+          "measurement": "copy_number, expression",
+          "reason": "Thioredoxin is involved in antioxidant defenses and can be induced by disulfiram, leading to increased antioxidant defenses and reduced sensitivity to oxidative stress."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "TXNRD1",
+          "measurement": "damaging, copy_number, expression",
+          "reason": "Thioredoxin reductase 1 is involved in antioxidant defenses and can be induced by disulfiram, leading to increased antioxidant defenses and reduced sensitivity to oxidative stress."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "ATF4",
+          "measurement": "damaging, copy_number, expression",
+          "reason": "Activating transcription factor 4 is involved in stress response and can be induced by disulfiram, leading to increased antioxidant defenses and reduced sensitivity to oxidative stress."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "HMOX1",
+          "measurement": "damaging, copy_number, expression",
+          "reason": "Heme oxygenase 1 is involved in antioxidant defenses and can be induced by disulfiram, leading to increased antioxidant defenses and reduced sensitivity to oxidative stress."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "NQO1",
+          "measurement": "copy_number, expression",
+          "reason": "NAD(P)H quinone dehydrogenase 1 is involved in antioxidant defenses and can be induced by disulfiram, leading to increased antioxidant defenses and reduced sensitivity to oxidative stress."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "PDHA1",
+          "measurement": "copy_number, expression",
+          "reason": "Pyruvate dehydrogenase E1 subunit alpha 1 is involved in energy metabolism and can be impaired by disulfiram-induced oxidative stress, leading to decreased energy production."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "PDHB",
+          "measurement": "copy_number, expression",
+          "reason": "Pyruvate dehydrogenase E1 subunit beta is involved in energy metabolism and can be impaired by disulfiram-induced oxidative stress, leading to decreased energy production."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "PSMB5",
+          "measurement": "damaging, copy_number, expression",
+          "reason": "Proteasome 20S subunit beta 5 is involved in protein degradation and can be impaired by disulfiram-induced oxidative stress, leading to decreased protein degradation."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "PSMD1",
+          "measurement": "damaging, copy_number, expression",
+          "reason": "Proteasome 26S subunit, non-ATPase 1 is involved in protein degradation and can be impaired by disulfiram-induced oxidative stress, leading to decreased protein degradation."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "SLC31A1",
+          "measurement": "damaging, copy_number, expression",
+          "reason": "Solute carrier family 31 member 1 is involved in copper transport and can be impaired by disulfiram-induced oxidative stress, leading to decreased antioxidant defenses."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "SQSTM1",
+          "measurement": "damaging, copy_number, expression",
+          "reason": "Sequestosome 1 is involved in autophagy and can be impaired by disulfiram-induced oxidative stress, leading to decreased autophagy."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "VCP",
+          "measurement": "damaging, copy_number, expression",
+          "reason": "Valosin containing protein is involved in protein degradation and can be impaired by disulfiram-induced oxidative stress, leading to decreased protein degradation."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "GSR",
+          "measurement": "damaging, copy_number, expression",
+          "reason": "Glutathione-disulfide reductase is involved in antioxidant defenses and can be induced by disulfiram, leading to increased antioxidant defenses and reduced sensitivity to oxidative stress."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "MT1B",
+          "measurement": "damaging, copy_number, expression",
+          "reason": "Metallothionein 1B is involved in copper homeostasis and can be induced by disulfiram, leading to increased antioxidant defenses and reduced sensitivity to oxidative stress."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "MT1E",
+          "measurement": "damaging, copy_number, expression",
+          "reason": "Metallothionein 1E is involved in copper homeostasis and can be induced by disulfiram, leading to increased antioxidant defenses and reduced sensitivity to oxidative stress."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "MT1F",
+          "measurement": "copy_number, expression",
+          "reason": "Metallothionein 1F is involved in copper homeostasis and can be induced by disulfiram, leading to increased antioxidant defenses and reduced sensitivity to oxidative stress."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "MT1G",
+          "measurement": "damaging, copy_number, expression",
+          "reason": "Metallothionein 1G is involved in copper homeostasis and can be induced by disulfiram, leading to increased antioxidant defenses and reduced sensitivity to oxidative stress."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "MT1H",
+          "measurement": "copy_number, expression",
+          "reason": "Metallothionein 1H is involved in copper homeostasis and can be induced by disulfiram, leading to increased antioxidant defenses and reduced sensitivity to oxidative stress."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "MT1M",
+          "measurement": "damaging, copy_number, expression",
+          "reason": "Metallothionein 1M is involved in copper homeostasis and can be induced by disulfiram, leading to increased antioxidant defenses and reduced sensitivity to oxidative stress."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "MT1X",
+          "measurement": "copy_number, expression",
+          "reason": "Metallothionein 1X is involved in copper homeostasis and can be induced by disulfiram, leading to increased antioxidant defenses and reduced sensitivity to oxidative stress."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "MT2A",
+          "measurement": "damaging, copy_number, expression",
+          "reason": "Metallothionein 2A is involved in copper homeostasis and can be induced by disulfiram, leading to increased antioxidant defenses and reduced sensitivity to oxidative stress."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "MT3",
+          "measurement": "damaging, copy_number, expression",
+          "reason": "Metallothionein 3 is involved in copper homeostasis and can be induced by disulfiram, leading to increased antioxidant defenses and reduced sensitivity to oxidative stress."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "MTF1",
+          "measurement": "damaging, copy_number, expression",
+          "reason": "Metal regulatory transcription factor 1 is involved in copper homeostasis and can be induced by disulfiram, leading to increased antioxidant defenses and reduced sensitivity to oxidative stress."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "CAT",
+          "measurement": "damaging, copy_number, expression",
+          "reason": "Catalase is involved in antioxidant defenses and can be induced by disulfiram, leading to increased antioxidant defenses and reduced sensitivity to oxidative stress."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "CCS",
+          "measurement": "damaging, copy_number, expression",
+          "reason": "Copper chaperone for superoxide dismutase is involved in antioxidant defenses and can be induced by disulfiram, leading to increased antioxidant defenses and reduced sensitivity to oxidative stress."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "CP",
+          "measurement": "damaging, copy_number, expression",
+          "reason": "Ceruloplasmin is involved in copper homeostasis and can be induced by disulfiram, leading to increased antioxidant defenses and reduced sensitivity to oxidative stress."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "DBH",
+          "measurement": "damaging, copy_number, expression",
+          "reason": "Dopamine beta-hydroxylase is involved in catecholamine metabolism and can be impaired by disulfiram-induced oxidative stress, leading to decreased catecholamine production."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "DDIT3",
+          "measurement": "damaging, copy_number, expression",
+          "reason": "DNA damage inducible transcript 3 is involved in stress response and can be induced by disulfiram, leading to increased antioxidant defenses and reduced sensitivity to oxidative stress."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "DLAT",
+          "measurement": "damaging, copy_number, expression",
+          "reason": "Dihydrolipoamide S-acetyltransferase is involved in energy metabolism and can be impaired by disulfiram-induced oxidative stress, leading to decreased energy production."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "DLD",
+          "measurement": "damaging, copy_number, expression",
+          "reason": "Dihydrolipoamide dehydrogenase is involved in energy metabolism and can be impaired by disulfiram-induced oxidative stress, leading to decreased energy production."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "FDX1",
+          "measurement": "damaging, copy_number, expression",
+          "reason": "Ferredoxin 1 is involved in energy metabolism and can be impaired by disulfiram-induced oxidative stress, leading to decreased energy production."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "LIAS",
+          "measurement": "damaging, copy_number, expression",
+          "reason": "Lipoic acid synthetase is involved in energy metabolism and can be impaired by disulfiram-induced oxidative stress, leading to decreased energy production."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "ATP7A",
+          "measurement": "damaging, copy_number, expression",
+          "reason": "ATPase copper transporting alpha is involved in copper homeostasis and can be induced by disulfiram, leading to increased antioxidant defenses and reduced sensitivity to oxidative stress."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "ATP7B",
+          "measurement": "damaging, copy_number, expression",
+          "reason": "ATPase copper transporting beta is involved in copper homeostasis and can be induced by disulfiram, leading to increased antioxidant defenses and reduced sensitivity to oxidative stress."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "ATOX1",
+          "measurement": "copy_number, expression",
+          "reason": "Antioxidant 1 copper chaperone is involved in copper homeostasis and can be induced by disulfiram, leading to increased antioxidant defenses and reduced sensitivity to oxidative stress."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "COMMD1",
+          "measurement": "damaging, copy_number, expression",
+          "reason": "Copper metabolism domain containing 1 is involved in copper homeostasis and can be induced by disulfiram, leading to increased antioxidant defenses and reduced sensitivity to oxidative stress."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "CP",
+          "measurement": "damaging, copy_number, expression",
+          "reason": "Ceruloplasmin is involved in copper homeostasis and can be induced by disulfiram, leading to increased antioxidant defenses and reduced sensitivity to oxidative stress."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "DBH",
+          "measurement": "damaging, copy_number, expression",
+          "reason": "Dopamine beta-hydroxylase is involved in catecholamine metabolism and can be impaired by disulfiram-induced oxidative stress, leading to decreased catecholamine production."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "DDIT3",
+          "measurement": "damaging, copy_number, expression",
+          "reason": "DNA damage inducible transcript 3 is involved in stress response and can be induced by disulfiram, leading to increased antioxidant defenses and reduced sensitivity to oxidative stress."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "DLAT",
+          "measurement": "damaging, copy_number, expression",
+          "reason": "Dihydrolipoamide S-acetyltransferase is involved in energy metabolism and can be impaired by disulfiram-induced oxidative stress, leading to decreased energy production."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "DLD",
+          "measurement": "damaging, copy_number, expression",
+          "reason": "Dihydrolipoamide dehydrogenase is involved in energy metabolism and can be impaired by disulfiram-induced oxidative stress, leading to decreased energy production."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "FDX1",
+          "measurement": "damaging, copy_number, expression",
+          "reason": "Ferredoxin 1 is involved in energy metabolism and can be impaired by disulfiram-induced oxidative stress, leading to decreased energy production."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "LIAS",
+          "measurement": "damaging, copy_number, expression",
+          "reason": "Lipoic acid synthetase is involved in energy metabolism and can be impaired by disulfiram-induced oxidative stress, leading to decreased energy production."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "ALDH1A1",
+          "measurement": "damaging, copy_number, expression",
+          "reason": "Aldehyde dehydrogenase 1 family member A1 is involved in aldehyde metabolism and can be impaired by disulfiram-induced oxidative stress, leading to decreased aldehyde metabolism."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "ALDH1A2",
+          "measurement": "damaging, copy_number, expression",
+          "reason": "Aldehyde dehydrogenase 1 family member A2 is involved in aldehyde metabolism and can be impaired by disulfiram-induced oxidative stress, leading to decreased aldehyde metabolism."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "ALDH1A3",
+          "measurement": "damaging, copy_number, expression",
+          "reason": "Aldehyde dehydrogenase 1 family member A3 is involved in aldehyde metabolism and can be impaired by disulfiram-induced oxidative stress, leading to decreased aldehyde metabolism."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      }
+    ],
+    "model": "meta-llama/Llama-3.1-8B-Instruct",
+    "revision": "0e9e39f249a16976918f6564b8830bc894c89659",
+    "temperature": 0.2,
+    "quantization": "NF4"
+  },
+  {
+    "drug": "paclitaxel",
+    "arm": "dna",
+    "seed": 1,
+    "accepted": 74,
+    "rejected": [],
+    "model": "meta-llama/Llama-3.1-8B-Instruct",
+    "revision": "0e9e39f249a16976918f6564b8830bc894c89659",
+    "temperature": 0.2,
+    "quantization": "NF4"
+  },
+  {
+    "drug": "paclitaxel",
+    "arm": "dna",
+    "seed": 2,
+    "accepted": 78,
+    "rejected": [],
+    "model": "meta-llama/Llama-3.1-8B-Instruct",
+    "revision": "0e9e39f249a16976918f6564b8830bc894c89659",
+    "temperature": 0.2,
+    "quantization": "NF4"
+  },
+  {
+    "drug": "paclitaxel",
+    "arm": "dna",
+    "seed": 3,
+    "accepted": 22,
+    "rejected": [
+      {
+        "value": {
+          "gene": "TUBB2A",
+          "measurement": "damaging",
+          "reason": "Paclitaxel stabilizes microtubules, and tubulin beta 2A class IIa is a key component of microtubules, and its mutations can lead to cancer."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "TUBB2B",
+          "measurement": "damaging",
+          "reason": "Paclitaxel stabilizes microtubules, and tubulin beta 2B class IIb is a key component of microtubules, and its mutations can lead to cancer."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "TUBB",
+          "measurement": "expression",
+          "reason": "Paclitaxel stabilizes microtubules, and tubulin beta class I is a key component of microtubules, and its expression levels can affect microtubule stability."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "TUBB1",
+          "measurement": "expression",
+          "reason": "Paclitaxel stabilizes microtubules, and tubulin beta 1 class VI is a key component of microtubules, and its expression levels can affect microtubule stability."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "TUBB3",
+          "measurement": "expression",
+          "reason": "Paclitaxel stabilizes microtubules, and tubulin beta 3 class III is a key component of microtubules, and its expression levels can affect microtubule stability."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "TUBB4A",
+          "measurement": "expression",
+          "reason": "Paclitaxel stabilizes microtubules, and tubulin beta 4A class IVa is a key component of microtubules, and its expression levels can affect microtubule stability."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "TUBB4B",
+          "measurement": "expression",
+          "reason": "Paclitaxel stabilizes microtubules, and tubulin beta 4B class IVb is a key component of microtubules, and its expression levels can affect microtubule stability."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "TUBB6",
+          "measurement": "expression",
+          "reason": "Paclitaxel stabilizes microtubules, and tubulin beta 6 class V is a key component of microtubules, and its expression levels can affect microtubule stability."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "TUBB2A",
+          "measurement": "expression",
+          "reason": "Paclitaxel stabilizes microtubules, and tubulin beta 2A class IIa is a key component of microtubules, and its expression levels can affect microtubule stability."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "TUBB2B",
+          "measurement": "expression",
+          "reason": "Paclitaxel stabilizes microtubules, and tubulin beta 2B class IIb is a key component of microtubules, and its expression levels can affect microtubule stability."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "TUBA1A",
+          "measurement": "hotspot",
+          "reason": "Paclitaxel stabilizes microtubules, and tubulin alpha 1a is a key component of microtubules, and hotspot mutations in this gene can lead to cancer."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "TUBA1B",
+          "measurement": "hotspot",
+          "reason": "Paclitaxel stabilizes microtubules, and tubulin alpha 1b is a key component of microtubules, and hotspot mutations in this gene can lead to cancer."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "TUBA1C",
+          "measurement": "hotspot",
+          "reason": "Paclitaxel stabilizes microtubules, and tubulin alpha 1c is a key component of microtubules, and hotspot mutations in this gene can lead to cancer."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "TUBA4A",
+          "measurement": "hotspot",
+          "reason": "Paclitaxel stabilizes microtubules, and tubulin alpha 4a is a key component of microtubules, and hotspot mutations in this gene can lead to cancer."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "TUBB",
+          "measurement": "hotspot",
+          "reason": "Paclitaxel stabilizes microtubules, and tubulin beta class I is a key component of microtubules, and hotspot mutations in this gene can lead to cancer."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "TUBB1",
+          "measurement": "hotspot",
+          "reason": "Paclitaxel stabilizes microtubules, and tubulin beta 1 class VI is a key component of microtubules, and hotspot mutations in this gene can lead to cancer."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "TUBB3",
+          "measurement": "hotspot",
+          "reason": "Paclitaxel stabilizes microtubules, and tubulin beta 3 class III is a key component of microtubules, and hotspot mutations in this gene can lead to cancer."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "TUBB4A",
+          "measurement": "hotspot",
+          "reason": "Paclitaxel stabilizes microtubules, and tubulin beta 4A class IVa is a key component of microtubules, and hotspot mutations in this gene can lead to cancer."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "TUBB4B",
+          "measurement": "hotspot",
+          "reason": "Paclitaxel stabilizes microtubules, and tubulin beta 4B class IVb is a key component of microtubules, and hotspot mutations in this gene can lead to cancer."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "TUBB6",
+          "measurement": "hotspot",
+          "reason": "Paclitaxel stabilizes microtubules, and tubulin beta 6 class V is a key component of microtubules, and hotspot mutations in this gene can lead to cancer."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "TUBB2A",
+          "measurement": "hotspot",
+          "reason": "Paclitaxel stabilizes microtubules, and tubulin beta 2A class IIa is a key component of microtubules, and hotspot mutations in this gene can lead to cancer."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "TUBB2B",
+          "measurement": "hotspot",
+          "reason": "Paclitaxel stabilizes microtubules, and tubulin beta 2B class IIb is a key component of microtubules, and hotspot mutations in this gene can lead to cancer."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "TUBA1A",
+          "measurement": "copy_number",
+          "reason": "Paclitaxel stabilizes microtubules, and tubulin alpha 1a is a key component of microtubules, and its copy number can affect microtubule stability."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "TUBA1B",
+          "measurement": "copy_number",
+          "reason": "Paclitaxel stabilizes microtubules, and tubulin alpha 1b is a key component of microtubules, and its copy number can affect microtubule stability."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "TUBA1C",
+          "measurement": "copy_number",
+          "reason": "Paclitaxel stabilizes microtubules, and tubulin alpha 1c is a key component of microtubules, and its copy number can affect microtubule stability."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "TUBA4A",
+          "measurement": "copy_number",
+          "reason": "Paclitaxel stabilizes microtubules, and tubulin alpha 4a is a key component of microtubules, and its copy number can affect microtubule stability."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "TUBB",
+          "measurement": "copy_number",
+          "reason": "Paclitaxel stabilizes microtubules, and tubulin beta class I is a key component of microtubules, and its copy number can affect microtubule stability."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "TUBB1",
+          "measurement": "copy_number",
+          "reason": "Paclitaxel stabilizes microtubules, and tubulin beta 1 class VI is a key component of microtubules, and its copy number can affect microtubule stability."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "TUBB3",
+          "measurement": "copy_number",
+          "reason": "Paclitaxel stabilizes microtubules, and tubulin beta 3 class III is a key component of microtubules, and its copy number can affect microtubule stability."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "TUBB4A",
+          "measurement": "copy_number",
+          "reason": "Paclitaxel stabilizes microtubules, and tubulin beta 4A class IVa is a key component of microtubules, and its copy number can affect microtubule stability."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "TUBB4B",
+          "measurement": "copy_number",
+          "reason": "Paclitaxel stabilizes microtubules, and tubulin beta 4B class IVb is a key component of microtubules, and its copy number can affect microtubule stability."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "TUBB6",
+          "measurement": "copy_number",
+          "reason": "Paclitaxel stabilizes microtubules, and tubulin beta 6 class V is a key component of microtubules, and its copy number can affect microtubule stability."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      }
+    ],
+    "model": "meta-llama/Llama-3.1-8B-Instruct",
+    "revision": "0e9e39f249a16976918f6564b8830bc894c89659",
+    "temperature": 0.2,
+    "quantization": "NF4"
+  },
+  {
+    "drug": "paclitaxel",
+    "arm": "dna",
+    "seed": 4,
+    "accepted": 20,
+    "rejected": [
+      {
+        "value": {
+          "gene": "TUBB3",
+          "measurement": "copy_number",
+          "reason": "TUBB3 is essential for microtubule assembly, and changes in its copy number may impact microtubule stability and drug efficacy."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "TUBB4B",
+          "measurement": "damaging",
+          "reason": "TUBB4B is involved in microtubule dynamics, and damaging mutations may disrupt its function, leading to altered drug response."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "TUBB2B",
+          "measurement": "damaging",
+          "reason": "TUBB2B is essential for microtubule assembly, and damaging mutations may disrupt its function, leading to altered drug response."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "TUBB2A",
+          "measurement": "damaging",
+          "reason": "TUBB2A is essential for microtubule assembly, and damaging mutations may disrupt its function, leading to altered drug response."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "TUBB4A",
+          "measurement": "damaging",
+          "reason": "TUBB4A is involved in microtubule dynamics, and damaging mutations may disrupt its function, leading to altered drug response."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "TUBA1A",
+          "measurement": "damaging",
+          "reason": "TUBA1A is a key component of microtubules, and damaging mutations may disrupt its function, leading to altered drug response."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "TUBB2B",
+          "measurement": "damaging",
+          "reason": "TUBB2B is essential for microtubule assembly, and damaging mutations may disrupt its function, leading to altered drug response."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "TUBB6",
+          "measurement": "damaging",
+          "reason": "TUBB6 is involved in microtubule dynamics, and damaging mutations may disrupt its function, leading to altered drug response."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "TUBA1C",
+          "measurement": "copy_number",
+          "reason": "TUBA1C is a key component of microtubules, and changes in its copy number may impact microtubule stability and drug efficacy."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "TUBB1",
+          "measurement": "damaging",
+          "reason": "TUBB1 is involved in microtubule assembly, and damaging mutations may disrupt its function, leading to altered drug response."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "TUBB2A",
+          "measurement": "copy_number",
+          "reason": "TUBB2A is essential for microtubule assembly, and changes in its copy number may impact microtubule stability and drug efficacy."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "TUBB4A",
+          "measurement": "damaging",
+          "reason": "TUBB4A is involved in microtubule dynamics, and damaging mutations may disrupt its function, leading to altered drug response."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "TUBB",
+          "measurement": "damaging",
+          "reason": "TUBB is a key component of microtubules, and damaging mutations may disrupt its function, leading to altered drug response."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "TUBB3",
+          "measurement": "copy_number",
+          "reason": "TUBB3 is essential for microtubule assembly, and changes in its copy number may impact microtubule stability and drug efficacy."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "TUBB4B",
+          "measurement": "copy_number",
+          "reason": "TUBB4B is involved in microtubule dynamics, and changes in its copy number may impact microtubule stability and drug efficacy."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "TUBA1A",
+          "measurement": "copy_number",
+          "reason": "TUBA1A is a key component of microtubules, and changes in its copy number may impact microtubule stability and drug efficacy."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "TUBB2B",
+          "measurement": "copy_number",
+          "reason": "TUBB2B is essential for microtubule assembly, and changes in its copy number may impact microtubule stability and drug efficacy."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "TUBB6",
+          "measurement": "copy_number",
+          "reason": "TUBB6 is involved in microtubule dynamics, and changes in its copy number may impact microtubule stability and drug efficacy."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "TUBA1C",
+          "measurement": "damaging",
+          "reason": "TUBA1C is a key component of microtubules, and damaging mutations may disrupt its function, leading to altered drug response."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "TUBB1",
+          "measurement": "copy_number",
+          "reason": "TUBB1 is involved in microtubule assembly, and changes in its copy number may impact microtubule stability and drug efficacy."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "TUBB2A",
+          "measurement": "damaging",
+          "reason": "TUBB2A is essential for microtubule assembly, and damaging mutations may disrupt its function, leading to altered drug response."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "TUBB4A",
+          "measurement": "copy_number",
+          "reason": "TUBB4A is involved in microtubule dynamics, and changes in its copy number may impact microtubule stability and drug efficacy."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "TUBB",
+          "measurement": "copy_number",
+          "reason": "TUBB is a key component of microtubules, and changes in its copy number may impact microtubule stability and drug efficacy."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "TUBB3",
+          "measurement": "damaging",
+          "reason": "TUBB3 is essential for microtubule assembly, and damaging mutations may disrupt its function, leading to altered drug response."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "TUBB4B",
+          "measurement": "damaging",
+          "reason": "TUBB4B is involved in microtubule dynamics, and damaging mutations may disrupt its function, leading to altered drug response."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "TUBA1A",
+          "measurement": "damaging",
+          "reason": "TUBA1A is a key component of microtubules, and damaging mutations may disrupt its function, leading to altered drug response."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "TUBB2B",
+          "measurement": "damaging",
+          "reason": "TUBB2B is essential for microtubule assembly, and damaging mutations may disrupt its function, leading to altered drug response."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "TUBB6",
+          "measurement": "copy_number",
+          "reason": "TUBB6 is involved in microtubule dynamics, and changes in its copy number may impact microtubule stability and drug efficacy."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "TUBA1C",
+          "measurement": "copy_number",
+          "reason": "TUBA1C is a key component of microtubules, and changes in its copy number may impact microtubule stability and drug efficacy."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "TUBB1",
+          "measurement": "damaging",
+          "reason": "TUBB1 is involved in microtubule assembly, and damaging mutations may disrupt its function, leading to altered drug response."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "TUBB2A",
+          "measurement": "copy_number",
+          "reason": "TUBB2A is essential for microtubule assembly, and changes in its copy number may impact microtubule stability and drug efficacy."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "TUBB4A",
+          "measurement": "damaging",
+          "reason": "TUBB4A is involved in microtubule dynamics, and damaging mutations may disrupt its function, leading to altered drug response."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "TUBB",
+          "measurement": "damaging",
+          "reason": "TUBB is a key component of microtubules, and damaging mutations may disrupt its function, leading to altered drug response."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "TUBB3",
+          "measurement": "copy_number",
+          "reason": "TUBB3 is essential for microtubule assembly, and changes in its copy number may impact microtubule stability and drug efficacy."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "TUBB4B",
+          "measurement": "copy_number",
+          "reason": "TUBB4B is involved in microtubule dynamics, and changes in its copy number may impact microtubule stability and drug efficacy."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "TUBA1A",
+          "measurement": "copy_number",
+          "reason": "TUBA1A is a key component of microtubules, and changes in its copy number may impact microtubule stability and drug efficacy."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "TUBB2B",
+          "measurement": "copy_number",
+          "reason": "TUBB2B is essential for microtubule assembly, and changes in its copy number may impact microtubule stability and drug efficacy."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "TUBB6",
+          "measurement": "damaging",
+          "reason": "TUBB6 is involved in microtubule dynamics, and damaging mutations may disrupt its function, leading to altered drug response."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "TUBA1C",
+          "measurement": "damaging",
+          "reason": "TUBA1C is a key component of microtubules, and damaging mutations may disrupt its function, leading to altered drug response."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "TUBB1",
+          "measurement": "copy_number",
+          "reason": "TUBB1 is involved in microtubule assembly, and changes in its copy number may impact microtubule stability and drug efficacy."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "TUBB2A",
+          "measurement": "damaging",
+          "reason": "TUBB2A is essential for microtubule assembly, and damaging mutations may disrupt its function, leading to altered drug response."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "TUBB4A",
+          "measurement": "copy_number",
+          "reason": "TUBB4A is involved in microtubule dynamics, and changes in its copy number may impact microtubule stability and drug efficacy."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "TUBB",
+          "measurement": "copy_number",
+          "reason": "TUBB is a key component of microtubules, and changes in its copy number may impact microtubule stability and drug efficacy."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      }
+    ],
+    "model": "meta-llama/Llama-3.1-8B-Instruct",
+    "revision": "0e9e39f249a16976918f6564b8830bc894c89659",
+    "temperature": 0.2,
+    "quantization": "NF4"
+  },
+  {
+    "drug": "paclitaxel",
+    "arm": "dna",
+    "seed": 5,
+    "accepted": 74,
+    "rejected": [],
+    "model": "meta-llama/Llama-3.1-8B-Instruct",
+    "revision": "0e9e39f249a16976918f6564b8830bc894c89659",
+    "temperature": 0.2,
+    "quantization": "NF4"
+  },
+  {
+    "drug": "paclitaxel",
+    "arm": "dna_expression",
+    "seed": 1,
+    "accepted": 35,
+    "rejected": [
+      {
+        "value": {
+          "gene": "TUBB2A",
+          "measurement": "damaging",
+          "reason": "Paclitaxel's effect on microtubule dynamics involves tubulin beta 2A class IIa subunits, which are crucial for cell division and sensitivity to the drug."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "TUBB2B",
+          "measurement": "damaging",
+          "reason": "Paclitaxel targets tubulin beta 2B class IIb subunits, stabilizing microtubules and affecting cell viability and sensitivity to the drug."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "TUBB2A",
+          "measurement": "hotspot",
+          "reason": "Paclitaxel's effect on microtubule dynamics involves tubulin beta 2A class IIa subunits, which are crucial for cell division and sensitivity to the drug."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "TUBB2B",
+          "measurement": "hotspot",
+          "reason": "Paclitaxel targets tubulin beta 2B class IIb subunits, stabilizing microtubules and affecting cell viability and sensitivity to the drug."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "TUBB1",
+          "measurement": "hotspot",
+          "reason": "Paclitaxel's mechanism involves stabilizing microtubules composed of tubulin beta 1 class VI subunits, impacting cell division and sensitivity to the drug."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "TUBB3",
+          "measurement": "hotspot",
+          "reason": "Paclitaxel's microtubule stabilizing effect involves tubulin beta 3 class III subunits, which are crucial for cell division and sensitivity to paclitaxel."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "TUBA1A",
+          "measurement": "hotspot",
+          "reason": "Paclitaxel targets alpha tubulin subunits, specifically tubulin alpha 1a, to stabilize microtubules and disrupt normal spindle dynamics."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "TUBA1B",
+          "measurement": "hotspot",
+          "reason": "Paclitaxel's mechanism involves stabilizing microtubules composed of tubulin alpha 1b subunits, affecting cell division and sensitivity to the drug."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "TUBA1C",
+          "measurement": "hotspot",
+          "reason": "Paclitaxel targets tubulin alpha 1c subunits, stabilizing microtubules and disrupting normal spindle dynamics, which is crucial for cell viability."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "TUBB4A",
+          "measurement": "hotspot",
+          "reason": "Paclitaxel's microtubule stabilizing effect involves tubulin beta 4A class IVa subunits, which are essential for cell division and sensitivity to the drug."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "TUBB4B",
+          "measurement": "hotspot",
+          "reason": "Paclitaxel targets tubulin beta 4B class IVb subunits, stabilizing microtubules and affecting cell viability and sensitivity to the drug."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "TUBB6",
+          "measurement": "hotspot",
+          "reason": "Paclitaxel's mechanism involves stabilizing microtubules composed of tubulin beta 6 class V subunits, impacting cell division and sensitivity to the drug."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "TPX2",
+          "measurement": "hotspot",
+          "reason": "Paclitaxel's mechanism involves the microtubule nucleation factor TPX2, which is often mutated in cancer cells and can influence sensitivity to the drug."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "TUBB1",
+          "measurement": "expression",
+          "reason": "Paclitaxel's mechanism involves stabilizing microtubules composed of tubulin beta 1 class VI subunits, impacting cell division and sensitivity to the drug."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "TUBB3",
+          "measurement": "expression",
+          "reason": "Paclitaxel's microtubule stabilizing effect involves tubulin beta 3 class III subunits, which are crucial for cell division and sensitivity to paclitaxel."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "TUBA1A",
+          "measurement": "expression",
+          "reason": "Paclitaxel targets alpha tubulin subunits, specifically tubulin alpha 1a, to stabilize microtubules and disrupt normal spindle dynamics."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "TUBA1B",
+          "measurement": "expression",
+          "reason": "Paclitaxel's mechanism involves stabilizing microtubules composed of tubulin alpha 1b subunits, affecting cell division and sensitivity to the drug."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "TUBA1C",
+          "measurement": "expression",
+          "reason": "Paclitaxel targets tubulin alpha 1c subunits, stabilizing microtubules and disrupting normal spindle dynamics, which is crucial for cell viability."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "TUBB4A",
+          "measurement": "expression",
+          "reason": "Paclitaxel's microtubule stabilizing effect involves tubulin beta 4A class IVa subunits, which are essential for cell division and sensitivity to the drug."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "TUBB4B",
+          "measurement": "expression",
+          "reason": "Paclitaxel targets tubulin beta 4B class IVb subunits, stabilizing microtubules and affecting cell viability and sensitivity to the drug."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "TUBB6",
+          "measurement": "expression",
+          "reason": "Paclitaxel's mechanism involves stabilizing microtubules composed of tubulin beta 6 class V subunits, impacting cell division and sensitivity to the drug."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "TUBB2A",
+          "measurement": "expression",
+          "reason": "Paclitaxel's effect on microtubule dynamics involves tubulin beta 2A class IIa subunits, which are crucial for cell division and sensitivity to the drug."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "TUBB2B",
+          "measurement": "expression",
+          "reason": "Paclitaxel targets tubulin beta 2B class IIb subunits, stabilizing microtubules and affecting cell viability and sensitivity to the drug."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      }
+    ],
+    "model": "meta-llama/Llama-3.1-8B-Instruct",
+    "revision": "0e9e39f249a16976918f6564b8830bc894c89659",
+    "temperature": 0.2,
+    "quantization": "NF4"
+  },
+  {
+    "drug": "paclitaxel",
+    "arm": "dna_expression",
+    "seed": 2,
+    "accepted": 65,
+    "rejected": [],
+    "model": "meta-llama/Llama-3.1-8B-Instruct",
+    "revision": "0e9e39f249a16976918f6564b8830bc894c89659",
+    "temperature": 0.2,
+    "quantization": "NF4"
+  },
+  {
+    "drug": "paclitaxel",
+    "arm": "dna_expression",
+    "seed": 3,
+    "accepted": 69,
+    "rejected": [],
+    "model": "meta-llama/Llama-3.1-8B-Instruct",
+    "revision": "0e9e39f249a16976918f6564b8830bc894c89659",
+    "temperature": 0.2,
+    "quantization": "NF4"
+  },
+  {
+    "drug": "paclitaxel",
+    "arm": "dna_expression",
+    "seed": 4,
+    "accepted": 57,
+    "rejected": [],
+    "model": "meta-llama/Llama-3.1-8B-Instruct",
+    "revision": "0e9e39f249a16976918f6564b8830bc894c89659",
+    "temperature": 0.2,
+    "quantization": "NF4"
+  },
+  {
+    "drug": "paclitaxel",
+    "arm": "dna_expression",
+    "seed": 5,
+    "accepted": 69,
+    "rejected": [],
+    "model": "meta-llama/Llama-3.1-8B-Instruct",
+    "revision": "0e9e39f249a16976918f6564b8830bc894c89659",
+    "temperature": 0.2,
+    "quantization": "NF4"
+  },
+  {
+    "drug": "tepoxalin",
+    "arm": "dna",
+    "seed": 1,
+    "accepted": 41,
+    "rejected": [
+      {
+        "value": {
+          "gene": "PTGS2",
+          "measurement": "expression",
+          "reason": "As a key enzyme in the prostaglandin synthesis pathway, PTGS2 is a direct target of tepoxalin. Its expression levels may influence the drug's efficacy."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "PTGS1",
+          "measurement": "expression",
+          "reason": "Similar to PTGS2, PTGS1 is involved in the synthesis of prostaglandins and may be affected by tepoxalin treatment."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "PTGES2",
+          "measurement": "expression",
+          "reason": "PTGES2 is involved in the synthesis of prostaglandin E2, which may be influenced by tepoxalin's mechanism of action."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "PTGES",
+          "measurement": "expression",
+          "reason": "PTGES is responsible for the synthesis of prostaglandin E2, and its expression levels may impact the drug's effects."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "PTGER4",
+          "measurement": "expression",
+          "reason": "PTGER4 is a receptor for prostaglandin E2, and its expression levels may influence the drug's efficacy."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "PTGER3",
+          "measurement": "expression",
+          "reason": "PTGER3 is another receptor for prostaglandin E2, and its expression levels may impact the drug's effects."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "PTGER2",
+          "measurement": "expression",
+          "reason": "PTGER2 is a receptor for prostaglandin E2, and its expression levels may influence the drug's efficacy."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "PTGER1",
+          "measurement": "expression",
+          "reason": "PTGER1 is a receptor for prostaglandin E2, and its expression levels may impact the drug's effects."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "PTGIR",
+          "measurement": "expression",
+          "reason": "PTGIR is a receptor for prostaglandin I2, and its expression levels may influence the drug's efficacy."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "PTGDS",
+          "measurement": "expression",
+          "reason": "PTGDS is involved in the synthesis of prostaglandin D2, and its expression levels may impact the drug's effects."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "SLCO1B3",
+          "measurement": "expression",
+          "reason": "SLCO1B3 is involved in the transport of various compounds, and its expression levels may influence the drug's efficacy."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "SLCO1B1",
+          "measurement": "expression",
+          "reason": "SLCO1B1 is involved in the transport of various compounds, and its expression levels may impact the drug's effects."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "SLC7A11",
+          "measurement": "expression",
+          "reason": "SLC7A11 is involved in the transport of amino acids, and its expression levels may influence the drug's efficacy."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "SLC22A2",
+          "measurement": "expression",
+          "reason": "SLC22A2 is involved in the transport of various compounds, and its expression levels may impact the drug's effects."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "SLC22A1",
+          "measurement": "expression",
+          "reason": "SLC22A1 is involved in the transport of various compounds, and its expression levels may influence the drug's efficacy."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "RELA",
+          "measurement": "expression",
+          "reason": "RELA is involved in the regulation of cell signaling, and its expression levels may impact the drug's effects."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "PTGES",
+          "measurement": "damaging",
+          "reason": "PTGES's damaging mutations may impact the drug's effects in cancer cells."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "PTGER2",
+          "measurement": "damaging",
+          "reason": "PTGER2's damaging mutations may influence the drug's efficacy in cancer cells."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "CYP3A4",
+          "measurement": "expression",
+          "reason": "CYP3A4 is involved in the metabolism of various compounds, and its expression levels may influence the drug's efficacy."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "CYP2C9",
+          "measurement": "expression",
+          "reason": "CYP2C9 is involved in the metabolism of various compounds, and its expression levels may impact the drug's effects."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "CYP2C8",
+          "measurement": "expression",
+          "reason": "CYP2C8 is involved in the metabolism of various compounds, and its expression levels may influence the drug's efficacy."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "CASP3",
+          "measurement": "expression",
+          "reason": "CASP3 is involved in apoptosis, and its expression levels may impact the drug's effects."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "BAX",
+          "measurement": "expression",
+          "reason": "BAX is involved in apoptosis, and its expression levels may influence the drug's efficacy."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "ALOX5AP",
+          "measurement": "expression",
+          "reason": "ALOX5AP is involved in the regulation of leukotriene synthesis, and its expression levels may impact the drug's effects."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "ALOX5",
+          "measurement": "expression",
+          "reason": "ALOX5 is involved in the regulation of leukotriene synthesis, and its expression levels may influence the drug's efficacy."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "ALOX15B",
+          "measurement": "expression",
+          "reason": "ALOX15B is involved in the regulation of leukotriene synthesis, and its expression levels may impact the drug's effects."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "ALOX15",
+          "measurement": "expression",
+          "reason": "ALOX15 is involved in the regulation of leukotriene synthesis, and its expression levels may influence the drug's efficacy."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "ALOX12",
+          "measurement": "expression",
+          "reason": "ALOX12 is involved in the regulation of leukotriene synthesis, and its expression levels may impact the drug's effects."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "AIFM2",
+          "measurement": "expression",
+          "reason": "AIFM2 is involved in ferroptosis, and its expression levels may influence the drug's efficacy."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "ACSL4",
+          "measurement": "expression",
+          "reason": "ACSL4 is involved in the regulation of lipid metabolism, and its expression levels may impact the drug's effects."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "ABCG2",
+          "measurement": "expression",
+          "reason": "ABCG2 is involved in the transport of various compounds, and its expression levels may influence the drug's efficacy."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "ABCC2",
+          "measurement": "expression",
+          "reason": "ABCC2 is involved in the transport of various compounds, and its expression levels may impact the drug's effects."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "ABCC1",
+          "measurement": "expression",
+          "reason": "ABCC1 is involved in the transport of various compounds, and its expression levels may influence the drug's efficacy."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "ABCB1",
+          "measurement": "expression",
+          "reason": "ABCB1 is involved in the transport of various compounds, and its expression levels may impact the drug's effects."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "TBXAS1",
+          "measurement": "expression",
+          "reason": "TBXAS1 is involved in the synthesis of thromboxane A2, and its expression levels may influence the drug's efficacy."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "KEAP1",
+          "measurement": "copy_number",
+          "reason": "KEAP1's copy number may influence the drug's efficacy in cancer cells."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      }
+    ],
+    "model": "meta-llama/Llama-3.1-8B-Instruct",
+    "revision": "0e9e39f249a16976918f6564b8830bc894c89659",
+    "temperature": 0.2,
+    "quantization": "NF4"
+  },
+  {
+    "drug": "tepoxalin",
+    "arm": "dna",
+    "seed": 2,
+    "accepted": 3,
+    "rejected": [
+      {
+        "value": {
+          "gene": "PTGS2",
+          "measurement": "expression",
+          "reason": "As a key enzyme in the prostaglandin synthesis pathway, PTGS2 is a direct target of tepoxalin. Its expression levels may influence the efficacy of the drug."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "PTGS1",
+          "measurement": "expression",
+          "reason": "Similar to PTGS2, PTGS1 is involved in the synthesis of prostaglandins and may be affected by tepoxalin treatment."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "PTGIR",
+          "measurement": "expression",
+          "reason": "As a receptor for prostaglandin I2, PTGIR may play a role in mediating the effects of tepoxalin on cell viability."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "PTGES2",
+          "measurement": "expression",
+          "reason": "PTGES2 is involved in the synthesis of prostaglandin E2, which may be influenced by tepoxalin treatment and impact cell viability."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "PTGES",
+          "measurement": "expression",
+          "reason": "PTGES is another enzyme involved in the synthesis of prostaglandins, and its expression levels may be affected by tepoxalin treatment."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "PTGER4",
+          "measurement": "expression",
+          "reason": "PTGER4 is a receptor for prostaglandin E2, and its expression levels may influence the effects of tepoxalin on cell viability."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "PTGER3",
+          "measurement": "expression",
+          "reason": "PTGER3 is also a receptor for prostaglandin E2, and its expression levels may impact the efficacy of tepoxalin."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "PTGER2",
+          "measurement": "expression",
+          "reason": "PTGER2 is another receptor for prostaglandin E2, and its expression levels may be affected by tepoxalin treatment."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "PTGER1",
+          "measurement": "expression",
+          "reason": "PTGER1 is a receptor for prostaglandin E2, and its expression levels may influence the effects of tepoxalin on cell viability."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "PTGDS",
+          "measurement": "expression",
+          "reason": "PTGDS is involved in the synthesis of prostaglandin D2, which may be influenced by tepoxalin treatment and impact cell viability."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "PTEN",
+          "measurement": "expression",
+          "reason": "PTEN is a tumor suppressor gene, and its expression levels may be affected by tepoxalin treatment and impact cell viability."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "PTES",
+          "measurement": "expression",
+          "reason": "PTES is involved in the synthesis of prostaglandin E2, which may be influenced by tepoxalin treatment and impact cell viability."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "PTES",
+          "measurement": "expression",
+          "reason": "PTES is another enzyme involved in the synthesis of prostaglandins, and its expression levels may be affected by tepoxalin treatment."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "PTGIR",
+          "measurement": "expression",
+          "reason": "As a receptor for prostaglandin I2, PTGIR may play a role in mediating the effects of tepoxalin on cell viability."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "PTGIR",
+          "measurement": "expression",
+          "reason": "PTGIR is involved in the synthesis of prostaglandin I2, which may be influenced by tepoxalin treatment and impact cell viability."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "PTGIR",
+          "measurement": "expression",
+          "reason": "PTGIR is another enzyme involved in the synthesis of prostaglandins, and its expression levels may be affected by tepoxalin treatment."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "PTGIR",
+          "measurement": "expression",
+          "reason": "PTGIR is a receptor for prostaglandin I2, and its expression levels may influence the effects of tepoxalin on cell viability."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "PTGES2",
+          "measurement": "expression",
+          "reason": "PTGES2 is involved in the synthesis of prostaglandin E2, which may be influenced by tepoxalin treatment and impact cell viability."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "PTGES2",
+          "measurement": "expression",
+          "reason": "PTGES2 is another enzyme involved in the synthesis of prostaglandins, and its expression levels may be affected by tepoxalin treatment."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "PTGES2",
+          "measurement": "expression",
+          "reason": "PTGES2 is involved in the synthesis of prostaglandin E2, which may be influenced by tepoxalin treatment and impact cell viability."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "PTGES2",
+          "measurement": "expression",
+          "reason": "PTGES2 is a receptor for prostaglandin E2, and its expression levels may influence the effects of tepoxalin on cell viability."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "PTGES",
+          "measurement": "expression",
+          "reason": "PTGES is involved in the synthesis of prostaglandin E2, which may be influenced by tepoxalin treatment and impact cell viability."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "PTGES",
+          "measurement": "expression",
+          "reason": "PTGES is another enzyme involved in the synthesis of prostaglandins, and its expression levels may be affected by tepoxalin treatment."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "PTGES",
+          "measurement": "expression",
+          "reason": "PTGES is involved in the synthesis of prostaglandin E2, which may be influenced by tepoxalin treatment and impact cell viability."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "PTGES",
+          "measurement": "expression",
+          "reason": "PTGES is a receptor for prostaglandin E2, and its expression levels may influence the effects of tepoxalin on cell viability."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "PTGER4",
+          "measurement": "expression",
+          "reason": "PTGER4 is a receptor for prostaglandin E2, and its expression levels may influence the effects of tepoxalin on cell viability."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "PTGER4",
+          "measurement": "expression",
+          "reason": "PTGER4 is involved in the synthesis of prostaglandin E2, which may be influenced by tepoxalin treatment and impact cell viability."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "PTGER4",
+          "measurement": "expression",
+          "reason": "PTGER4 is another enzyme involved in the synthesis of prostaglandins, and its expression levels may be affected by tepoxalin treatment."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "PTGER4",
+          "measurement": "expression",
+          "reason": "PTGER4 is a receptor for prostaglandin E2, and its expression levels may influence the effects of tepoxalin on cell viability."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "PTGER3",
+          "measurement": "expression",
+          "reason": "PTGER3 is a receptor for prostaglandin E2, and its expression levels may influence the effects of tepoxalin on cell viability."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "PTGER3",
+          "measurement": "expression",
+          "reason": "PTGER3 is involved in the synthesis of prostaglandin E2, which may be influenced by tepoxalin treatment and impact cell viability."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "PTGER3",
+          "measurement": "expression",
+          "reason": "PTGER3 is another enzyme involved in the synthesis of prostaglandins, and its expression levels may be affected by tepoxalin treatment."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "PTGER3",
+          "measurement": "expression",
+          "reason": "PTGER3 is a receptor for prostaglandin E2, and its expression levels may influence the effects of tepoxalin on cell viability."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "PTGER2",
+          "measurement": "expression",
+          "reason": "PTGER2 is a receptor for prostaglandin E2, and its expression levels may influence the effects of tepoxalin on cell viability."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "PTGER2",
+          "measurement": "expression",
+          "reason": "PTGER2 is involved in the synthesis of prostaglandin E2, which may be influenced by tepoxalin treatment and impact cell viability."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "PTGER2",
+          "measurement": "expression",
+          "reason": "PTGER2 is another enzyme involved in the synthesis of prostaglandins, and its expression levels may be affected by tepoxalin treatment."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "PTGER2",
+          "measurement": "expression",
+          "reason": "PTGER2 is a receptor for prostaglandin E2, and its expression levels may influence the effects of tepoxalin on cell viability."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "PTGER1",
+          "measurement": "expression",
+          "reason": "PTGER1 is a receptor for prostaglandin E2, and its expression levels may influence the effects of tepoxalin on cell viability."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "PTGER1",
+          "measurement": "expression",
+          "reason": "PTGER1 is involved in the synthesis of prostaglandin E2, which may be influenced by tepoxalin treatment and impact cell viability."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "PTGER1",
+          "measurement": "expression",
+          "reason": "PTGER1 is another enzyme involved in the synthesis of prostaglandins, and its expression levels may be affected by tepoxalin treatment."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "PTGER1",
+          "measurement": "expression",
+          "reason": "PTGER1 is a receptor for prostaglandin E2, and its expression levels may influence the effects of tepoxalin on cell viability."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "PTGDS",
+          "measurement": "expression",
+          "reason": "PTGDS is involved in the synthesis of prostaglandin D2, which may be influenced by tepoxalin treatment and impact cell viability."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "PTGDS",
+          "measurement": "expression",
+          "reason": "PTGDS is another enzyme involved in the synthesis of prostaglandins, and its expression levels may be affected by tepoxalin treatment."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "PTGDS",
+          "measurement": "expression",
+          "reason": "PTGDS is involved in the synthesis of prostaglandin D2, which may be influenced by tepoxalin treatment and impact cell viability."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "PTGDS",
+          "measurement": "expression",
+          "reason": "PTGDS is a receptor for prostaglandin D2, and its expression levels may influence the effects of tepoxalin on cell viability."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "PTGES2",
+          "measurement": "expression",
+          "reason": "PTGES2 is involved in the synthesis of prostaglandin E2, which may be influenced by tepoxalin treatment and impact cell viability."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "PTGES2",
+          "measurement": "expression",
+          "reason": "PTGES2 is another enzyme involved in the synthesis of prostaglandins, and its expression levels may be affected by tepoxalin treatment."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "PTGES2",
+          "measurement": "expression",
+          "reason": "PTGES2 is involved in the synthesis of prostaglandin E2, which may be influenced by tepoxalin treatment and impact cell viability."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "PTGES2",
+          "measurement": "expression",
+          "reason": "PTGES2 is a receptor for prostaglandin E2, and its expression levels may influence the effects of tepoxalin on cell viability."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "PTGES",
+          "measurement": "expression",
+          "reason": "PTGES is involved in the synthesis of prostaglandin E2, which may be influenced by tepoxalin treatment and impact cell viability."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "PTGES",
+          "measurement": "expression",
+          "reason": "PTGES is another enzyme involved in the synthesis of prostaglandins, and its expression levels may be affected by tepoxalin treatment."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "PTGES",
+          "measurement": "expression",
+          "reason": "PTGES is involved in the synthesis of prostaglandin E2, which may be influenced by tepoxalin treatment and impact cell viability."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "PTGES",
+          "measurement": "expression",
+          "reason": "PTGES is a receptor for prostaglandin E2, and its expression levels may influence the effects of tepoxalin on cell viability."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "PTGER4",
+          "measurement": "expression",
+          "reason": "PTGER4 is a receptor for prostaglandin E2, and its expression levels may influence the effects of tepoxalin on cell viability."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "PTGER4",
+          "measurement": "expression",
+          "reason": "PTGER4 is involved in the synthesis of prostaglandin E2, which may be influenced by tepoxalin treatment and impact cell viability."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "PTGER4",
+          "measurement": "expression",
+          "reason": "PTGER4 is another enzyme involved in the synthesis of prostaglandins, and its expression levels may be affected by tepoxalin treatment."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "PTGER4",
+          "measurement": "expression",
+          "reason": "PTGER4 is a receptor for prostaglandin E2, and its expression levels may influence the effects of tepoxalin on cell viability."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "PTGER3",
+          "measurement": "expression",
+          "reason": "PTGER3 is a receptor for prostaglandin E2, and its expression levels may influence the effects of tepoxalin on cell viability."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "PTGER3",
+          "measurement": "expression",
+          "reason": "PTGER3 is involved in the synthesis of prostaglandin E2, which may be influenced by tepoxalin treatment and impact cell viability."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "PTGER3",
+          "measurement": "expression",
+          "reason": "PTGER3 is another enzyme involved in the synthesis of prostaglandins, and its expression levels may be affected by tepoxalin treatment."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "PTGER3",
+          "measurement": "expression",
+          "reason": "PTGER3 is a receptor for prostaglandin E2, and its expression levels may influence the effects of tepoxalin on cell viability."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "PTGER2",
+          "measurement": "expression",
+          "reason": "PTGER2 is a receptor for prostaglandin E2, and its expression levels may influence the effects of tepoxalin on cell viability."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "PTGER2",
+          "measurement": "expression",
+          "reason": "PTGER2 is involved in the synthesis of prostaglandin E2, which may be influenced by tepoxalin treatment and impact cell viability."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      }
+    ],
+    "model": "meta-llama/Llama-3.1-8B-Instruct",
+    "revision": "0e9e39f249a16976918f6564b8830bc894c89659",
+    "temperature": 0.2,
+    "quantization": "NF4"
+  },
+  {
+    "drug": "tepoxalin",
+    "arm": "dna",
+    "seed": 3,
+    "accepted": 52,
+    "rejected": [
+      {
+        "value": {
+          "gene": "PTGS2",
+          "measurement": "expression",
+          "reason": "As a key enzyme in the prostaglandin synthesis pathway, PTGS2 is a plausible target for tepoxalin's anti-inflammatory effects. Its expression levels may influence cell-line viability."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "PTGS1",
+          "measurement": "expression",
+          "reason": "Similar to PTGS2, PTGS1 is involved in prostaglandin synthesis and may be affected by tepoxalin's mechanism of action."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "PTGER3",
+          "measurement": "expression",
+          "reason": "As a receptor for prostaglandin E2, PTGER3 may play a role in mediating the effects of tepoxalin on cell-line viability."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "PTGER2",
+          "measurement": "expression",
+          "reason": "PTGER2 is another receptor for prostaglandin E2, and its expression levels may influence the response of cell lines to tepoxalin."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "PTGES2",
+          "measurement": "expression",
+          "reason": "PTGES2 is involved in the synthesis of prostaglandin E2, and its expression levels may be affected by tepoxalin's mechanism of action."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "PTGES",
+          "measurement": "expression",
+          "reason": "PTGES is a key enzyme in the synthesis of prostaglandin E2, and its expression levels may influence cell-line viability."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "PTGIR",
+          "measurement": "expression",
+          "reason": "PTGIR is a receptor for prostaglandin I2, and its expression levels may influence the response of cell lines to tepoxalin."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "PTGER4",
+          "measurement": "expression",
+          "reason": "PTGER4 is a receptor for prostaglandin E2, and its expression levels may influence cell-line viability."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "PTGER1",
+          "measurement": "expression",
+          "reason": "PTGER1 is a receptor for prostaglandin E2, and its expression levels may influence the response of cell lines to tepoxalin."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "PTGDS",
+          "measurement": "expression",
+          "reason": "PTGDS is involved in the synthesis of prostaglandin D2, and its expression levels may be affected by tepoxalin's mechanism of action."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "CYSLTR2",
+          "measurement": "damaging",
+          "reason": "CYSLTR2 is involved in the signaling of cysteinyl leukotrienes, and its damaging mutations may influence cell-line viability in response to tepoxalin."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      }
+    ],
+    "model": "meta-llama/Llama-3.1-8B-Instruct",
+    "revision": "0e9e39f249a16976918f6564b8830bc894c89659",
+    "temperature": 0.2,
+    "quantization": "NF4"
+  },
+  {
+    "drug": "tepoxalin",
+    "arm": "dna",
+    "seed": 4,
+    "accepted": 40,
+    "rejected": [
+      {
+        "value": {
+          "gene": "PTGS2",
+          "measurement": "expression",
+          "reason": "As a key enzyme in the synthesis of prostaglandins, PTGS2 is a direct target of tepoxalin's mechanism of action. Its expression levels may correlate with the compound's efficacy."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "PTGS1",
+          "measurement": "expression",
+          "reason": "Similar to PTGS2, PTGS1 is involved in the synthesis of prostaglandins and may be affected by tepoxalin's mechanism of action."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "PTGIR",
+          "measurement": "expression",
+          "reason": "As a receptor for prostaglandin I2, PTGIR may be involved in the downstream effects of tepoxalin's mechanism of action."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "PTGES2",
+          "measurement": "expression",
+          "reason": "PTGES2 is involved in the synthesis of prostaglandin E2, which may be affected by tepoxalin's mechanism of action."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "PTGES",
+          "measurement": "expression",
+          "reason": "PTGES is a key enzyme in the synthesis of prostaglandin E2, and its expression levels may correlate with the compound's efficacy."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "PTGER4",
+          "measurement": "expression",
+          "reason": "PTGER4 is a receptor for prostaglandin E2, and its expression levels may be affected by tepoxalin's mechanism of action."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "PTGER3",
+          "measurement": "expression",
+          "reason": "PTGER3 is a receptor for prostaglandin E2, and its expression levels may be affected by tepoxalin's mechanism of action."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "PTGER2",
+          "measurement": "expression",
+          "reason": "PTGER2 is a receptor for prostaglandin E2, and its expression levels may be affected by tepoxalin's mechanism of action."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "PTGER1",
+          "measurement": "expression",
+          "reason": "PTGER1 is a receptor for prostaglandin E2, and its expression levels may be affected by tepoxalin's mechanism of action."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "PTGDS",
+          "measurement": "expression",
+          "reason": "PTGDS is involved in the synthesis of prostaglandin D2, which may be affected by tepoxalin's mechanism of action."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "PTEN",
+          "measurement": "expression",
+          "reason": "PTEN's expression levels may be associated with cancer cell viability and tepoxalin's mechanism of action."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "NFE2L2",
+          "measurement": "expression",
+          "reason": "NFE2L2's expression levels may be associated with cancer cell viability and tepoxalin's mechanism of action."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "STAT3",
+          "measurement": "expression",
+          "reason": "STAT3's expression levels may be associated with cancer cell viability and tepoxalin's mechanism of action."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "SLCO1B3",
+          "measurement": "expression",
+          "reason": "SLCO1B3 is involved in the transport of various compounds, and its expression levels may be associated with cancer cell viability and tepoxalin's mechanism of action."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "SLCO1B1",
+          "measurement": "expression",
+          "reason": "SLCO1B1 is involved in the transport of various compounds, and its expression levels may be associated with cancer cell viability and tepoxalin's mechanism of action."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "SLC7A11",
+          "measurement": "expression",
+          "reason": "SLC7A11 is involved in the transport of amino acids, and its expression levels may be associated with cancer cell viability and tepoxalin's mechanism of action."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "SLC22A2",
+          "measurement": "expression",
+          "reason": "SLC22A2 is involved in the transport of various compounds, and its expression levels may be associated with cancer cell viability and tepoxalin's mechanism of action."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "SLC22A1",
+          "measurement": "expression",
+          "reason": "SLC22A1 is involved in the transport of various compounds, and its expression levels may be associated with cancer cell viability and tepoxalin's mechanism of action."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "RELA",
+          "measurement": "expression",
+          "reason": "RELA is involved in the regulation of NF-\u03baB signaling, and its expression levels may be associated with cancer cell viability and tepoxalin's mechanism of action."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "PTGES",
+          "measurement": "damaging",
+          "reason": "PTGES's damaging mutations may be associated with cancer cell viability and tepoxalin's mechanism of action."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "PTGER2",
+          "measurement": "damaging",
+          "reason": "PTGER2's damaging mutations may be associated with cancer cell viability and tepoxalin's mechanism of action."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "PTEN",
+          "measurement": "expression",
+          "reason": "PTEN's expression levels may be associated with cancer cell viability and tepoxalin's mechanism of action."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "NFE2L2",
+          "measurement": "expression",
+          "reason": "NFE2L2's expression levels may be associated with cancer cell viability and tepoxalin's mechanism of action."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "STAT3",
+          "measurement": "expression",
+          "reason": "STAT3's expression levels may be associated with cancer cell viability and tepoxalin's mechanism of action."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "KEAP1",
+          "measurement": "expression",
+          "reason": "KEAP1's expression levels may be associated with cancer cell viability and tepoxalin's mechanism of action."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "LTC4S",
+          "measurement": "expression",
+          "reason": "LTC4S is involved in the synthesis of leukotriene C4, and its expression levels may be associated with cancer cell viability and tepoxalin's mechanism of action."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "LTA4H",
+          "measurement": "expression",
+          "reason": "LTA4H is involved in the synthesis of leukotriene B4, and its expression levels may be associated with cancer cell viability and tepoxalin's mechanism of action."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "LTB4R",
+          "measurement": "expression",
+          "reason": "LTB4R is a receptor for leukotriene B4, and its expression levels may be associated with cancer cell viability and tepoxalin's mechanism of action."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      }
+    ],
+    "model": "meta-llama/Llama-3.1-8B-Instruct",
+    "revision": "0e9e39f249a16976918f6564b8830bc894c89659",
+    "temperature": 0.2,
+    "quantization": "NF4"
+  },
+  {
+    "drug": "tepoxalin",
+    "arm": "dna",
+    "seed": 5,
+    "accepted": 54,
+    "rejected": [
+      {
+        "value": {
+          "gene": "PTGS2",
+          "measurement": "expression",
+          "reason": "As a key enzyme in the prostaglandin synthesis pathway, PTGS2 is a direct target of tepoxalin. Its expression levels may influence the drug's efficacy."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "PTGS1",
+          "measurement": "expression",
+          "reason": "Similar to PTGS2, PTGS1 is involved in the synthesis of prostaglandins and may be affected by tepoxalin treatment."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "PTGER4",
+          "measurement": "expression",
+          "reason": "PTGER4 is a receptor for prostaglandin E2, which is a downstream product of PTGS2. Its expression levels may be influenced by the drug's effects on PTGS2."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "PTGER3",
+          "measurement": "expression",
+          "reason": "PTGER3 is another receptor for prostaglandin E2, and its expression levels may be affected by the drug's effects on PTGS2."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "PTGER2",
+          "measurement": "expression",
+          "reason": "PTGER2 is a receptor for prostaglandin E2, and its expression levels may be influenced by the drug's effects on PTGS2."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "PTGER1",
+          "measurement": "expression",
+          "reason": "PTGER1 is a receptor for prostaglandin E2, and its expression levels may be affected by the drug's effects on PTGS2."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "PTGES2",
+          "measurement": "expression",
+          "reason": "PTGES2 is involved in the synthesis of prostaglandin E2, which is a downstream product of PTGS2. Its expression levels may be influenced by the drug's effects on PTGS2."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "PTGES",
+          "measurement": "expression",
+          "reason": "PTGES is involved in the synthesis of prostaglandin E2, which is a downstream product of PTGS2. Its expression levels may be influenced by the drug's effects on PTGS2."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "PTGIR",
+          "measurement": "expression",
+          "reason": "PTGIR is a receptor for prostaglandin I2, which is a downstream product of PTGS2. Its expression levels may be influenced by the drug's effects on PTGS2."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      },
+      {
+        "value": {
+          "gene": "PTGDS",
+          "measurement": "expression",
+          "reason": "PTGDS is involved in the synthesis of prostaglandin D2, which is a downstream product of PTGS2. Its expression levels may be influenced by the drug's effects on PTGS2."
+        },
+        "error": "invalid or duplicate pair, or missing rationale"
+      }
+    ],
+    "model": "meta-llama/Llama-3.1-8B-Instruct",
+    "revision": "0e9e39f249a16976918f6564b8830bc894c89659",
+    "temperature": 0.2,
+    "quantization": "NF4"
+  },
+  {
+    "drug": "tepoxalin",
+    "arm": "dna_expression",
+    "seed": 1,
+    "accepted": 68,
+    "rejected": [],
+    "model": "meta-llama/Llama-3.1-8B-Instruct",
+    "revision": "0e9e39f249a16976918f6564b8830bc894c89659",
+    "temperature": 0.2,
+    "quantization": "NF4"
+  },
+  {
+    "drug": "tepoxalin",
+    "arm": "dna_expression",
+    "seed": 2,
+    "accepted": 70,
+    "rejected": [],
+    "model": "meta-llama/Llama-3.1-8B-Instruct",
+    "revision": "0e9e39f249a16976918f6564b8830bc894c89659",
+    "temperature": 0.2,
+    "quantization": "NF4"
+  },
+  {
+    "drug": "tepoxalin",
+    "arm": "dna_expression",
+    "seed": 3,
+    "accepted": 69,
+    "rejected": [],
+    "model": "meta-llama/Llama-3.1-8B-Instruct",
+    "revision": "0e9e39f249a16976918f6564b8830bc894c89659",
+    "temperature": 0.2,
+    "quantization": "NF4"
+  },
+  {
+    "drug": "tepoxalin",
+    "arm": "dna_expression",
+    "seed": 4,
+    "accepted": 63,
+    "rejected": [],
+    "model": "meta-llama/Llama-3.1-8B-Instruct",
+    "revision": "0e9e39f249a16976918f6564b8830bc894c89659",
+    "temperature": 0.2,
+    "quantization": "NF4"
+  },
+  {
+    "drug": "tepoxalin",
+    "arm": "dna_expression",
+    "seed": 5,
+    "accepted": 67,
+    "rejected": [],
+    "model": "meta-llama/Llama-3.1-8B-Instruct",
+    "revision": "0e9e39f249a16976918f6564b8830bc894c89659",
+    "temperature": 0.2,
+    "quantization": "NF4"
+  }
+]

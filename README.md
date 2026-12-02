@@ -2,6 +2,21 @@
 
 OncoSelect compares LLM-guided, statistical, and random selection of gene measurements for predicting drug response in cancer cell lines. It uses viability log₂ fold change from PRISM Repurposing Public 24Q2, molecular profiles from DepMap Public 26Q3, and elastic-net regression.
 
+## Saved evaluation
+
+The [four-drug evaluation](results/final/README.md) includes out-of-fold predictions, model and feature summaries, fitted feature coefficients, Llama rankings and generation records, and the erlotinib CRISPR and sensitivity analyses. The saved rankings can be reused without running Llama again.
+
+## Run the full evaluation
+
+Generate the source bundle and notebooks with `python3 scripts/build_final_bundle.py`. The command packages files locally.
+
+1. Put `oncoselect-final-cloud.zip`, `oncoselect-handoff.zip`, and the saved erlotinib results archive `interim-results (1).zip` in the Colab Drive folder `oncoselect-final`, or attach them as private inputs on Kaggle. The handoff carries the prepared matrices and frozen prompts. The results archive supplies the ten saved erlotinib answers.
+2. Open [notebook 03](notebooks/03_final_predictive_analysis.ipynb) on a CPU runtime and run numbered sections 1–3. This produces an erlotinib checkpoint and `oncoselect-erlotinib-review.zip` with predictive scores, the lineage comparison, and CRISPR overlap by hit direction and threshold. Leave `TESTED_GENES` empty for overlap only, or use a verified complete tested-gene CSV with a `gene` column.
+3. Open [notebook 04](notebooks/04_final_llama_rankings.ipynb) on a GPU runtime with the `HF_TOKEN` secret. It uses the recorded Llama revision and reuses matching seed files. Move `oncoselect-final-rankings.zip` into the input folder for notebook 03. Colab does this automatically when both notebooks use the same Drive folder.
+4. Resume notebook 03 and run section 4 to complete the four-drug comparison. Completed drug fits are saved in separate checkpoint ZIPs. In section 5, refit erlotinib after excluding positive EGFR hotspot calls and optionally provide the DepMap variant CSV for an allele-level table. Download `oncoselect-final-evaluation.zip` after section 5.
+
+The full evaluation logs input measurement counts and out-of-fold predictions. Its score table and separate lineage comparison use the same held-out lines for competing methods. The intervals in `paired_comparisons.csv` resample patient groups with the predictions held fixed. They describe uncertainty on the evaluated cohort. The two lineage models learn from within-lineage differences in both response and selected measurements, using averages computed on the training subset. A previously unseen lineage uses the overall training average as its starting prediction.
+
 ## Run in Colab or Kaggle
 
 1. Generate the code bundle with `python3 scripts/build_cloud_bundle.py`. Upload [`notebooks/01_interim_baselines.ipynb`](notebooks/01_interim_baselines.ipynb) to Colab or import it into a Kaggle notebook. Use a CPU runtime with internet access. In Colab, upload the generated `oncoselect-cloud.zip` when the setup cell asks for it. On Kaggle, attach it as a Dataset file.

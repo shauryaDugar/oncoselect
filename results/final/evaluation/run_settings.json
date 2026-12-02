@@ -1,0 +1,258 @@
+{
+  "erlotinib": {
+    "python": "3.13.18",
+    "numpy": "2.4.6",
+    "pandas": "2.2.3",
+    "quick": false,
+    "scikit_learn": "1.6.1",
+    "drugs": [
+      "erlotinib"
+    ],
+    "config": {
+      "seed": 41,
+      "outer_folds": 5,
+      "inner_folds": 3,
+      "random_draws": 10,
+      "pair_budget": 24,
+      "minimum_samples": 100,
+      "maximum_missing_fraction": 0.2,
+      "minimum_mutation_carriers": 3,
+      "alpha_fractions": [
+        1.0,
+        0.3,
+        0.1,
+        0.03
+      ],
+      "l1_ratios": [
+        0.25,
+        0.75
+      ],
+      "drugs": {
+        "erlotinib": {
+          "id": "BRD:BRD-K70401845-003-09-6",
+          "mechanism": "EGFR tyrosine kinase inhibitor. Consider receptor dependence, downstream signaling, bypass pathways, and epithelial state.",
+          "genes": "EGFR ERBB2 ERBB3 ERBB4 MET HGF AREG EREG EGF TGFA NRG1 KRAS NRAS HRAS BRAF RAF1 MAP2K1 MAP2K2 MAPK1 MAPK3 PIK3CA PIK3CB PIK3R1 PTEN AKT1 AKT2 MTOR RPTOR RICTOR STK11 KEAP1 ALK ROS1 RET FGFR1 FGFR2 FGFR3 AXL GAS6 IGF1R INSR SRC STAT3 SHC1 GRB2 SOS1 PTPN11 NF1 DUSP6 EPCAM CDH1 CDH2 VIM ZEB1 ZEB2 SNAI1 SNAI2 TWIST1 BCL2L11 BCL2 BCL2L1 MCL1 TP53 RB1"
+        },
+        "paclitaxel": {
+          "id": "BRD:BRD-K62008436-001-22-1",
+          "mechanism": "Microtubule stabilizer that disrupts normal spindle dynamics. Consider mitotic state, drug transport, and apoptosis.",
+          "genes": "TUBB TUBB1 TUBB2A TUBB2B TUBB3 TUBB4A TUBB4B TUBB6 TUBA1A TUBA1B TUBA1C TUBA4A MAPT MAP2 MAP4 STMN1 KIF11 KIF2C KIF18A KIF20A AURKA AURKB PLK1 TTK BUB1 BUB1B BUB3 MAD1L1 MAD2L1 CDC20 FZR1 CCNB1 CDK1 CDC25C CDKN1A BIRC5 CENPE CENPF NDC80 NUF2 TPX2 NUMA1 DYNC1H1 ABCB1 ABCC1 ABCG2 NR1I2 BCL2 BCL2L1 MCL1 BAX BAK1 CASP3 TP53"
+        },
+        "disulfiram": {
+          "id": "BRD:BRD-K32744045-001-31-2",
+          "mechanism": "Repurposed aldehyde dehydrogenase inhibitor with several reported cellular activities. Consider metal homeostasis, redox state, and protein turnover as hypotheses.",
+          "genes": "ALDH1A1 ALDH1A2 ALDH1A3 ALDH2 ALDH3A1 ALDH3B1 DBH NPLOC4 VCP UFD1 NFE2L2 KEAP1 SLC31A1 ATP7A ATP7B ATOX1 CCS COMMD1 CP FDX1 LIAS DLAT DLD PDHA1 PDHB MT1A MT1B MT1E MT1F MT1G MT1H MT1M MT1X MT2A MT3 MTF1 SOD1 SOD2 CAT GPX1 GPX4 GCLC GCLM GSR TXN TXNRD1 NQO1 HMOX1 PSMB5 PSMD1 SQSTM1 ATF4 DDIT3 HSPA5 ABCB1"
+        },
+        "tepoxalin": {
+          "id": "BRD:BRD-K89714990-001-01-5",
+          "mechanism": "Repurposed anti-inflammatory compound annotated as a cyclooxygenase and lipoxygenase inhibitor. Its cancer-cell viability effects may depend on drug transport and pathways beyond its intended targets.",
+          "genes": "PTGS1 PTGS2 ALOX5 ALOX5AP ALOX12 ALOX15 ALOX15B PLA2G4A PTGES PTGES2 PTGDS HPGDS LTA4H LTC4S LTB4R CYSLTR1 CYSLTR2 PTGER1 PTGER2 PTGER3 PTGER4 PTGIR TBXAS1 CYP2C8 CYP2C9 CYP3A4 ABCC1 ABCC2 ABCB1 ABCG2 SLC22A1 SLC22A2 SLCO1B1 SLCO1B3 SLC7A11 ACSL4 LPCAT3 GPX4 AIFM2 NFE2L2 KEAP1 GCLC GCLM PTEN MAPK1 NFKB1 RELA STAT3 HIF1A BAX CASP3"
+        }
+      },
+      "final_analysis": true
+    },
+    "llm_model": "meta-llama/Llama-3.1-8B-Instruct",
+    "llm_revision": "0e9e39f249a16976918f6564b8830bc894c89659",
+    "llm_quantization": "NF4",
+    "llm_temperature": 0.2,
+    "llm_seeds": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ]
+  },
+  "paclitaxel": {
+    "python": "3.13.18",
+    "numpy": "2.4.6",
+    "pandas": "2.2.3",
+    "quick": false,
+    "scikit_learn": "1.6.1",
+    "drugs": [
+      "paclitaxel"
+    ],
+    "config": {
+      "seed": 41,
+      "outer_folds": 5,
+      "inner_folds": 3,
+      "random_draws": 10,
+      "pair_budget": 24,
+      "minimum_samples": 100,
+      "maximum_missing_fraction": 0.2,
+      "minimum_mutation_carriers": 3,
+      "alpha_fractions": [
+        1.0,
+        0.3,
+        0.1,
+        0.03
+      ],
+      "l1_ratios": [
+        0.25,
+        0.75
+      ],
+      "drugs": {
+        "erlotinib": {
+          "id": "BRD:BRD-K70401845-003-09-6",
+          "mechanism": "EGFR tyrosine kinase inhibitor. Consider receptor dependence, downstream signaling, bypass pathways, and epithelial state.",
+          "genes": "EGFR ERBB2 ERBB3 ERBB4 MET HGF AREG EREG EGF TGFA NRG1 KRAS NRAS HRAS BRAF RAF1 MAP2K1 MAP2K2 MAPK1 MAPK3 PIK3CA PIK3CB PIK3R1 PTEN AKT1 AKT2 MTOR RPTOR RICTOR STK11 KEAP1 ALK ROS1 RET FGFR1 FGFR2 FGFR3 AXL GAS6 IGF1R INSR SRC STAT3 SHC1 GRB2 SOS1 PTPN11 NF1 DUSP6 EPCAM CDH1 CDH2 VIM ZEB1 ZEB2 SNAI1 SNAI2 TWIST1 BCL2L11 BCL2 BCL2L1 MCL1 TP53 RB1"
+        },
+        "paclitaxel": {
+          "id": "BRD:BRD-K62008436-001-22-1",
+          "mechanism": "Microtubule stabilizer that disrupts normal spindle dynamics. Consider mitotic state, drug transport, and apoptosis.",
+          "genes": "TUBB TUBB1 TUBB2A TUBB2B TUBB3 TUBB4A TUBB4B TUBB6 TUBA1A TUBA1B TUBA1C TUBA4A MAPT MAP2 MAP4 STMN1 KIF11 KIF2C KIF18A KIF20A AURKA AURKB PLK1 TTK BUB1 BUB1B BUB3 MAD1L1 MAD2L1 CDC20 FZR1 CCNB1 CDK1 CDC25C CDKN1A BIRC5 CENPE CENPF NDC80 NUF2 TPX2 NUMA1 DYNC1H1 ABCB1 ABCC1 ABCG2 NR1I2 BCL2 BCL2L1 MCL1 BAX BAK1 CASP3 TP53"
+        },
+        "disulfiram": {
+          "id": "BRD:BRD-K32744045-001-31-2",
+          "mechanism": "Repurposed aldehyde dehydrogenase inhibitor with several reported cellular activities. Consider metal homeostasis, redox state, and protein turnover as hypotheses.",
+          "genes": "ALDH1A1 ALDH1A2 ALDH1A3 ALDH2 ALDH3A1 ALDH3B1 DBH NPLOC4 VCP UFD1 NFE2L2 KEAP1 SLC31A1 ATP7A ATP7B ATOX1 CCS COMMD1 CP FDX1 LIAS DLAT DLD PDHA1 PDHB MT1A MT1B MT1E MT1F MT1G MT1H MT1M MT1X MT2A MT3 MTF1 SOD1 SOD2 CAT GPX1 GPX4 GCLC GCLM GSR TXN TXNRD1 NQO1 HMOX1 PSMB5 PSMD1 SQSTM1 ATF4 DDIT3 HSPA5 ABCB1"
+        },
+        "tepoxalin": {
+          "id": "BRD:BRD-K89714990-001-01-5",
+          "mechanism": "Repurposed anti-inflammatory compound annotated as a cyclooxygenase and lipoxygenase inhibitor. Its cancer-cell viability effects may depend on drug transport and pathways beyond its intended targets.",
+          "genes": "PTGS1 PTGS2 ALOX5 ALOX5AP ALOX12 ALOX15 ALOX15B PLA2G4A PTGES PTGES2 PTGDS HPGDS LTA4H LTC4S LTB4R CYSLTR1 CYSLTR2 PTGER1 PTGER2 PTGER3 PTGER4 PTGIR TBXAS1 CYP2C8 CYP2C9 CYP3A4 ABCC1 ABCC2 ABCB1 ABCG2 SLC22A1 SLC22A2 SLCO1B1 SLCO1B3 SLC7A11 ACSL4 LPCAT3 GPX4 AIFM2 NFE2L2 KEAP1 GCLC GCLM PTEN MAPK1 NFKB1 RELA STAT3 HIF1A BAX CASP3"
+        }
+      },
+      "final_analysis": true
+    },
+    "llm_model": "meta-llama/Llama-3.1-8B-Instruct",
+    "llm_revision": "0e9e39f249a16976918f6564b8830bc894c89659",
+    "llm_quantization": "NF4",
+    "llm_temperature": 0.2,
+    "llm_seeds": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ]
+  },
+  "disulfiram": {
+    "python": "3.13.18",
+    "numpy": "2.4.6",
+    "pandas": "2.2.3",
+    "quick": false,
+    "scikit_learn": "1.6.1",
+    "drugs": [
+      "disulfiram"
+    ],
+    "config": {
+      "seed": 41,
+      "outer_folds": 5,
+      "inner_folds": 3,
+      "random_draws": 10,
+      "pair_budget": 24,
+      "minimum_samples": 100,
+      "maximum_missing_fraction": 0.2,
+      "minimum_mutation_carriers": 3,
+      "alpha_fractions": [
+        1.0,
+        0.3,
+        0.1,
+        0.03
+      ],
+      "l1_ratios": [
+        0.25,
+        0.75
+      ],
+      "drugs": {
+        "erlotinib": {
+          "id": "BRD:BRD-K70401845-003-09-6",
+          "mechanism": "EGFR tyrosine kinase inhibitor. Consider receptor dependence, downstream signaling, bypass pathways, and epithelial state.",
+          "genes": "EGFR ERBB2 ERBB3 ERBB4 MET HGF AREG EREG EGF TGFA NRG1 KRAS NRAS HRAS BRAF RAF1 MAP2K1 MAP2K2 MAPK1 MAPK3 PIK3CA PIK3CB PIK3R1 PTEN AKT1 AKT2 MTOR RPTOR RICTOR STK11 KEAP1 ALK ROS1 RET FGFR1 FGFR2 FGFR3 AXL GAS6 IGF1R INSR SRC STAT3 SHC1 GRB2 SOS1 PTPN11 NF1 DUSP6 EPCAM CDH1 CDH2 VIM ZEB1 ZEB2 SNAI1 SNAI2 TWIST1 BCL2L11 BCL2 BCL2L1 MCL1 TP53 RB1"
+        },
+        "paclitaxel": {
+          "id": "BRD:BRD-K62008436-001-22-1",
+          "mechanism": "Microtubule stabilizer that disrupts normal spindle dynamics. Consider mitotic state, drug transport, and apoptosis.",
+          "genes": "TUBB TUBB1 TUBB2A TUBB2B TUBB3 TUBB4A TUBB4B TUBB6 TUBA1A TUBA1B TUBA1C TUBA4A MAPT MAP2 MAP4 STMN1 KIF11 KIF2C KIF18A KIF20A AURKA AURKB PLK1 TTK BUB1 BUB1B BUB3 MAD1L1 MAD2L1 CDC20 FZR1 CCNB1 CDK1 CDC25C CDKN1A BIRC5 CENPE CENPF NDC80 NUF2 TPX2 NUMA1 DYNC1H1 ABCB1 ABCC1 ABCG2 NR1I2 BCL2 BCL2L1 MCL1 BAX BAK1 CASP3 TP53"
+        },
+        "disulfiram": {
+          "id": "BRD:BRD-K32744045-001-31-2",
+          "mechanism": "Repurposed aldehyde dehydrogenase inhibitor with several reported cellular activities. Consider metal homeostasis, redox state, and protein turnover as hypotheses.",
+          "genes": "ALDH1A1 ALDH1A2 ALDH1A3 ALDH2 ALDH3A1 ALDH3B1 DBH NPLOC4 VCP UFD1 NFE2L2 KEAP1 SLC31A1 ATP7A ATP7B ATOX1 CCS COMMD1 CP FDX1 LIAS DLAT DLD PDHA1 PDHB MT1A MT1B MT1E MT1F MT1G MT1H MT1M MT1X MT2A MT3 MTF1 SOD1 SOD2 CAT GPX1 GPX4 GCLC GCLM GSR TXN TXNRD1 NQO1 HMOX1 PSMB5 PSMD1 SQSTM1 ATF4 DDIT3 HSPA5 ABCB1"
+        },
+        "tepoxalin": {
+          "id": "BRD:BRD-K89714990-001-01-5",
+          "mechanism": "Repurposed anti-inflammatory compound annotated as a cyclooxygenase and lipoxygenase inhibitor. Its cancer-cell viability effects may depend on drug transport and pathways beyond its intended targets.",
+          "genes": "PTGS1 PTGS2 ALOX5 ALOX5AP ALOX12 ALOX15 ALOX15B PLA2G4A PTGES PTGES2 PTGDS HPGDS LTA4H LTC4S LTB4R CYSLTR1 CYSLTR2 PTGER1 PTGER2 PTGER3 PTGER4 PTGIR TBXAS1 CYP2C8 CYP2C9 CYP3A4 ABCC1 ABCC2 ABCB1 ABCG2 SLC22A1 SLC22A2 SLCO1B1 SLCO1B3 SLC7A11 ACSL4 LPCAT3 GPX4 AIFM2 NFE2L2 KEAP1 GCLC GCLM PTEN MAPK1 NFKB1 RELA STAT3 HIF1A BAX CASP3"
+        }
+      },
+      "final_analysis": true
+    },
+    "llm_model": "meta-llama/Llama-3.1-8B-Instruct",
+    "llm_revision": "0e9e39f249a16976918f6564b8830bc894c89659",
+    "llm_quantization": "NF4",
+    "llm_temperature": 0.2,
+    "llm_seeds": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ]
+  },
+  "tepoxalin": {
+    "python": "3.13.18",
+    "numpy": "2.4.6",
+    "pandas": "2.2.3",
+    "quick": false,
+    "scikit_learn": "1.6.1",
+    "drugs": [
+      "tepoxalin"
+    ],
+    "config": {
+      "seed": 41,
+      "outer_folds": 5,
+      "inner_folds": 3,
+      "random_draws": 10,
+      "pair_budget": 24,
+      "minimum_samples": 100,
+      "maximum_missing_fraction": 0.2,
+      "minimum_mutation_carriers": 3,
+      "alpha_fractions": [
+        1.0,
+        0.3,
+        0.1,
+        0.03
+      ],
+      "l1_ratios": [
+        0.25,
+        0.75
+      ],
+      "drugs": {
+        "erlotinib": {
+          "id": "BRD:BRD-K70401845-003-09-6",
+          "mechanism": "EGFR tyrosine kinase inhibitor. Consider receptor dependence, downstream signaling, bypass pathways, and epithelial state.",
+          "genes": "EGFR ERBB2 ERBB3 ERBB4 MET HGF AREG EREG EGF TGFA NRG1 KRAS NRAS HRAS BRAF RAF1 MAP2K1 MAP2K2 MAPK1 MAPK3 PIK3CA PIK3CB PIK3R1 PTEN AKT1 AKT2 MTOR RPTOR RICTOR STK11 KEAP1 ALK ROS1 RET FGFR1 FGFR2 FGFR3 AXL GAS6 IGF1R INSR SRC STAT3 SHC1 GRB2 SOS1 PTPN11 NF1 DUSP6 EPCAM CDH1 CDH2 VIM ZEB1 ZEB2 SNAI1 SNAI2 TWIST1 BCL2L11 BCL2 BCL2L1 MCL1 TP53 RB1"
+        },
+        "paclitaxel": {
+          "id": "BRD:BRD-K62008436-001-22-1",
+          "mechanism": "Microtubule stabilizer that disrupts normal spindle dynamics. Consider mitotic state, drug transport, and apoptosis.",
+          "genes": "TUBB TUBB1 TUBB2A TUBB2B TUBB3 TUBB4A TUBB4B TUBB6 TUBA1A TUBA1B TUBA1C TUBA4A MAPT MAP2 MAP4 STMN1 KIF11 KIF2C KIF18A KIF20A AURKA AURKB PLK1 TTK BUB1 BUB1B BUB3 MAD1L1 MAD2L1 CDC20 FZR1 CCNB1 CDK1 CDC25C CDKN1A BIRC5 CENPE CENPF NDC80 NUF2 TPX2 NUMA1 DYNC1H1 ABCB1 ABCC1 ABCG2 NR1I2 BCL2 BCL2L1 MCL1 BAX BAK1 CASP3 TP53"
+        },
+        "disulfiram": {
+          "id": "BRD:BRD-K32744045-001-31-2",
+          "mechanism": "Repurposed aldehyde dehydrogenase inhibitor with several reported cellular activities. Consider metal homeostasis, redox state, and protein turnover as hypotheses.",
+          "genes": "ALDH1A1 ALDH1A2 ALDH1A3 ALDH2 ALDH3A1 ALDH3B1 DBH NPLOC4 VCP UFD1 NFE2L2 KEAP1 SLC31A1 ATP7A ATP7B ATOX1 CCS COMMD1 CP FDX1 LIAS DLAT DLD PDHA1 PDHB MT1A MT1B MT1E MT1F MT1G MT1H MT1M MT1X MT2A MT3 MTF1 SOD1 SOD2 CAT GPX1 GPX4 GCLC GCLM GSR TXN TXNRD1 NQO1 HMOX1 PSMB5 PSMD1 SQSTM1 ATF4 DDIT3 HSPA5 ABCB1"
+        },
+        "tepoxalin": {
+          "id": "BRD:BRD-K89714990-001-01-5",
+          "mechanism": "Repurposed anti-inflammatory compound annotated as a cyclooxygenase and lipoxygenase inhibitor. Its cancer-cell viability effects may depend on drug transport and pathways beyond its intended targets.",
+          "genes": "PTGS1 PTGS2 ALOX5 ALOX5AP ALOX12 ALOX15 ALOX15B PLA2G4A PTGES PTGES2 PTGDS HPGDS LTA4H LTC4S LTB4R CYSLTR1 CYSLTR2 PTGER1 PTGER2 PTGER3 PTGER4 PTGIR TBXAS1 CYP2C8 CYP2C9 CYP3A4 ABCC1 ABCC2 ABCB1 ABCG2 SLC22A1 SLC22A2 SLCO1B1 SLCO1B3 SLC7A11 ACSL4 LPCAT3 GPX4 AIFM2 NFE2L2 KEAP1 GCLC GCLM PTEN MAPK1 NFKB1 RELA STAT3 HIF1A BAX CASP3"
+        }
+      },
+      "final_analysis": true
+    },
+    "llm_model": "meta-llama/Llama-3.1-8B-Instruct",
+    "llm_revision": "0e9e39f249a16976918f6564b8830bc894c89659",
+    "llm_quantization": "NF4",
+    "llm_temperature": 0.2,
+    "llm_seeds": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ]
+  }
+}

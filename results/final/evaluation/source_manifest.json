@@ -1,0 +1,37 @@
+{
+  "response": {
+    "name": "Repurposing_Public_24Q2_Extended_Primary_Data_Matrix.csv",
+    "bytes": 72456953,
+    "sha256": "3b6554cfc6c765af53088a676edc7bce00ee7d84fe808b93bbfa892de607bc3d"
+  },
+  "compounds": {
+    "name": "Repurposing_Public_24Q2_Extended_Primary_Compound_List.csv",
+    "bytes": 719567,
+    "sha256": "7e78f5901c1a97d2baab0789ab89832e716388da4eacaa9f094e7d2f2f5a3463"
+  },
+  "model": {
+    "name": "Model.csv",
+    "bytes": 789805,
+    "sha256": "65eb1895800e71a963a3ab56e5d08c8d006cb0d9e7aa68f7e34a3810a2a3cbc7"
+  },
+  "hotspot": {
+    "name": "OmicsSomaticMutationsMatrixHotspot.csv",
+    "bytes": 2701956,
+    "sha256": "0cbdacdce2355d2dd600d3741a36ae093dbe77d7bee44bde97411b1e96973058"
+  },
+  "damaging": {
+    "name": "OmicsSomaticMutationsMatrixDamaging.csv",
+    "bytes": 300957482,
+    "sha256": "736b7a82b4d1f234dc597a409d104186c282f01b0caa56365c27ff987ae49e20"
+  },
+  "copy_number": {
+    "name": "OmicsCNGeneWGS.csv",
+    "bytes": 661789195,
+    "sha256": "31cace66f202adaace306d975b5661c8b77ea82f07d2ed34045eec9c7958fcd6"
+  },
+  "expression": {
+    "name": "OmicsExpressionTPMLogp1HumanProteinCodingGenes.csv",
+    "bytes": 394997160,
+    "sha256": "252d1fedc7014953b19ffe5d68151b4df973c8078b12c9e5ccd97e292548d177"
+  }
+}
